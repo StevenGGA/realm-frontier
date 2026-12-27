@@ -1,0 +1,77 @@
+{
+  "minecraft": "1.21.1",
+  "neoforge": "21.1.262",
+  "copiedFrom": "Existing locally verified public upstream downloads; no new remote connection",
+  "mods": [
+    {
+      "id": "minecolonies",
+      "version": "1.1.1420",
+      "project_id": 245506,
+      "file_id": 9624268,
+      "filename": "minecolonies-1.1.1420-1.21.1.jar",
+      "url": "https://mediafilez.forgecdn.net/files/9624/268/minecolonies-1.1.1420-1.21.1.jar",
+      "source": "https://www.curseforge.com/minecraft/mc-mods/minecolonies/files/9624268",
+      "side": "both",
+      "group": "base",
+      "size": 78356166,
+      "sha256": "7afee521fbe6787eda14647542e926210eb528a3da79b4729aca08507d92cc9e",
+      "checksum_source": "locally computed from exact CurseForge file CDN download over verified HTTPS; not an upstream signature"
+    },
+    {
+      "id": "structurize",
+      "version": "1.0.839",
+      "project_id": 298744,
+      "file_id": 9556249,
+      "filename": "structurize-1.0.839-1.21.1.jar",
+      "url": "https://mediafilez.forgecdn.net/files/9556/249/structurize-1.0.839-1.21.1.jar",
+      "source": "https://www.curseforge.com/minecraft/mc-mods/structurize/files/9556249",
+      "side": "both",
+      "group": "base",
+      "size": 1064211,
+      "sha256": "9b3e1837e9cf9b13a094fe92d5f26aa61e55e6f55ba67d7e61c1fc9abdcd7e43",
+      "checksum_source": "locally computed from exact CurseForge file CDN download over verified HTTPS; not an upstream signature"
+    },
+    {
+      "id": "multi-piston",
+      "version": "1.2.58",
+      "project_id": 303278,
+      "file_id": 7097877,
+      "filename": "multipiston-1.2.58-1.21.1.jar",
+      "url": "https://mediafilez.forgecdn.net/files/7097/877/multipiston-1.2.58-1.21.1.jar",
+      "source": "https://www.curseforge.com/minecraft/mc-mods/multi-piston/files/7097877",
+      "side": "both",
+      "group": "base",
+      "size": 34139,
+      "sha256": "7ca26db4648589b7f76694c249d5096c0c0afb7615fe6adf9f638c6c825c15e7",
+      "checksum_source": "locally computed from exact CurseForge file CDN download over verified HTTPS; not an upstream signature"
+    },
+    {
+      "id": "blockui",
+      "version": "1.0.209",
+      "project_id": 522992,
+      "file_id": 7541336,
+      "filename": "blockui-1.0.209-1.21.1.jar",
+      "url": "https://mediafilez.forgecdn.net/files/7541/336/blockui-1.0.209-1.21.1.jar",
+      "source": "https://www.curseforge.com/minecraft/mc-mods/blockui/files/7541336",
+      "side": "both",
+      "group": "base",
+      "size": 468001,
+      "sha256": "eec023231b21a606306cac6c588b5b07f51741f5e5bc831dba709d52332b82ab",
+      "checksum_source": "locally computed from exact CurseForge file CDN download over verified HTTPS; not an upstream signature"
+    },
+    {
+      "id": "domum-ornamentum",
+      "version": "1.0.231",
+      "project_id": 527361,
+      "file_id": 7789217,
+      "filename": "domum-ornamentum-1.0.231-main.jar",
+      "url": "https://mediafilez.forgecdn.net/files/7789/217/domum-ornamentum-1.0.231-main.jar",
+      "source": "https://www.curseforge.com/minecraft/mc-mods/domum-ornamentum/files/7789217",
+      "side": "both",
+      "group": "base",
+      "size": 1143596,
+      "sha256": "04c0c902bdbcbd48e38bee5a323907ae0b7b7db4ff4a3e4da7c45334b65610a1",
+      "checksum_source": "locally computed from exact CurseForge file CDN download over verified HTTPS; not an upstream signature"
+    }
+  ]
+}

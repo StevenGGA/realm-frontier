@@ -1,0 +1,6 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [{ "item": "minecraft:paper" }],
+  "result": { "id": "realmindustry:starter_factory_blueprint", "count": 1 }
+}

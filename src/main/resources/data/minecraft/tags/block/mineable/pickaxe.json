@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "realmfrontier:resonance_motor",
+    "realmfrontier:arcane_heater",
+    "realmfrontier:engine_telegraph",
+    "realmfrontier:cargo_gate"
+  ]
+}

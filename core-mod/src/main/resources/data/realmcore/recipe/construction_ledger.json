@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    { "item": "minecraft:paper" },
+    { "item": "minecraft:stick" },
+    { "item": "minecraft:charcoal" }
+  ],
+  "result": { "id": "realmcore:construction_ledger", "count": 1 }
+}

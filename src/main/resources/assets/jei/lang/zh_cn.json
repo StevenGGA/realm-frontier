@@ -1,0 +1,5 @@
+{
+  "key.jei.recipeForward": "下一条配方",
+  "jei.config.client.advanced.recipeSyncWarningEnabled": "配方同步警告",
+  "jei.config.client.advanced.recipeSyncWarningEnabled.description": "若服务器未向 JEI 同步配方（例如原版服务器或未安装 JEI 的服务器），在聊天栏内显示警告。"
+}

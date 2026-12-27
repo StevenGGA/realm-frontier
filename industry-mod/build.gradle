@@ -1,0 +1,54 @@
+plugins {
+    id 'java-library'
+    id 'net.neoforged.moddev' version '2.0.148'
+}
+group = 'dev.realm.industry'
+version = '0.1.5'
+base { archivesName = 'realmindustry' }
+java.toolchain.languageVersion = JavaLanguageVersion.of(21)
+
+repositories {
+    maven { url = 'https://maven.createmod.net' }
+    maven { url = 'https://maven.ithundxr.dev/snapshots' }
+    maven { url = 'https://cursemaven.com'; content { includeGroup 'curse.maven' } }
+    mavenCentral()
+}
+
+neoForge {
+    version = '21.1.262'
+    runs {
+        client { client(); gameDirectory = file('run/client') }
+        server { server(); gameDirectory = file('run/server'); programArgument '--nogui' }
+        gameTestServer {
+            type = 'gameTestServer'
+            gameDirectory = file(project.hasProperty('restartPhase') ? 'run/restart' : 'run/gametest')
+            systemProperty 'neoforge.enabledGameTestNamespaces', 'realmindustry'
+            if (project.hasProperty('restartPhase')) systemProperty 'realmindustry.restartPhase', project.property('restartPhase')
+        }
+        configureEach { logLevel = org.slf4j.event.Level.INFO }
+    }
+    mods { realmindustry { sourceSet sourceSets.main } }
+}
+
+dependencies {
+    implementation('com.simibubi.create:create-1.21.1:6.0.10-280:slim') { transitive = false }
+    implementation('net.createmod.ponder:ponder-neoforge:1.0.82+mc1.21.1')
+    compileOnly('dev.engine-room.flywheel:flywheel-neoforge-api-1.21.1:1.0.6')
+    runtimeOnly('dev.engine-room.flywheel:flywheel-neoforge-1.21.1:1.0.6')
+    implementation('com.tterrag.registrate:Registrate:MC1.21-1.3.0+67')
+    implementation('curse.maven:minecolonies-245506:9624268')
+    implementation('curse.maven:structurize-298744:9556249')
+    implementation('curse.maven:blockui-522992:7541336')
+    implementation('curse.maven:domum-ornamentum-527361:7789217')
+    implementation('curse.maven:multi-piston-303278:7097877')
+}
+tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8' }
+
+// Dev GameTests use sourceSets.main output; production artifacts omit their fixtures.
+tasks.named('jar', Jar) {
+    exclude 'dev/realm/industry/IndustryGameTests*.class'
+    exclude 'dev/realm/industry/ManualRestartGameTests*.class'
+    exclude 'dev/realm/industry/ManualStaffingGameTests*.class'
+    exclude 'dev/realm/industry/SurvivalWorkshopGameTests*.class'
+    exclude 'dev/realm/industry/IndustryTestPlayers*.class'
+}

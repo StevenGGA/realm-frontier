@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": ["PPP", "CIC", "CCC"],
+  "key": {
+    "P": {"tag": "minecraft:planks"},
+    "C": {"item": "minecraft:cobblestone"},
+    "I": {"item": "minecraft:iron_ingot"}
+  },
+  "result": {"id": "realmindustry:operator_hut", "count": 1}
+}

@@ -1,0 +1,17 @@
+{
+  "block.realmfrontier.factory_hut": "派驻工棚",
+  "com.realmfrontier.building.factory_hut": "派驻工棚",
+  "com.realmfrontier.job.factory_operator": "派驻操作员",
+  "generator.realmfrontier.highlands": "列国 · 云上高原（建造至 1023）",
+  "item.realmfrontier.folio": "领主手册",
+  "item.realmfrontier.flow_wand": "引气杖",
+  "item.realmfrontier.memory_crystal": "忆纹晶体",
+  "block.realmfrontier.resonance_motor": "谐振动力座",
+  "block.realmfrontier.arcane_heater": "引炁炉座",
+  "block.realmfrontier.engine_telegraph": "船用传令器",
+  "block.realmfrontier.cargo_gate": "船用卸货闸",
+  "key.realmfrontier.helm_exit": "离开船舵",
+  "item.realmfrontier.lineage_jade": "传功玉简",
+  "item.realmfrontier.war_seal": "军令印",
+  "item.realmfrontier.star_ink": "星墨"
+}

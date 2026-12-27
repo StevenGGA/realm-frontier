@@ -1,0 +1,17 @@
+{
+  "block.realmfrontier.factory_hut": "Factory Dispatch Hut",
+  "com.realmfrontier.building.factory_hut": "Factory Dispatch Hut",
+  "com.realmfrontier.job.factory_operator": "Factory Operator",
+  "generator.realmfrontier.highlands": "Realm Highlands (build to 1023)",
+  "item.realmfrontier.folio": "Founding Folio",
+  "item.realmfrontier.flow_wand": "Flow Wand",
+  "item.realmfrontier.memory_crystal": "Memory Crystal",
+  "block.realmfrontier.resonance_motor": "Resonance Motor",
+  "block.realmfrontier.arcane_heater": "Arcane Boiler Heater",
+  "block.realmfrontier.engine_telegraph": "Engine Telegraph",
+  "block.realmfrontier.cargo_gate": "Ship Unloading Gate",
+  "key.realmfrontier.helm_exit": "Leave helm",
+  "item.realmfrontier.lineage_jade": "Lineage Jade",
+  "item.realmfrontier.war_seal": "Banner Seal",
+  "item.realmfrontier.star_ink": "Astral Ink"
+}

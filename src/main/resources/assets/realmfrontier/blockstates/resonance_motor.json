@@ -1,0 +1,36 @@
+{
+  "variants": {
+    "facing=north,powered=true": {
+      "model": "realmfrontier:block/resonance_motor_lit",
+      "y": 0
+    },
+    "facing=south,powered=true": {
+      "model": "realmfrontier:block/resonance_motor_lit",
+      "y": 180
+    },
+    "facing=east,powered=true": {
+      "model": "realmfrontier:block/resonance_motor_lit",
+      "y": 90
+    },
+    "facing=west,powered=true": {
+      "model": "realmfrontier:block/resonance_motor_lit",
+      "y": 270
+    },
+    "facing=north,powered=false": {
+      "model": "realmfrontier:block/resonance_motor",
+      "y": 0
+    },
+    "facing=south,powered=false": {
+      "model": "realmfrontier:block/resonance_motor",
+      "y": 180
+    },
+    "facing=east,powered=false": {
+      "model": "realmfrontier:block/resonance_motor",
+      "y": 90
+    },
+    "facing=west,powered=false": {
+      "model": "realmfrontier:block/resonance_motor",
+      "y": 270
+    }
+  }
+}

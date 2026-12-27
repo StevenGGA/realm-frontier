@@ -1,0 +1,1 @@
+{"type":"minecraft:crafting_shaped","category":"misc","pattern":["III","ASA","III"],"key":{"I":{"item":"minecraft:iron_ingot"},"A":{"item":"minecraft:andesite"},"S":{"item":"create:shaft"}},"result":{"id":"realmindustry:stamping_press","count":1}}

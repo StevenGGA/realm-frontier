@@ -1,0 +1,34 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "realmfrontier:block/engine_telegraph",
+      "x": 0,
+      "y": 0
+    },
+    "facing=east": {
+      "model": "realmfrontier:block/engine_telegraph",
+      "x": 0,
+      "y": 90
+    },
+    "facing=south": {
+      "model": "realmfrontier:block/engine_telegraph",
+      "x": 0,
+      "y": 180
+    },
+    "facing=west": {
+      "model": "realmfrontier:block/engine_telegraph",
+      "x": 0,
+      "y": 270
+    },
+    "facing=up": {
+      "model": "realmfrontier:block/engine_telegraph",
+      "x": 270,
+      "y": 0
+    },
+    "facing=down": {
+      "model": "realmfrontier:block/engine_telegraph",
+      "x": 90,
+      "y": 0
+    }
+  }
+}

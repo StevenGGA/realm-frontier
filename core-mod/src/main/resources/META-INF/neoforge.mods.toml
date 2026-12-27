@@ -1,0 +1,33 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="realmcore"
+version="0.1.8"
+displayName="Realm Core"
+description='''Server-authoritative kingdom, first-town and membership records. Use /realm help.'''
+
+[[mixins]]
+config="realmcore.mixins.json"
+
+[[dependencies.realmcore]]
+modId="minecolonies"
+type="required"
+versionRange="[1.1.1420-1.21.1]"
+ordering="AFTER"
+side="BOTH"
+
+[[dependencies.realmcore]]
+modId="neoforge"
+type="required"
+versionRange="[21.1.262,21.2)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.realmcore]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1]"
+ordering="NONE"
+side="BOTH"

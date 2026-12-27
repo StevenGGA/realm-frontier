@@ -1,0 +1,7 @@
+{
+  "parent": "realmfrontier:block/arcane_heater",
+  "textures": {
+    "core": "minecraft:block/copper_bulb_lit",
+    "rune": "minecraft:block/sea_lantern"
+  }
+}

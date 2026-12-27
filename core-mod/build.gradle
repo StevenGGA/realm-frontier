@@ -1,0 +1,127 @@
+plugins {
+    id 'java-library'
+    id 'net.neoforged.moddev' version '2.0.148'
+}
+
+group = 'com.steven.realmcore'
+version = '0.1.8'
+base { archivesName = 'realmcore' }
+java.toolchain.languageVersion = JavaLanguageVersion.of(21)
+
+repositories { mavenCentral() }
+
+sourceSets {
+    gametest {
+        compileClasspath += sourceSets.main.output
+        runtimeClasspath += sourceSets.main.output
+    }
+}
+configurations {
+    gametestImplementation.extendsFrom implementation
+    gametestRuntimeOnly.extendsFrom runtimeOnly
+}
+
+def manualRun = providers.gradleProperty('manualConstructionRun').getOrElse('')
+def manualPhase = providers.gradleProperty('manualConstructionPhase').getOrElse('')
+def manualVerification = !manualRun.isEmpty() || !manualPhase.isEmpty()
+if (manualVerification && (!(manualRun ==~ /manual-\d{8}T\d{9}Z-[0-9a-f]{8}/)
+        || !(manualPhase in ['test', 'seed', 'verify']))) {
+    throw new GradleException('Manual construction verification requires a generated manual run ID and test/seed/verify phase')
+}
+def clockRun = providers.gradleProperty('clockRun').getOrElse('')
+def clockPhase = providers.gradleProperty('clockPhase').getOrElse('')
+def clockVerification = !clockRun.isEmpty() || !clockPhase.isEmpty()
+if (clockVerification && (!(clockRun ==~ /clock-\d{8}T\d{9}Z-[0-9a-f]{8}/)
+        || !(clockPhase in ['test', 'seed', 'verify']))) {
+    throw new GradleException('Clock verification requires a generated clock run ID and test/seed/verify phase')
+}
+if (clockVerification && (manualVerification || project.hasProperty('restartPhase'))) {
+    throw new GradleException('Choose one isolated verification suite per run')
+}
+def nightRun = providers.gradleProperty('nightRun').getOrElse('')
+def nightPhase = providers.gradleProperty('nightPhase').getOrElse('')
+def nightControl = providers.gradleProperty('nightControl').getOrElse('external')
+def nightVerification = !nightRun.isEmpty() || !nightPhase.isEmpty()
+if (nightVerification && (!(nightRun ==~ /night-\d{8}T\d{9}Z-[0-9a-f]{8}/)
+        || !(nightPhase in ['test', 'seed', 'verify']))) {
+    throw new GradleException('Night verification requires a generated night run ID and test/seed/verify phase')
+}
+if (nightVerification && (clockVerification || manualVerification || project.hasProperty('restartPhase'))) {
+    throw new GradleException('Choose one isolated verification suite per run')
+}
+if (!(nightControl in ['external', 'automatic', 'stop-on-shutdown'])) {
+    throw new GradleException('Unknown night restart control mode')
+}
+
+neoForge {
+    version = '21.1.262'
+    addModdingDependenciesTo(sourceSets.gametest)
+    runs {
+        gameTestServer {
+            type = 'gameTestServer'
+            gameDirectory = nightVerification
+                    ? file("verification/night-simulation/${nightRun}/${nightPhase == 'test' ? 'test' : 'restart'}/instance")
+                    : clockVerification
+                    ? file("verification/world-clock/${clockRun}/${clockPhase == 'test' ? 'test' : 'restart'}/instance")
+                    : manualVerification
+                    ? file("verification/manual-construction/${manualRun}/${manualPhase == 'test' ? 'test' : 'restart'}/instance")
+                    : file(project.hasProperty('restartPhase') ? 'run-restart' : 'run-gametest')
+            sourceSet = sourceSets.gametest
+            systemProperty 'neoforge.enabledGameTestNamespaces', nightVerification ? 'realmcorenight' : clockVerification ? 'realmcoreclock' : manualVerification ? 'realmcoremanual' : 'realmcore'
+            systemProperty 'neoforge.gameTestServer', 'true'
+            if (project.hasProperty('restartPhase')) systemProperty 'realmcore.restartPhase', project.property('restartPhase')
+            if (manualVerification) {
+                systemProperty 'realmcore.manualPhase', manualPhase
+                systemProperty 'realmcore.manualRun', manualRun
+            }
+            if (clockVerification) {
+                systemProperty 'realmcore.clockPhase', clockPhase
+                systemProperty 'realmcore.clockRun', clockRun
+            }
+            if (nightVerification) {
+                systemProperty 'realmcore.nightPhase', nightPhase
+                systemProperty 'realmcore.nightRun', nightRun
+                systemProperty 'realmcore.restartControl', nightControl
+            }
+        }
+    }
+    mods {
+        realmcore {
+            sourceSet sourceSets.main
+            sourceSet sourceSets.gametest
+        }
+    }
+}
+
+dependencies {
+    implementation files('libs/minecolonies-1.1.1420-1.21.1.jar',
+            'libs/structurize-1.0.839-1.21.1.jar', 'libs/blockui-1.0.209-1.21.1.jar',
+            'libs/domum-ornamentum-1.0.231-main.jar', 'libs/multipiston-1.2.58-1.21.1.jar')
+    testImplementation platform('org.junit:junit-bom:5.11.4')
+    testImplementation 'org.junit.jupiter:junit-jupiter'
+    testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
+}
+def upstreamHashes = [
+    'minecolonies-1.1.1420-1.21.1.jar': '7afee521fbe6787eda14647542e926210eb528a3da79b4729aca08507d92cc9e',
+    'structurize-1.0.839-1.21.1.jar': '9b3e1837e9cf9b13a094fe92d5f26aa61e55e6f55ba67d7e61c1fc9abdcd7e43',
+    'blockui-1.0.209-1.21.1.jar': 'eec023231b21a606306cac6c588b5b07f51741f5e5bc831dba709d52332b82ab',
+    'domum-ornamentum-1.0.231-main.jar': '04c0c902bdbcbd48e38bee5a323907ae0b7b7db4ff4a3e4da7c45334b65610a1',
+    'multipiston-1.2.58-1.21.1.jar': '7ca26db4648589b7f76694c249d5096c0c0afb7615fe6adf9f638c6c825c15e7'
+]
+tasks.register('verifyUpstreamDependencies') {
+    doLast {
+        upstreamHashes.each { name, expected ->
+            def artifact = file("libs/${name}")
+            if (!artifact.isFile()) throw new GradleException("Missing pinned upstream artifact: ${artifact}")
+            def actual = java.security.MessageDigest.getInstance('SHA-256').digest(artifact.bytes).encodeHex().toString()
+            if (actual != expected) throw new GradleException("Upstream SHA-256 mismatch: ${name}")
+        }
+    }
+}
+tasks.named('compileJava') { dependsOn 'verifyUpstreamDependencies' }
+test { useJUnitPlatform() }
+tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8' }
+tasks.withType(Jar).configureEach {
+    preserveFileTimestamps = false
+    reproducibleFileOrder = true
+}

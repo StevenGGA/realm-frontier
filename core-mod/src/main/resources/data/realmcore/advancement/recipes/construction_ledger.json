@@ -1,0 +1,15 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_paper": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": { "items": [{ "items": "minecraft:paper" }] }
+    },
+    "has_recipe": {
+      "trigger": "minecraft:recipe_unlocked",
+      "conditions": { "recipe": "realmcore:construction_ledger" }
+    }
+  },
+  "requirements": [["has_paper", "has_recipe"]],
+  "rewards": { "recipes": ["realmcore:construction_ledger"] }
+}

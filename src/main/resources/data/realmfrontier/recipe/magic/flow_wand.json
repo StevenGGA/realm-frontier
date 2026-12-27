@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    { "item": "minecraft:stick" },
+    { "tag": "minecraft:planks" }
+  ],
+  "result": { "id": "realmfrontier:flow_wand", "count": 1 }
+}

@@ -1,0 +1,20 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "realmfrontier:block/cargo_gate",
+      "y": 0
+    },
+    "facing=east": {
+      "model": "realmfrontier:block/cargo_gate",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "realmfrontier:block/cargo_gate",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "realmfrontier:block/cargo_gate",
+      "y": 270
+    }
+  }
+}

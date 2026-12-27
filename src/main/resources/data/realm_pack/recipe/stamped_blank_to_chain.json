@@ -1,0 +1,14 @@
+{
+  "neoforge:conditions": [
+    { "type": "neoforge:mod_loaded", "modid": "realmindustry" },
+    { "type": "neoforge:item_exists", "item": "realmindustry:stamped_blank" }
+  ],
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    { "item": "realmindustry:stamped_blank" },
+    { "item": "minecraft:iron_nugget" },
+    { "item": "minecraft:iron_nugget" }
+  ],
+  "result": { "id": "minecraft:chain", "count": 1 }
+}

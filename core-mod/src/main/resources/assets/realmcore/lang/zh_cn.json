@@ -1,0 +1,15 @@
+{
+  "item.realmcore.construction_ledger": "施工验收手册",
+  "item.realmcore.construction_ledger.help": "对原生建筑核心右键，检查亲手施工的蓝图。",
+  "item.realmcore.construction_ledger.finish": "潜行右键申请完工。材料和结构合格后登记，不会替你放置方块。",
+  "item.realmcore.founding_charter": "建城凭证",
+  "item.realmcore.founding_charter.help": "右键领取一次补给营地。请保留凭证。",
+  "item.realmcore.founding_charter.factory_help": "每个世界可右键领取一次补给营地和起步工厂蓝图。请保留凭证。",
+  "item.realmcore.founding_charter.bind": "持凭证潜行右键已建国的自有市政厅，将真实殖民地绑定首城。",
+  "message.realmcore.starter.need_slots": "请空出 %s 个背包栏位，即可领取完整开局包。",
+  "message.realmcore.starter.delivery_failed": "领取记录已保存，但背包交付失败。凭证保留，缺少的道具可重新合成。",
+  "message.realmcore.starter.claimed": "已领取补给营地。保留凭证可查看建城指引和绑定首城。",
+  "message.realmcore.starter.claimed_with_blueprint": "已领取补给营地和起步工厂蓝图。先建城，再查看蓝图的选址和用料要求。",
+  "message.realmcore.starter.already_claimed": "你已经领过这个世界的补给营地。遗失后可在工作台制作。",
+  "message.realmcore.starter.already_claimed_with_blueprint": "你已经领过这个世界的开局包。补给营地和工厂蓝图遗失后均可合成。"
+}

@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "lit=false": {
+      "model": "realmfrontier:block/arcane_heater"
+    },
+    "lit=true": {
+      "model": "realmfrontier:block/arcane_heater_lit"
+    }
+  }
+}

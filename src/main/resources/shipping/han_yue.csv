@@ -1,0 +1,17 @@
+23,47,108,0,32,57,0,16,51,15
+heater,-7,16,79
+heater,7,16,79
+dock,-20,14,-17
+dock,20,14,-17
+port,-10,16,84,up,MAIN,SPEED,true
+port,-10,19,85,down,MAIN,STOP,true
+port,-10,19,86,down,MAIN,REVERSE,false
+port,-11,20,86,down,STEER,SPEED,true
+port,-12,20,87,down,STEER,STOP,true
+port,-12,20,88,down,STEER,REVERSE,false
+port,10,16,84,up,MAIN,SPEED,true
+port,10,19,85,down,MAIN,STOP,true
+port,10,19,86,down,MAIN,REVERSE,false
+port,11,20,86,down,STEER,SPEED,true
+port,12,20,87,down,STEER,STOP,true
+port,12,20,88,down,STEER,REVERSE,false

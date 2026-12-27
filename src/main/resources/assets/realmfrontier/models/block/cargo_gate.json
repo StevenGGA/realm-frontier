@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "up": "minecraft:block/hopper_top",
+    "down": "minecraft:block/polished_deepslate",
+    "north": "minecraft:block/dropper_front",
+    "south": "minecraft:block/crafter_east",
+    "east": "minecraft:block/exposed_cut_copper",
+    "west": "minecraft:block/exposed_cut_copper",
+    "particle": "minecraft:block/cut_copper"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "required": true,
+  "minVersion": "0.8.7",
+  "package": "dev.realm.industry.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": ["CitizenShiftMixin", "CitizenSleepShiftMixin", "CitizenHungerShiftMixin"],
+  "injectors": { "defaultRequire": 1 }
+}

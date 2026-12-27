@@ -1,0 +1,17 @@
+{
+  "required": true,
+  "minVersion": "0.8.7",
+  "package": "com.steven.realmcore.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "CitizenIdentitySaveMixin",
+    "CitizenIdentityRecordMixin",
+    "CitizenIdentityRegistrationMixin",
+    "ColonySimulationTimeMixin",
+    "ServerLevelSleepMixin",
+    "ServerTickRateManagerMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

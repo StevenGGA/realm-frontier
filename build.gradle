@@ -1,0 +1,109 @@
+plugins {
+    id 'java-library'
+    id 'net.neoforged.moddev' version '2.0.148'
+}
+
+group = 'dev.realm'
+version = '1.6.0'
+java.toolchain.languageVersion = JavaLanguageVersion.of(21)
+def smoke = providers.gradleProperty('realmSmoke').isPresent()
+if (smoke) {
+    sourceSets.main.java.srcDir 'src/smoke/java'
+    // Preserve the archived portable-engine test stand separately from the steam freighters.
+    tasks.named('compileJava', JavaCompile) { source fileTree('src/test/java') { include '**/city/FreighterDrive.java' } }
+    sourceSets.test.java.exclude '**/city/FreighterDrive.java'
+    tasks.named('jar') { doFirst { throw new GradleException('Smoke code must not be packaged') } }
+}
+sourceSets.test.compileClasspath += sourceSets.main.compileClasspath
+
+repositories {
+    maven { url = 'https://maven.createmod.net' }
+    maven { url = 'https://maven.ithundxr.dev/snapshots' }
+    mavenCentral()
+}
+
+neoForge {
+    version = '21.1.262'
+    runs {
+        play {
+            client()
+            gameDirectory = file(smoke ? 'smoke-game-dev4' : 'game-lineage')
+            programArguments.addAll(['--username','RealmPlayer','--width','1760','--height','1000'])
+            if (providers.gradleProperty('realmVisit').isPresent()) {
+                def village=providers.gradleProperty('realmVillage').isPresent()
+                def island=providers.gradleProperty('realmBuilder').isPresent()
+                programArguments.addAll(['--quickPlaySingleplayer',island?'BuilderIsland-1.6.0':village?'MillVillage-1.6.0':'Tidegate-1.6.0'])
+                if (smoke && island) jvmArguments.add('-Drealm.buildercheck=true')
+                if (smoke && island && providers.gradleProperty('realmFence').isPresent()) jvmArguments.add('-Drealm.fencecheck=true')
+                if (smoke && village) jvmArguments.add('-Drealm.villagecheck=true')
+                if (smoke) jvmArguments.add('-Drealm.visitcheck=true')
+            }
+            if (smoke) jvmArguments.addAll(['-Xms768m','-Xmx8G','-XX:ActiveProcessorCount=4','-XX:+UseG1GC','-XX:TieredStopAtLevel=2','-XX:ReservedCodeCacheSize=320m'])
+            else jvmArguments.addAll(['-Xms1G','-Xmx8G','-XX:ActiveProcessorCount=4','-XX:+UseG1GC'])
+            if (smoke) jvmArguments.add('-Drealm.smoke=true')
+            if (smoke && providers.gradleProperty('realmFoundry').isPresent()) jvmArguments.add('-Drealm.foundry='+providers.gradleProperty('realmFoundry').get())
+            if (smoke && providers.gradleProperty('realmStaff').isPresent()) jvmArguments.add('-Drealm.staffproof=true')
+            if (smoke && providers.gradleProperty('realmValley').isPresent()) jvmArguments.add('-Drealm.valley=true')
+            if (smoke && providers.gradleProperty('realmLineage').isPresent()) jvmArguments.add('-Drealm.lineage=true')
+            if (smoke && providers.gradleProperty('realmTestCompass').isPresent()) jvmArguments.add('-Drealm.testCompass=true')
+            if (smoke && providers.gradleProperty('realmHomestead').isPresent()) jvmArguments.add('-Drealm.homestead=true')
+            if (smoke && providers.gradleProperty('realmCaptain').isPresent()) jvmArguments.add('-Drealm.captain=true')
+            if (smoke && providers.gradleProperty('realmDeep').isPresent()) jvmArguments.add('-Drealm.deep='+providers.gradleProperty('realmDeep').get())
+            if (smoke && providers.gradleProperty('realmFleet').isPresent()) jvmArguments.add('-Drealm.fleet='+providers.gradleProperty('realmFleet').get())
+            if (smoke && providers.gradleProperty('realmFreight').isPresent()) jvmArguments.add('-Drealm.freight='+providers.gradleProperty('realmFreight').get())
+            if (smoke && providers.gradleProperty('realmShip').isPresent()) jvmArguments.add('-Drealm.ship=true')
+            if (smoke && providers.gradleProperty('realmPier').isPresent()) jvmArguments.add('-Drealm.pier=true')
+            if (smoke && providers.gradleProperty('realmProvince').isPresent()) jvmArguments.add('-Drealm.province=true')
+            if (smoke && providers.gradleProperty("realmLab").isPresent()) jvmArguments.add('-Drealm.lab=true')
+        }
+    }
+    mods { realmfrontier { sourceSet sourceSets.main } }
+}
+dependencies {
+    def aero = fileTree('game-lineage/mods') { include 'create-aeronautics-bundled-*.jar' }.singleFile
+    def simulated = tasks.register('prepareMarineApi', Sync) {
+        from(zipTree(aero)) { include '**/*simulated-neoforge*.jar' }
+        into layout.buildDirectory.dir('marine-api')
+    }
+    compileOnly files(simulated.map { it.outputs.files.asFileTree.matching { include '**/*.jar' } }).builtBy(simulated)
+    def sableJar = fileTree('game-lineage/mods') { include 'sable-*.jar' }.singleFile
+    def companion = tasks.register('prepareSableCompanion', Sync) {
+        from(zipTree(sableJar)) { include 'META-INF/jarjar/sable-companion-common-*.jar' }
+        into layout.buildDirectory.dir('sable-api')
+    }
+    compileOnly files(sableJar)
+    compileOnly files(companion.map { it.outputs.files.asFileTree.matching { include '**/*.jar' } }).builtBy(companion)
+    compileOnly fileTree('game/mods') { include '*.jar' }
+    compileOnly fileTree('game-lineage/mods') { include 'irons_spellbooks-*.jar', 'irons_lib-*.jar','curios*.jar','geckolib*.jar' }
+    compileOnly('net.createmod.ponder:ponder-neoforge:1.0.82+mc1.21.1')
+    compileOnly('dev.engine-room.flywheel:flywheel-neoforge-api-1.21.1:1.0.6')
+    compileOnly('com.tterrag.registrate:Registrate:MC1.21-1.3.0+67')
+}
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+    options.incremental = false
+}
+// Reuse the exact same plan checks in the registry-only test and the client fixture.
+if (!smoke) tasks.named('compileTestJava', JavaCompile) {
+    source fileTree('src/smoke/java') { include '**/city/BlueprintProof.java' }
+}
+// These are self-contained programs, including NBT and codec tests, with no JUnit dependency.
+tasks.named('test') { testClassesDirs = files() }
+fileTree('src/test/java').matching { include '**/*Test.java' }.each { f ->
+    def name = file('src/test/java').toPath().relativize(f.toPath()).toString().replace(File.separator, '.').replaceFirst(/\.java$/, '')
+    def unit = tasks.register('check' + f.name.replace('.java',''), JavaExec) {
+        dependsOn testClasses
+        classpath = sourceSets.test.runtimeClasspath + configurations.compileClasspath
+        if (name.endsWith('.NativeFieldsTest') || name.endsWith('.CharterTest') || name.endsWith('.PlantLogisticsTest') || name.endsWith('.PlantBuildingTest') || name.endsWith('.IndustrialHallTest') || name.endsWith('.PressShopTest') || name.endsWith('.FactoryTest') || name.endsWith('.DockTest') || name.endsWith('.PierPlacementTest') || name.endsWith('.WharfTest') || name.endsWith('.YardPreviewTest') || name.endsWith('.ShipyardTest') || name.endsWith('.FreighterTest') || name.endsWith('.CargoGateTest')) {
+            // The vanilla registry bootstrap reads version.json and language resources.
+            classpath += fileTree(layout.buildDirectory.dir('moddev/artifacts')) {
+                include '*-client-extra-aka-minecraft-resources.jar'
+            }
+        }
+        mainClass = name
+        enableAssertions = true
+    }
+    tasks.named('test') { dependsOn unit }
+    tasks.named('check') { dependsOn unit }
+}
+

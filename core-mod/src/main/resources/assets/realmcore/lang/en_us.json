@@ -1,0 +1,15 @@
+{
+  "item.realmcore.construction_ledger": "Construction Ledger",
+  "item.realmcore.construction_ledger.help": "Use on a native building hut to inspect your hand-built blueprint.",
+  "item.realmcore.construction_ledger.finish": "Sneak-use to request completion after the structure passes inspection. It places no blocks for you.",
+  "item.realmcore.founding_charter": "Founding Charter",
+  "item.realmcore.founding_charter.help": "Use to claim one native Supply Camp per player/world; keep this reusable charter.",
+  "item.realmcore.founding_charter.factory_help": "Use to claim a Supply Camp and Starter Factory Blueprint once per world. Keep the charter.",
+  "item.realmcore.founding_charter.bind": "Sneak-use on your created Town Hall to bind the kingdom's first town.",
+  "message.realmcore.starter.need_slots": "Clear %s inventory slot(s) to claim the complete starter kit.",
+  "message.realmcore.starter.delivery_failed": "The starter claim was recorded, but delivery failed. Your charter is intact. Missing kit items can be crafted.",
+  "message.realmcore.starter.claimed": "Claimed your Supply Camp. Keep the charter for founding and binding guidance.",
+  "message.realmcore.starter.claimed_with_blueprint": "Claimed your Supply Camp and Starter Factory Blueprint. Found your colony first, then read the blueprint for the build site and required materials.",
+  "message.realmcore.starter.already_claimed": "You already claimed this world's Supply Camp. A replacement can be crafted using the MineColonies recipe.",
+  "message.realmcore.starter.already_claimed_with_blueprint": "You already claimed this world's starter kit. Replacement camps and factory blueprints can be crafted."
+}
