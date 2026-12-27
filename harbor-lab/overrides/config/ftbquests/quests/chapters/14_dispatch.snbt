@@ -1,0 +1,261 @@
+{
+  "id": "410000000000000E",
+  "filename": "14_dispatch",
+  "order_index": 13,
+  "group": "4400000000000002",
+  "icon": {
+    "id": "create:package_frogport"
+  },
+  "default_quest_shape": "circle",
+  "default_quest_size": 1.0,
+  "consume_items": false,
+  "progression_mode": "linear",
+  "quests": [
+    {
+      "id": "42000000000E0001",
+      "x": -5.0,
+      "y": 0.0,
+      "icon": {
+        "id": "create:packager"
+      },
+      "shape": "hexagon",
+      "size": 1.12,
+      "optional": false,
+      "tasks": [
+        {
+          "id": "4300000E00010001",
+          "type": "advancement",
+          "advancement": "create:packager",
+          "criterion": "",
+          "icon": {
+            "id": "create:packager"
+          }
+        }
+      ]
+    },
+    {
+      "id": "42000000000E0002",
+      "x": -3.0,
+      "y": -1.5,
+      "icon": {
+        "id": "create:chain_conveyor"
+      },
+      "shape": "hexagon",
+      "size": 1.12,
+      "optional": false,
+      "dependencies": [
+        "42000000000E0001"
+      ],
+      "tasks": [
+        {
+          "id": "4300000E00020001",
+          "type": "observation",
+          "observation_type": "block",
+          "observe_type": 0,
+          "timer": 20,
+          "to_observe": "create:chain_conveyor",
+          "icon": {
+            "id": "create:chain_conveyor"
+          }
+        }
+      ]
+    },
+    {
+      "id": "42000000000E0003",
+      "x": -1.0,
+      "y": -1.5,
+      "icon": {
+        "id": "create:package_frogport"
+      },
+      "shape": "hexagon",
+      "size": 1.12,
+      "optional": false,
+      "dependencies": [
+        "42000000000E0002"
+      ],
+      "tasks": [
+        {
+          "id": "4300000E00030001",
+          "type": "advancement",
+          "advancement": "create:frogport",
+          "criterion": "",
+          "icon": {
+            "id": "create:package_frogport"
+          }
+        }
+      ]
+    },
+    {
+      "id": "42000000000E0004",
+      "x": -3.0,
+      "y": 1.5,
+      "icon": {
+        "id": "create:stock_link"
+      },
+      "shape": "hexagon",
+      "size": 1.12,
+      "optional": false,
+      "dependencies": [
+        "42000000000E0001"
+      ],
+      "tasks": [
+        {
+          "id": "4300000E00040001",
+          "type": "item",
+          "item": {
+            "id": "create:stock_link",
+            "count": 1
+          },
+          "count": 1,
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "42000000000E0005",
+      "x": -1.0,
+      "y": 1.5,
+      "icon": {
+        "id": "create:stock_ticker"
+      },
+      "shape": "hexagon",
+      "size": 1.12,
+      "optional": false,
+      "dependencies": [
+        "42000000000E0004"
+      ],
+      "tasks": [
+        {
+          "id": "4300000E00050001",
+          "type": "advancement",
+          "advancement": "create:stock_ticker",
+          "criterion": "",
+          "icon": {
+            "id": "create:stock_ticker"
+          }
+        }
+      ]
+    },
+    {
+      "id": "42000000000E0006",
+      "x": 1.0,
+      "y": 0.0,
+      "icon": {
+        "id": "create:factory_gauge"
+      },
+      "shape": "gear",
+      "size": 1.18,
+      "optional": false,
+      "dependencies": [
+        "42000000000E0003",
+        "42000000000E0005"
+      ],
+      "tasks": [
+        {
+          "id": "4300000E00060001",
+          "type": "advancement",
+          "advancement": "create:factory_gauge",
+          "criterion": "",
+          "icon": {
+            "id": "create:factory_gauge"
+          }
+        }
+      ]
+    },
+    {
+      "id": "42000000000E0007",
+      "x": 3.0,
+      "y": 0.0,
+      "icon": {
+        "id": "thesettler_x_create:blockhutcreateshop"
+      },
+      "shape": "hexagon",
+      "size": 1.12,
+      "optional": false,
+      "dependencies": [
+        "42000000000E0006"
+      ],
+      "tasks": [
+        {
+          "id": "4300000E00070001",
+          "type": "item",
+          "item": {
+            "id": "thesettler_x_create:blockhutcreateshop",
+            "count": 1
+          },
+          "count": 1,
+          "consume_items": false
+        },
+        {
+          "id": "4300000E00070002",
+          "type": "item",
+          "item": {
+            "id": "thesettler_x_create:create_shop_output",
+            "count": 1
+          },
+          "count": 1,
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "42000000000E0008",
+      "x": 5.0,
+      "y": 0.0,
+      "icon": {
+        "id": "thesettler_x_create:network_link_tuner"
+      },
+      "shape": "diamond",
+      "size": 1.36,
+      "optional": false,
+      "dependencies": [
+        "42000000000E0007"
+      ],
+      "tasks": [
+        {
+          "id": "4300000E00080001",
+          "type": "item",
+          "item": {
+            "id": "thesettler_x_create:network_link_tuner",
+            "count": 1
+          },
+          "count": 1,
+          "consume_items": false
+        },
+        {
+          "id": "4300000E00080002",
+          "type": "item",
+          "item": {
+            "id": "thesettler_x_create:colony_packager",
+            "count": 1
+          },
+          "count": 1,
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "42000000000E0009",
+      "x": 5.0,
+      "y": 2.5,
+      "icon": {
+        "id": "minecolonies:clipboard"
+      },
+      "shape": "circle",
+      "size": 0.93,
+      "optional": true,
+      "dependencies": [
+        "42000000000E0008"
+      ],
+      "tasks": [
+        {
+          "id": "4300000E00090001",
+          "type": "checkmark",
+          "icon": {
+            "id": "minecolonies:clipboard"
+          }
+        }
+      ]
+    }
+  ]
+}

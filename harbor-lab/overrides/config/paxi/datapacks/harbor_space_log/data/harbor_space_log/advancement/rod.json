@@ -1,0 +1,30 @@
+{
+  "criteria": {
+    "end_rod": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:end_rod"
+          }
+        ]
+      }
+    },
+    "portal_wand": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "immersive_portals:portal_wand"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "end_rod",
+      "portal_wand"
+    ]
+  ]
+}

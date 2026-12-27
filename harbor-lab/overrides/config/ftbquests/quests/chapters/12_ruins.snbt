@@ -1,0 +1,283 @@
+{
+  "id": "410000000000000C",
+  "filename": "12_ruins",
+  "order_index": 11,
+  "group": "4400000000000002",
+  "icon": {
+    "id": "minecraft:spyglass"
+  },
+  "default_quest_shape": "circle",
+  "default_quest_size": 1.0,
+  "consume_items": false,
+  "progression_mode": "linear",
+  "quests": [
+    {
+      "id": "42000000000C0001",
+      "x": -5.0,
+      "y": 0.0,
+      "icon": {
+        "id": "minecraft:compass"
+      },
+      "shape": "hexagon",
+      "size": 1.12,
+      "optional": false,
+      "tasks": [
+        {
+          "id": "4300000C00010001",
+          "type": "item",
+          "item": {
+            "id": "minecraft:compass",
+            "count": 1
+          },
+          "count": 1,
+          "consume_items": false
+        },
+        {
+          "id": "4300000C00010002",
+          "type": "item",
+          "item": {
+            "id": "minecraft:torch",
+            "count": 1
+          },
+          "count": 8,
+          "consume_items": false
+        },
+        {
+          "id": "4300000C00010003",
+          "type": "item",
+          "item": {
+            "id": "minecraft:bread",
+            "count": 1
+          },
+          "count": 3,
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "42000000000C0002",
+      "x": -2.5,
+      "y": -3.0,
+      "icon": {
+        "id": "minecraft:lantern"
+      },
+      "shape": "hexagon",
+      "size": 1.12,
+      "optional": false,
+      "dependencies": [
+        "42000000000C0001"
+      ],
+      "tasks": [
+        {
+          "id": "4300000C00020001",
+          "type": "advancement",
+          "advancement": "harbor_chronicle:any_inn",
+          "criterion": "",
+          "icon": {
+            "id": "minecraft:lantern"
+          }
+        }
+      ]
+    },
+    {
+      "id": "42000000000C0003",
+      "x": 1.0,
+      "y": -1.25,
+      "icon": {
+        "id": "minecraft:chest_minecart"
+      },
+      "shape": "hexagon",
+      "size": 1.12,
+      "optional": false,
+      "dependencies": [
+        "42000000000C0001"
+      ],
+      "tasks": [
+        {
+          "id": "4300000C00030001",
+          "type": "advancement",
+          "advancement": "harbor_chronicle:any_shaft",
+          "criterion": "",
+          "icon": {
+            "id": "minecraft:chest_minecart"
+          }
+        }
+      ]
+    },
+    {
+      "id": "42000000000C0004",
+      "x": -2.5,
+      "y": 3.0,
+      "icon": {
+        "id": "create:cogwheel"
+      },
+      "shape": "hexagon",
+      "size": 1.12,
+      "optional": false,
+      "dependencies": [
+        "42000000000C0001"
+      ],
+      "tasks": [
+        {
+          "id": "4300000C00040001",
+          "type": "advancement",
+          "advancement": "harbor_chronicle:any_workshop",
+          "criterion": "",
+          "icon": {
+            "id": "create:cogwheel"
+          }
+        }
+      ]
+    },
+    {
+      "id": "42000000000C0005",
+      "x": 1.0,
+      "y": -3.0,
+      "icon": {
+        "id": "artifacts:crystal_heart"
+      },
+      "shape": "circle",
+      "size": 0.93,
+      "optional": true,
+      "dependencies": [
+        "42000000000C0001"
+      ],
+      "tasks": [
+        {
+          "id": "4300000C00050001",
+          "type": "advancement",
+          "advancement": "artifacts:amateur_archaeologist",
+          "criterion": "",
+          "icon": {
+            "id": "artifacts:crystal_heart"
+          }
+        }
+      ]
+    },
+    {
+      "id": "42000000000C0006",
+      "x": 4.0,
+      "y": -3.0,
+      "icon": {
+        "id": "minecraft:chest"
+      },
+      "shape": "circle",
+      "size": 0.93,
+      "optional": true,
+      "dependencies": [
+        "42000000000C0005"
+      ],
+      "tasks": [
+        {
+          "id": "4300000C00060001",
+          "type": "advancement",
+          "advancement": "artifacts:chest_slayer",
+          "criterion": "",
+          "icon": {
+            "id": "minecraft:chest"
+          }
+        }
+      ]
+    },
+    {
+      "id": "42000000000C0007",
+      "x": 1.0,
+      "y": 2.8,
+      "icon": {
+        "id": "minecraft:soul_lantern"
+      },
+      "shape": "hexagon",
+      "size": 1.12,
+      "optional": false,
+      "dependencies": [
+        "42000000000C0001"
+      ],
+      "tasks": [
+        {
+          "id": "4300000C00070001",
+          "type": "advancement",
+          "advancement": "harbor_chronicle:any_sanctuary",
+          "criterion": "",
+          "icon": {
+            "id": "minecraft:soul_lantern"
+          }
+        }
+      ]
+    },
+    {
+      "id": "42000000000C0008",
+      "x": 1.0,
+      "y": 0.6,
+      "icon": {
+        "id": "minecraft:chiseled_tuff"
+      },
+      "shape": "hexagon",
+      "size": 1.12,
+      "optional": false,
+      "dependencies": [
+        "42000000000C0001"
+      ],
+      "tasks": [
+        {
+          "id": "4300000C00080001",
+          "type": "advancement",
+          "advancement": "minecraft:adventure/minecraft_trials_edition",
+          "criterion": "",
+          "icon": {
+            "id": "minecraft:chiseled_tuff"
+          }
+        }
+      ]
+    },
+    {
+      "id": "42000000000C0009",
+      "x": 4.0,
+      "y": 0.6,
+      "icon": {
+        "id": "minecraft:trial_key"
+      },
+      "shape": "diamond",
+      "size": 1.36,
+      "optional": false,
+      "dependencies": [
+        "42000000000C0008"
+      ],
+      "tasks": [
+        {
+          "id": "4300000C00090001",
+          "type": "advancement",
+          "advancement": "minecraft:adventure/under_lock_and_key",
+          "criterion": "",
+          "icon": {
+            "id": "minecraft:trial_key"
+          }
+        }
+      ]
+    },
+    {
+      "id": "42000000000C000A",
+      "x": 4.0,
+      "y": 2.8,
+      "icon": {
+        "id": "minecraft:skeleton_skull"
+      },
+      "shape": "circle",
+      "size": 0.93,
+      "optional": true,
+      "dependencies": [
+        "42000000000C0007"
+      ],
+      "tasks": [
+        {
+          "id": "4300000C000A0001",
+          "type": "advancement",
+          "advancement": "irons_spellbooks:irons_spellbooks/enter_catacombs",
+          "criterion": "",
+          "icon": {
+            "id": "minecraft:skeleton_skull"
+          }
+        }
+      ]
+    }
+  ]
+}

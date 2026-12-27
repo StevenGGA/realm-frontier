@@ -1,0 +1,15 @@
+{
+  "criteria": {
+    "citizens_250": {
+      "trigger": "minecolonies:colony_population",
+      "conditions": {
+        "population_count": 250
+      }
+    }
+  },
+  "requirements": [
+    [
+      "citizens_250"
+    ]
+  ]
+}

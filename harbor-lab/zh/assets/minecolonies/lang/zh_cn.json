@@ -1,0 +1,4 @@
+{
+ "tile.blockhut.messagenopermission": "您无权在 %s 中打开小屋。",
+ "tile.blockhut.messagenopermissionplace": "您无权在 %s 中放置小屋。"
+}

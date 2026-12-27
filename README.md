@@ -1,6 +1,12 @@
 # 列国纪元 · Realm Frontier
 
-> **当前分支为 1.7 在研代码。** [从这里了解已做的改动、尚未通过的开局和下一步验证](docs/DEVELOP.md)。试玩与稳定开发基线见 [main](https://github.com/StevenGGA/realm-frontier/tree/main)。
+> **澄港 05 · 空间工程** ｜ [客户端和服务端下载](https://github.com/StevenGGA/realm-frontier/releases/tag/harbor-lab-v0.5.0) · [整合包源码和构建](harbor-lab/) · [七章主线和七条旅程](harbor-lab/overrides/任务总览.md)
+>
+> 本分支的整合包独立放在 `harbor-lab/`，无需编译根工程，不加载 Realm 系列自研模组。下文是原有 1.7 开发工程的说明。
+
+## 原有 1.7 开发工程
+
+> [从这里了解已做的改动、尚未通过的开局和下一步验证](docs/DEVELOP.md)。试玩与稳定开发基线见 [main](https://github.com/StevenGGA/realm-frontier/tree/main)。
 
 在 Minecraft 的魔法工业革命时代，玩家从第一棵树起步，作为领主规划道路和街区，带领居民建造一座港都。个人成长线允许玩家悟出术式，工厂使用 Create 传动和实际库存。当前重点是单一国家的发展。
 

@@ -1,0 +1,15 @@
+{
+ "create.gui.stock_keeper.click_to_cycle": "点击循环切换",
+ "create.gui.stock_keeper.jei_sync.none": "不同步",
+ "create.gui.stock_keeper.jei_sync.none.description": "仓库管理员与配方查看器的搜索互不影响",
+ "create.gui.stock_keeper.jei_sync.sync_both": "双向同步搜索",
+ "create.gui.stock_keeper.jei_sync.sync_both.description": "仓库管理员与配方查看器的搜索内容彼此同步",
+ "create.gui.stock_keeper.jei_sync.sync_from_jei": "从配方查看器同步",
+ "create.gui.stock_keeper.jei_sync.sync_from_jei.description": "仓库管理员会跟随配方查看器的搜索内容",
+ "create.gui.stock_keeper.jei_sync.sync_from_stock_keeper": "从仓库管理员同步",
+ "create.gui.stock_keeper.jei_sync.sync_from_stock_keeper.description": "配方查看器会跟随仓库管理员的搜索内容",
+ "create.keyinfo.alt_modifier": "Alt 组合键",
+ "create.keyinfo.ctrl_modifier": "Ctrl 组合键",
+ "create.keyinfo.shift_modifier": "Shift 组合键",
+ "tag.item.c.foods.dough.wheat": "小麦面团"
+}

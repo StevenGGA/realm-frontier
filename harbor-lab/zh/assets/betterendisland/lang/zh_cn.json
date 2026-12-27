@@ -1,0 +1,15 @@
+{
+ "text.autoconfig.betterendisland-fabric-1_21.option.general.playBellSound": "播放钟声",
+ "text.autoconfig.betterendisland-fabric-1_21.option.general.playBellSound.@Tooltip": "是否在首次召唤末影龙前和复活末影龙时播放钟声",
+ "text.autoconfig.betterendisland-fabric-1_21.option.general.resummonedDragonDropsEgg": "复活的末影龙掉落龙蛋",
+ "text.autoconfig.betterendisland-fabric-1_21.option.general.resummonedDragonDropsEgg.@Tooltip": "是否每次击败末影龙都会掉落龙蛋",
+ "text.autoconfig.betterendisland-fabric-1_21.option.general.spawnCentralTowerInitially": "首次生成中央塔",
+ "text.autoconfig.betterendisland-fabric-1_21.option.general.spawnCentralTowerInitially.@Tooltip": "是否在首次生成末地时生成中央塔",
+ "text.autoconfig.betterendisland-fabric-1_21.option.general.spawnCentralTowerOnResummon": "复活末影龙时重建中央塔",
+ "text.autoconfig.betterendisland-fabric-1_21.option.general.spawnCentralTowerOnResummon.@Tooltip": "是否在复活末影龙时重新生成中央塔",
+ "text.autoconfig.betterendisland-fabric-1_21.option.general.useVanillaEndGateways": "生成原版末地折跃门",
+ "text.autoconfig.betterendisland-fabric-1_21.option.general.useVanillaEndGateways.@Tooltip": "是否在末地生成原版末地折跃门，取代改造后的折跃门",
+ "text.autoconfig.betterendisland-fabric-1_21.option.general.useVanillaSpawnPlatform": "生成原版黑曜石平台",
+ "text.autoconfig.betterendisland-fabric-1_21.option.general.useVanillaSpawnPlatform.@Tooltip": "是否在末地生成原版黑曜石平台，取代改造后的平台",
+ "text.autoconfig.betterendisland-fabric-1_21.title": "YUNG 的末地主岛优化"
+}

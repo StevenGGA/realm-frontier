@@ -1,0 +1,297 @@
+{
+  "id": "4100000000000008",
+  "filename": "08_forge",
+  "order_index": 7,
+  "group": "4400000000000002",
+  "icon": {
+    "id": "tconstruct:tinkers_anvil"
+  },
+  "default_quest_shape": "circle",
+  "default_quest_size": 1.0,
+  "consume_items": false,
+  "progression_mode": "linear",
+  "quests": [
+    {
+      "id": "4200000000080001",
+      "x": -5.0,
+      "y": 0.0,
+      "icon": {
+        "id": "tconstruct:part_builder"
+      },
+      "shape": "hexagon",
+      "size": 1.12,
+      "optional": false,
+      "tasks": [
+        {
+          "id": "4300000800010001",
+          "type": "advancement",
+          "advancement": "tconstruct:tools/part_builder",
+          "criterion": "",
+          "icon": {
+            "id": "tconstruct:part_builder"
+          }
+        }
+      ]
+    },
+    {
+      "id": "4200000000080002",
+      "x": -3.0,
+      "y": -1.5,
+      "icon": {
+        "id": "tconstruct:pick_head"
+      },
+      "shape": "hexagon",
+      "size": 1.12,
+      "optional": false,
+      "dependencies": [
+        "4200000000080001"
+      ],
+      "tasks": [
+        {
+          "id": "4300000800020001",
+          "type": "advancement",
+          "advancement": "tconstruct:tools/make_part",
+          "criterion": "",
+          "icon": {
+            "id": "tconstruct:pick_head"
+          }
+        }
+      ]
+    },
+    {
+      "id": "4200000000080003",
+      "x": -3.0,
+      "y": 1.5,
+      "icon": {
+        "id": "tconstruct:tinker_station"
+      },
+      "shape": "hexagon",
+      "size": 1.12,
+      "optional": false,
+      "dependencies": [
+        "4200000000080001"
+      ],
+      "tasks": [
+        {
+          "id": "4300000800030001",
+          "type": "advancement",
+          "advancement": "tconstruct:tools/tinker_station",
+          "criterion": "",
+          "icon": {
+            "id": "tconstruct:tinker_station"
+          }
+        }
+      ]
+    },
+    {
+      "id": "4200000000080004",
+      "x": -1.0,
+      "y": 0.0,
+      "icon": {
+        "id": "tconstruct:pickaxe"
+      },
+      "shape": "hexagon",
+      "size": 1.12,
+      "optional": false,
+      "dependencies": [
+        "4200000000080002",
+        "4200000000080003"
+      ],
+      "tasks": [
+        {
+          "id": "4300000800040001",
+          "type": "advancement",
+          "advancement": "tconstruct:tools/tinker_tool",
+          "criterion": "",
+          "icon": {
+            "id": "tconstruct:pickaxe"
+          }
+        }
+      ]
+    },
+    {
+      "id": "4200000000080005",
+      "x": 1.0,
+      "y": 0.0,
+      "icon": {
+        "id": "tconstruct:seared_melter"
+      },
+      "shape": "hexagon",
+      "size": 1.12,
+      "optional": false,
+      "dependencies": [
+        "4200000000080004"
+      ],
+      "tasks": [
+        {
+          "id": "4300000800050001",
+          "type": "advancement",
+          "advancement": "tconstruct:smeltery/melter",
+          "criterion": "",
+          "icon": {
+            "id": "tconstruct:seared_melter"
+          }
+        }
+      ]
+    },
+    {
+      "id": "4200000000080006",
+      "x": 3.0,
+      "y": 0.0,
+      "icon": {
+        "id": "tconstruct:smeltery_controller"
+      },
+      "shape": "hexagon",
+      "size": 1.12,
+      "optional": false,
+      "dependencies": [
+        "4200000000080005"
+      ],
+      "tasks": [
+        {
+          "id": "4300000800060001",
+          "type": "advancement",
+          "advancement": "tconstruct:smeltery/structure",
+          "criterion": "",
+          "icon": {
+            "id": "tconstruct:smeltery_controller"
+          }
+        }
+      ]
+    },
+    {
+      "id": "4200000000080007",
+      "x": 5.0,
+      "y": 0.0,
+      "icon": {
+        "id": "tconstruct:tinkers_anvil"
+      },
+      "shape": "diamond",
+      "size": 1.36,
+      "optional": false,
+      "dependencies": [
+        "4200000000080006"
+      ],
+      "tasks": [
+        {
+          "id": "4300000800070001",
+          "type": "advancement",
+          "advancement": "tconstruct:smeltery/tinkers_anvil",
+          "criterion": "",
+          "icon": {
+            "id": "tconstruct:tinkers_anvil"
+          }
+        },
+        {
+          "id": "4300000800070002",
+          "type": "advancement",
+          "advancement": "tconstruct:smeltery/tool_forge",
+          "criterion": "",
+          "icon": {
+            "id": "tconstruct:tinkers_anvil"
+          }
+        }
+      ]
+    },
+    {
+      "id": "4200000000080008",
+      "x": 1.0,
+      "y": -2.0,
+      "icon": {
+        "id": "minecraft:redstone"
+      },
+      "shape": "circle",
+      "size": 0.93,
+      "optional": true,
+      "dependencies": [
+        "4200000000080004"
+      ],
+      "tasks": [
+        {
+          "id": "4300000800080001",
+          "type": "advancement",
+          "advancement": "tconstruct:tools/modified",
+          "criterion": "",
+          "icon": {
+            "id": "minecraft:redstone"
+          }
+        }
+      ]
+    },
+    {
+      "id": "4200000000080009",
+      "x": 3.0,
+      "y": 2.0,
+      "icon": {
+        "id": "tconstruct:tool_handle_sand_cast"
+      },
+      "shape": "circle",
+      "size": 0.93,
+      "optional": true,
+      "dependencies": [
+        "4200000000080005"
+      ],
+      "tasks": [
+        {
+          "id": "4300000800090001",
+          "type": "advancement",
+          "advancement": "tconstruct:smeltery/sand_casting",
+          "criterion": "",
+          "icon": {
+            "id": "tconstruct:tool_handle_sand_cast"
+          }
+        }
+      ]
+    },
+    {
+      "id": "420000000008000A",
+      "x": 5.0,
+      "y": 2.0,
+      "icon": {
+        "id": "tconstruct:pick_head_cast"
+      },
+      "shape": "circle",
+      "size": 0.93,
+      "optional": true,
+      "dependencies": [
+        "4200000000080009"
+      ],
+      "tasks": [
+        {
+          "id": "43000008000A0001",
+          "type": "advancement",
+          "advancement": "tconstruct:smeltery/gold_casting",
+          "criterion": "",
+          "icon": {
+            "id": "tconstruct:pick_head_cast"
+          }
+        }
+      ]
+    },
+    {
+      "id": "420000000008000B",
+      "x": 5.0,
+      "y": -2.0,
+      "icon": {
+        "id": "tconstruct:foundry_controller"
+      },
+      "shape": "circle",
+      "size": 0.93,
+      "optional": true,
+      "dependencies": [
+        "4200000000080006"
+      ],
+      "tasks": [
+        {
+          "id": "43000008000B0001",
+          "type": "advancement",
+          "advancement": "tconstruct:foundry/structure",
+          "criterion": "",
+          "icon": {
+            "id": "tconstruct:foundry_controller"
+          }
+        }
+      ]
+    }
+  ]
+}

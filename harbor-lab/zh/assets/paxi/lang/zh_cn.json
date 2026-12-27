@@ -1,0 +1,5 @@
+{
+ "text.autoconfig.paxi-fabric-1_21.title": "Paxi",
+ "text.autoconfig.paxi-fabric-1_21.option.general.loadFromBaseDatapacksDirectory": "从游戏根目录的 datapacks 文件夹加载",
+ "text.autoconfig.paxi-fabric-1_21.option.general.loadFromBaseDatapacksDirectory.@Tooltip": "是否让 Paxi 同时强制加载 Minecraft 根目录下 datapacks 文件夹中的所有数据包。此选项用于兼容 CurseForge 的新数据包系统。"
+}

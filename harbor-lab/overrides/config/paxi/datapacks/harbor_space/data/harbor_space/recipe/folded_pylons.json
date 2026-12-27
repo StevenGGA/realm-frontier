@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "BFB",
+    "GCG",
+    "BFB"
+  ],
+  "key": {
+    "B": {
+      "item": "minecraft:end_stone_bricks"
+    },
+    "F": {
+      "item": "ae2:fluix_crystal"
+    },
+    "G": {
+      "item": "ae2:quartz_glass"
+    },
+    "C": {
+      "item": "minecraft:popped_chorus_fruit"
+    }
+  },
+  "result": {
+    "id": "ae2:spatial_pylon",
+    "count": 2
+  }
+}

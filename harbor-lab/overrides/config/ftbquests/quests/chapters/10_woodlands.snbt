@@ -1,0 +1,322 @@
+{
+  "id": "410000000000000A",
+  "filename": "10_woodlands",
+  "order_index": 9,
+  "group": "4400000000000002",
+  "icon": {
+    "id": "twilightforest:magic_map"
+  },
+  "default_quest_shape": "circle",
+  "default_quest_size": 1.0,
+  "consume_items": false,
+  "progression_mode": "linear",
+  "quests": [
+    {
+      "id": "42000000000A0001",
+      "x": -6.0,
+      "y": 0.0,
+      "icon": {
+        "id": "minecraft:diamond"
+      },
+      "shape": "hexagon",
+      "size": 1.12,
+      "optional": false,
+      "tasks": [
+        {
+          "id": "4300000A00010001",
+          "type": "dimension",
+          "dimension": "twilightforest:twilight_forest",
+          "icon": {
+            "id": "minecraft:diamond"
+          }
+        }
+      ]
+    },
+    {
+      "id": "42000000000A0002",
+      "x": -4.0,
+      "y": 0.0,
+      "icon": {
+        "id": "twilightforest:naga_scale"
+      },
+      "shape": "hexagon",
+      "size": 1.12,
+      "optional": false,
+      "dependencies": [
+        "42000000000A0001"
+      ],
+      "tasks": [
+        {
+          "id": "4300000A00020001",
+          "type": "advancement",
+          "advancement": "twilightforest:progress_naga",
+          "criterion": "",
+          "icon": {
+            "id": "twilightforest:naga_scale"
+          }
+        }
+      ]
+    },
+    {
+      "id": "42000000000A0003",
+      "x": -2.0,
+      "y": 0.0,
+      "icon": {
+        "id": "twilightforest:twilight_scepter"
+      },
+      "shape": "hexagon",
+      "size": 1.12,
+      "optional": false,
+      "dependencies": [
+        "42000000000A0002"
+      ],
+      "tasks": [
+        {
+          "id": "4300000A00030001",
+          "type": "advancement",
+          "advancement": "twilightforest:progress_lich",
+          "criterion": "",
+          "icon": {
+            "id": "twilightforest:twilight_scepter"
+          }
+        }
+      ]
+    },
+    {
+      "id": "42000000000A0004",
+      "x": 0.0,
+      "y": -2.5,
+      "icon": {
+        "id": "minecraft:mushroom_stew"
+      },
+      "shape": "hexagon",
+      "size": 1.12,
+      "optional": false,
+      "dependencies": [
+        "42000000000A0003"
+      ],
+      "tasks": [
+        {
+          "id": "4300000A00040001",
+          "type": "advancement",
+          "advancement": "twilightforest:progress_labyrinth",
+          "criterion": "",
+          "icon": {
+            "id": "minecraft:mushroom_stew"
+          }
+        }
+      ]
+    },
+    {
+      "id": "42000000000A0005",
+      "x": 2.0,
+      "y": -2.5,
+      "icon": {
+        "id": "twilightforest:hydra_trophy"
+      },
+      "shape": "hexagon",
+      "size": 1.12,
+      "optional": false,
+      "dependencies": [
+        "42000000000A0004"
+      ],
+      "tasks": [
+        {
+          "id": "4300000A00050001",
+          "type": "advancement",
+          "advancement": "twilightforest:progress_hydra",
+          "criterion": "",
+          "icon": {
+            "id": "twilightforest:hydra_trophy"
+          }
+        }
+      ]
+    },
+    {
+      "id": "42000000000A0006",
+      "x": 0.0,
+      "y": 0.0,
+      "icon": {
+        "id": "twilightforest:knight_phantom_trophy"
+      },
+      "shape": "hexagon",
+      "size": 1.12,
+      "optional": false,
+      "dependencies": [
+        "42000000000A0003"
+      ],
+      "tasks": [
+        {
+          "id": "4300000A00060001",
+          "type": "advancement",
+          "advancement": "twilightforest:progress_trophy_pedestal",
+          "criterion": "",
+          "icon": {
+            "id": "twilightforest:knight_phantom_trophy"
+          }
+        },
+        {
+          "id": "4300000A00060002",
+          "type": "advancement",
+          "advancement": "twilightforest:progress_knights",
+          "criterion": "",
+          "icon": {
+            "id": "twilightforest:knight_phantom_trophy"
+          }
+        }
+      ]
+    },
+    {
+      "id": "42000000000A0007",
+      "x": 2.0,
+      "y": 0.0,
+      "icon": {
+        "id": "twilightforest:ur_ghast_trophy"
+      },
+      "shape": "hexagon",
+      "size": 1.12,
+      "optional": false,
+      "dependencies": [
+        "42000000000A0006"
+      ],
+      "tasks": [
+        {
+          "id": "4300000A00070001",
+          "type": "advancement",
+          "advancement": "twilightforest:progress_ur_ghast",
+          "criterion": "",
+          "icon": {
+            "id": "twilightforest:ur_ghast_trophy"
+          }
+        }
+      ]
+    },
+    {
+      "id": "42000000000A0008",
+      "x": 0.0,
+      "y": 2.5,
+      "icon": {
+        "id": "twilightforest:alpha_yeti_fur"
+      },
+      "shape": "hexagon",
+      "size": 1.12,
+      "optional": false,
+      "dependencies": [
+        "42000000000A0003"
+      ],
+      "tasks": [
+        {
+          "id": "4300000A00080001",
+          "type": "advancement",
+          "advancement": "twilightforest:progress_yeti",
+          "criterion": "",
+          "icon": {
+            "id": "twilightforest:alpha_yeti_fur"
+          }
+        }
+      ]
+    },
+    {
+      "id": "42000000000A0009",
+      "x": 2.0,
+      "y": 2.5,
+      "icon": {
+        "id": "twilightforest:snow_queen_trophy"
+      },
+      "shape": "hexagon",
+      "size": 1.12,
+      "optional": false,
+      "dependencies": [
+        "42000000000A0008"
+      ],
+      "tasks": [
+        {
+          "id": "4300000A00090001",
+          "type": "advancement",
+          "advancement": "twilightforest:progress_glacier",
+          "criterion": "",
+          "icon": {
+            "id": "twilightforest:snow_queen_trophy"
+          }
+        }
+      ]
+    },
+    {
+      "id": "42000000000A000A",
+      "x": 4.0,
+      "y": 0.0,
+      "icon": {
+        "id": "twilightforest:uberous_soil"
+      },
+      "shape": "hexagon",
+      "size": 1.12,
+      "optional": false,
+      "dependencies": [
+        "42000000000A0005",
+        "42000000000A0007",
+        "42000000000A0009"
+      ],
+      "tasks": [
+        {
+          "id": "4300000A000A0001",
+          "type": "advancement",
+          "advancement": "twilightforest:progress_merge",
+          "criterion": "",
+          "icon": {
+            "id": "twilightforest:uberous_soil"
+          }
+        }
+      ]
+    },
+    {
+      "id": "42000000000A000B",
+      "x": 6.0,
+      "y": 0.0,
+      "icon": {
+        "id": "twilightforest:lamp_of_cinders"
+      },
+      "shape": "diamond",
+      "size": 1.36,
+      "optional": false,
+      "dependencies": [
+        "42000000000A000A"
+      ],
+      "tasks": [
+        {
+          "id": "4300000A000B0001",
+          "type": "advancement",
+          "advancement": "twilightforest:progress_troll",
+          "criterion": "",
+          "icon": {
+            "id": "twilightforest:lamp_of_cinders"
+          }
+        }
+      ]
+    },
+    {
+      "id": "42000000000A000C",
+      "x": -4.0,
+      "y": 2.0,
+      "icon": {
+        "id": "twilightforest:magic_map"
+      },
+      "shape": "circle",
+      "size": 0.93,
+      "optional": true,
+      "dependencies": [
+        "42000000000A0001"
+      ],
+      "tasks": [
+        {
+          "id": "4300000A000C0001",
+          "type": "advancement",
+          "advancement": "twilightforest:magic_map",
+          "criterion": "",
+          "icon": {
+            "id": "twilightforest:magic_map"
+          }
+        }
+      ]
+    }
+  ]
+}

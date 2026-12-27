@@ -1,0 +1,9 @@
+{
+ "curios.tooltip.inactive": "未启用的槽位",
+ "commands.curios.drop.success": "已掉落槽位 %s 中属于 %s 的物品",
+ "commands.curios.dropAll.success": "已掉落 %s 的所有槽位物品",
+ "commands.curios.replace.success": "已将槽位 %s 中属于 %s 的物品替换为 %s",
+ "gui.curios.toggle.cosmetics": "切换饰品外观",
+ "gui.curios.page": "第 %d / %d 页",
+ "curios.networking.failed": "饰品网络连接失败"
+}

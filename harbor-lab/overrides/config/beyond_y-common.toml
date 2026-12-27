@@ -1,0 +1,27 @@
+[heights]
+	#Liste des dimensions dont la hauteur max change, au format "dimension=hauteurMax".
+	#hauteurMax = la nouvelle limite de construction (la valeur vanilla de l'Overworld est 320).
+	#  - Arrondie au multiple de 16 supérieur, et plafonnée à 2032 (limite du moteur de Minecraft).
+	#  - Si elle est inférieure ou égale à la hauteur de base de la dimension, rien ne change.
+	#  - Le bas du monde (Y minimum) ne change jamais.
+	#Jokers acceptés :
+	#  "modid:*=1024"  -> toutes les dimensions d'un mod
+	#  "*=1024"        -> toutes les dimensions non listées
+	#  (priorité : nom exact > modid:* > *)
+	#Les ID de toutes les dimensions (y compris moddées) sont écrits dans
+	#config/beyond_y-detected.txt à chaque démarrage de serveur/monde.
+	#Exemples : ["minecraft:overworld=1024", "minecraft:the_end=2032", "rocketnautics:*=1024"]
+	#VALEURS PAR DÉFAUT DES NOUVEAUX MONDES. Chaque monde garde ensuite ses propres hauteurs
+	#dans <monde>/beyond_y.txt (choisies à la création du monde, modifiables en jeu ou avec /beyondy).
+	#Un monde existant sans ce fichier le reçoit à son prochain lancement, à partir de cette liste.
+	dimensions = ["minecraft:overworld=1024"]
+
+[performance]
+	#Optimisation de la génération : au lieu de recalculer le bruit de biome pour chaque
+	#tranche de 16 blocs ajoutée en hauteur (très coûteux), on recopie le biome du haut
+	#du terrain vanilla. Résultat identique en jeu, génération de chunks beaucoup plus rapide.
+	fastUpperBiomes = true
+	#Sauvegarde allégée : les tranches de 16 blocs ajoutées qui ne contiennent que de l'air
+	#ne sont pas écrites sur le disque (elles sont recréées au chargement). Sauvegardes et
+	#chargements de chunks beaucoup plus rapides, fichiers de monde plus petits.
+	leanChunkSaving = true

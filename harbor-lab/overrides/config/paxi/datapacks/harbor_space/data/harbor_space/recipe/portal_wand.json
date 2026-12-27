@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "SQS",
+    "PMP",
+    " R "
+  ],
+  "key": {
+    "S": {
+      "item": "minecraft:shulker_shell"
+    },
+    "Q": {
+      "item": "ae2:quantum_ring"
+    },
+    "P": {
+      "item": "ae2:spatial_pylon"
+    },
+    "M": {
+      "item": "create:precision_mechanism"
+    },
+    "R": {
+      "item": "minecraft:end_rod"
+    }
+  },
+  "result": {
+    "id": "immersive_portals:portal_wand",
+    "count": 1
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "criteria": {
+    "spatial_pylon": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "ae2:spatial_pylon",
+            "count": {
+              "min": 2
+            }
+          }
+        ]
+      }
+    },
+    "portal_wand": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "immersive_portals:portal_wand"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "spatial_pylon",
+      "portal_wand"
+    ]
+  ]
+}

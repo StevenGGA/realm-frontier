@@ -1,0 +1,19 @@
+{
+  "criteria": {
+    "portal_wand": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "immersive_portals:portal_wand"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "portal_wand"
+    ]
+  ]
+}

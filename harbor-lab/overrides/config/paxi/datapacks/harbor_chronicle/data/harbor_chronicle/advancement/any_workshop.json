@@ -1,0 +1,30 @@
+{
+  "criteria": {
+    "any_workshop": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structures": [
+                  "create_structures_arise:createfluidtank",
+                  "create_structures_arise:createlosttrainstation",
+                  "create_structures_arise:minetrain",
+                  "create_structures_arise:windmill"
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "any_workshop"
+    ]
+  ]
+}

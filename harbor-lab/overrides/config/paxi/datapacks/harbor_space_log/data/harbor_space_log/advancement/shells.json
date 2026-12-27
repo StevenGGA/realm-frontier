@@ -1,0 +1,33 @@
+{
+  "criteria": {
+    "shulker_shell": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:shulker_shell",
+            "count": {
+              "min": 2
+            }
+          }
+        ]
+      }
+    },
+    "portal_wand": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "immersive_portals:portal_wand"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "shulker_shell",
+      "portal_wand"
+    ]
+  ]
+}

@@ -1,0 +1,278 @@
+{
+  "id": "4100000000000009",
+  "filename": "09_weave",
+  "order_index": 8,
+  "group": "4400000000000002",
+  "icon": {
+    "id": "ars_n_spells:spell_loom"
+  },
+  "default_quest_shape": "circle",
+  "default_quest_size": 1.0,
+  "consume_items": false,
+  "progression_mode": "linear",
+  "quests": [
+    {
+      "id": "4200000000090001",
+      "x": -5.0,
+      "y": -1.5,
+      "icon": {
+        "id": "ars_nouveau:novice_spell_book"
+      },
+      "shape": "hexagon",
+      "size": 1.12,
+      "optional": false,
+      "tasks": [
+        {
+          "id": "4300000900010001",
+          "type": "advancement",
+          "advancement": "ars_nouveau:novice_spell_book",
+          "criterion": "",
+          "icon": {
+            "id": "ars_nouveau:novice_spell_book"
+          }
+        }
+      ]
+    },
+    {
+      "id": "4200000000090002",
+      "x": -3.0,
+      "y": -1.5,
+      "icon": {
+        "id": "ars_nouveau:source_jar"
+      },
+      "shape": "hexagon",
+      "size": 1.12,
+      "optional": false,
+      "dependencies": [
+        "4200000000090001"
+      ],
+      "tasks": [
+        {
+          "id": "4300000900020001",
+          "type": "advancement",
+          "advancement": "ars_nouveau:source_jar",
+          "criterion": "",
+          "icon": {
+            "id": "ars_nouveau:source_jar"
+          }
+        },
+        {
+          "id": "4300000900020002",
+          "type": "advancement",
+          "advancement": "ars_nouveau:imbuement_chamber",
+          "criterion": "",
+          "icon": {
+            "id": "ars_nouveau:source_jar"
+          }
+        }
+      ]
+    },
+    {
+      "id": "4200000000090003",
+      "x": -5.0,
+      "y": 1.5,
+      "icon": {
+        "id": "irons_spellbooks:common_ink"
+      },
+      "shape": "hexagon",
+      "size": 1.12,
+      "optional": false,
+      "tasks": [
+        {
+          "id": "4300000900030001",
+          "type": "advancement",
+          "advancement": "irons_spellbooks:irons_spellbooks/ink_root",
+          "criterion": "",
+          "icon": {
+            "id": "irons_spellbooks:common_ink"
+          }
+        }
+      ]
+    },
+    {
+      "id": "4200000000090004",
+      "x": -3.0,
+      "y": 1.5,
+      "icon": {
+        "id": "irons_spellbooks:inscription_table"
+      },
+      "shape": "hexagon",
+      "size": 1.12,
+      "optional": false,
+      "dependencies": [
+        "4200000000090003"
+      ],
+      "tasks": [
+        {
+          "id": "4300000900040001",
+          "type": "advancement",
+          "advancement": "irons_spellbooks:irons_spellbooks/make_inscription_table",
+          "criterion": "",
+          "icon": {
+            "id": "irons_spellbooks:inscription_table"
+          }
+        },
+        {
+          "id": "4300000900040002",
+          "type": "advancement",
+          "advancement": "irons_spellbooks:irons_spellbooks/spell_book_iron",
+          "criterion": "",
+          "icon": {
+            "id": "irons_spellbooks:inscription_table"
+          }
+        }
+      ]
+    },
+    {
+      "id": "4200000000090005",
+      "x": -1.0,
+      "y": 0.0,
+      "icon": {
+        "id": "ars_n_spells:spell_loom"
+      },
+      "shape": "gear",
+      "size": 1.18,
+      "optional": false,
+      "dependencies": [
+        "4200000000090004",
+        "4200000000090002"
+      ],
+      "tasks": [
+        {
+          "id": "4300000900050001",
+          "type": "advancement",
+          "advancement": "ars_n_spells:craft_spell_loom",
+          "criterion": "",
+          "icon": {
+            "id": "ars_n_spells:spell_loom"
+          }
+        }
+      ]
+    },
+    {
+      "id": "4200000000090006",
+      "x": 1.0,
+      "y": 0.0,
+      "icon": {
+        "id": "ars_n_spells:blank_scroll"
+      },
+      "shape": "hexagon",
+      "size": 1.12,
+      "optional": false,
+      "dependencies": [
+        "4200000000090005"
+      ],
+      "tasks": [
+        {
+          "id": "4300000900060001",
+          "type": "advancement",
+          "advancement": "ars_n_spells:transcribe_spell",
+          "criterion": "",
+          "icon": {
+            "id": "ars_n_spells:blank_scroll"
+          }
+        }
+      ]
+    },
+    {
+      "id": "4200000000090007",
+      "x": 3.0,
+      "y": 0.0,
+      "icon": {
+        "id": "irons_spellbooks:iron_spell_book"
+      },
+      "shape": "hexagon",
+      "size": 1.12,
+      "optional": false,
+      "dependencies": [
+        "4200000000090006"
+      ],
+      "tasks": [
+        {
+          "id": "4300000900070001",
+          "type": "advancement",
+          "advancement": "ars_n_spells:bind_spell",
+          "criterion": "",
+          "icon": {
+            "id": "irons_spellbooks:iron_spell_book"
+          }
+        }
+      ]
+    },
+    {
+      "id": "4200000000090008",
+      "x": 5.0,
+      "y": 0.0,
+      "icon": {
+        "id": "ars_nouveau:archmage_spell_book"
+      },
+      "shape": "diamond",
+      "size": 1.36,
+      "optional": false,
+      "dependencies": [
+        "4200000000090007"
+      ],
+      "tasks": [
+        {
+          "id": "4300000900080001",
+          "type": "advancement",
+          "advancement": "ars_n_spells:first_cross_cast",
+          "criterion": "",
+          "icon": {
+            "id": "ars_nouveau:archmage_spell_book"
+          }
+        }
+      ]
+    },
+    {
+      "id": "4200000000090009",
+      "x": -1.0,
+      "y": -3.0,
+      "icon": {
+        "id": "ars_nouveau:basic_spell_turret"
+      },
+      "shape": "circle",
+      "size": 0.93,
+      "optional": true,
+      "dependencies": [
+        "4200000000090002"
+      ],
+      "tasks": [
+        {
+          "id": "4300000900090001",
+          "type": "advancement",
+          "advancement": "ars_nouveau:basic_spell_turret",
+          "criterion": "",
+          "icon": {
+            "id": "ars_nouveau:basic_spell_turret"
+          }
+        }
+      ]
+    },
+    {
+      "id": "420000000009000A",
+      "x": -1.0,
+      "y": 3.0,
+      "icon": {
+        "id": "irons_spellbooks:arcane_anvil"
+      },
+      "shape": "circle",
+      "size": 0.93,
+      "optional": true,
+      "dependencies": [
+        "4200000000090004"
+      ],
+      "tasks": [
+        {
+          "id": "43000009000A0001",
+          "type": "advancement",
+          "advancement": "irons_spellbooks:irons_spellbooks/make_arcane_anvil",
+          "criterion": "",
+          "icon": {
+            "id": "irons_spellbooks:arcane_anvil"
+          }
+        }
+      ]
+    }
+  ]
+}

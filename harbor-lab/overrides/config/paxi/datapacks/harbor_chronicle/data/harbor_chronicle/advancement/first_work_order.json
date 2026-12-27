@@ -1,0 +1,24 @@
+{
+  "criteria": {
+    "goal1": {
+      "conditions": {
+        "hut_name": "builder",
+        "level": 1
+      },
+      "trigger": "minecolonies:create_build_request"
+    },
+    "goal2": {
+      "conditions": {
+        "hut_name": "builder",
+        "level": 1
+      },
+      "trigger": "minecolonies:complete_build_request"
+    }
+  },
+  "requirements": [
+    [
+      "goal1",
+      "goal2"
+    ]
+  ]
+}

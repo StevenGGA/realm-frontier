@@ -1,0 +1,30 @@
+{
+  "criteria": {
+    "quantum_ring": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "ae2:quantum_ring"
+          }
+        ]
+      }
+    },
+    "portal_wand": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "immersive_portals:portal_wand"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "quantum_ring",
+      "portal_wand"
+    ]
+  ]
+}
