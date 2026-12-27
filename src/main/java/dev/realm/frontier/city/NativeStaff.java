@@ -198,7 +198,7 @@ public final class NativeStaff {
         City.say(p,"请站到有权限的进料桶八格内。");return false;
     }
 
-    private static boolean release(NativeOffice.Post post,ICitizenData citizen){
+    static boolean release(NativeOffice.Post post,ICitizenData citizen){
         var slot=post.getModule(NativeOffice.SLOT);
         if(!(citizen.getJob() instanceof NativeOperator job)||job.getWorkModule()!=slot
                 ||!slot.hasAssignedCitizen(citizen)||!slot.removeCitizen(citizen))return false;
@@ -206,7 +206,7 @@ public final class NativeStaff {
         return true;
     }
 
-    private static boolean eligible(ICitizenData person,ServerLevel w,BlockPos hut){
+    static boolean eligible(ICitizenData person,ServerLevel w,BlockPos hut){
         if(person==null||person.isChild()||person.isPaused()||person.isAsleep()||person.getJob()!=null
                 ||person.getCitizenDiseaseHandler().isSick()||person.getCitizenDiseaseHandler().isHurt())return false;
         var worker=person.getEntity().orElse(null);
@@ -268,6 +268,7 @@ public final class NativeStaff {
         if(c==null||!(w.getBlockEntity(pos) instanceof NativeOffice.Marker desk)){
             City.say(p,"请在自己的殖民地内靠近工棚，需要工棚管理权。");return;
         }
+        if(NativeFreight.handles(w,c,desk)){NativeFreight.open(p,c,pos);return;}
         Panel.open(p,"派驻工棚 · 殖民地 #"+c.getID(),(q,ui)->{
             if(!stillHere(q,desk,c)){ui.info(Items.BARRIER,"工棚不可用","请靠近原工棚并检查权限。");return;}
             var building=c.getServerBuildingManager().getBuilding(pos);

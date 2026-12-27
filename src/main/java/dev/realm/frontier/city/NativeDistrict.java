@@ -17,6 +17,8 @@ import net.minecraft.core.HolderLookup;
 import net.minecraft.nbt.*;
 import net.minecraft.network.chat.Component;
 import net.minecraft.server.level.ServerPlayer;
+import net.minecraft.server.level.ServerLevel;
+import net.minecraft.world.item.Item;
 import net.minecraft.tags.ItemTags;
 import net.minecraft.world.item.Items;
 import net.minecraft.world.level.block.state.BlockState;
@@ -30,18 +32,29 @@ public final class NativeDistrict extends SavedData {
     private static final String FILE="realmfrontier_native_districts";
     private final Map<Integer,Grid> grids=new HashMap<>();
     private static final String[] GROUPS={"农林牧渔","食品","工艺","工业","运输","港口","学宫","民居","市政","军务","街道"};
-    private static final String LIMITS="图鉴按装饰工单营造，不能代替原生工棚或增加住房名额。D03 竣工后可另派工安装手摇磨。其余工厂、联合厂和泊位仅建土建部分。";
+    private static final String LIMITS="标注「原生」的小屋需随身带建造工具和对应核心，工人按原生图纸施工。其余走装饰工单，不增加就业或床位。D03 可另派手摇磨，联合厂和泊位仅含土建。";
+    private static String label(String id){
+        return NativePathPlanner.path(id)?"木板步道":Borough.names.get(id);
+    }
     private static final class Lot {
         final int key,w,d;
         final String id;
+        final NativeHutPlanner.Spec hut;
+        BlockPos anchor;
         int stage,order=-1;
         String path="",note="待派工";
         boolean paused,fitting,fitted;
         long sent;
+        byte[] heights=new byte[0];
         Lot(int key,String id){
-            this.key=key;this.id=id;w=Borough.span(id,true);d=Borough.span(id,false);
+            this(key,id,true);
         }
-        String title(){return Borough.names.get(id);}
+        Lot(int key,String id,boolean useHut){
+            this.key=key;this.id=id;this.hut=useHut?NativeHutPlanner.HUTS.get(id):null;
+            w=hut==null?Borough.span(id,true):NativeHutPlanner.span(id,true);
+            d=hut==null?Borough.span(id,false):NativeHutPlanner.span(id,false);
+        }
+        String title(){return (hut!=null?"原生 · ":"")+label(id);}
         boolean pending(){return !path.isEmpty();}
         // NativeLayout has a single complete civil shell for UNION, independent of machine tiers.
         int goal(){return id.equals("UNION")?1:Borough.cap(id);}
@@ -80,6 +93,9 @@ public final class NativeDistrict extends SavedData {
             var rows=new ListTag();
             for(var a:g.sites.values()){
                 var e=new CompoundTag();
+                if(a.heights.length>0)e.putByteArray("Heights",a.heights);
+                if(a.hut!=null)e.putBoolean("Function",true);
+                if(a.anchor!=null)e.putLong("Hut",a.anchor.asLong());
                 e.putString("Id",a.id);e.putInt("Key",a.key);e.putInt("Stage",a.stage);
                 e.putInt("Order",a.order);e.putString("Path",a.path);e.putLong("Sent",a.sent);
                 e.putBoolean("Paused",a.paused);e.putString("Note",a.note);
@@ -100,8 +116,18 @@ public final class NativeDistrict extends SavedData {
             if(db.grids.put(v.getInt("Colony"),g)!=null)throw new IllegalStateException("Duplicate colony district");
             for(Tag row:v.getList("Sites",Tag.TAG_COMPOUND)){
                 var e=(CompoundTag)row;
-                var a=new Lot(e.getInt("Key"),e.getString("Id"));
+                var a=new Lot(e.getInt("Key"),e.getString("Id"),e.getBoolean("Function"));
+                if(e.contains("Hut")){
+                    a.anchor=BlockPos.of(e.getLong("Hut"));
+                    if(a.hut==null||!a.anchor.equals(a.hut.anchor(g.center(a.key),a.w,a.d)))
+                        throw new IllegalStateException("Mismatched native core");
+                }
                 a.stage=e.getInt("Stage");a.order=e.getInt("Order");a.path=e.getString("Path");a.sent=e.getLong("Sent");
+                if(a.hut!=null&&((a.stage>0||a.pending())&&a.anchor==null||a.pending()&&!a.path.equals(a.hut.path(a.stage+1))))
+                    throw new IllegalStateException("Invalid native building receipt");
+                a.heights=e.getByteArray("Heights");
+                if(NativePathPlanner.path(a.id)&&!NativePathPlanner.valid(a.heights,a.stage+(a.pending()?1:0)))
+                    throw new IllegalStateException("Bad path survey");
                 a.paused=e.getBoolean("Paused");a.note=e.getString("Note");
                 a.fitting=e.getBoolean("MillOrder");a.fitted=e.getBoolean("MillVerified");
                 if((a.fitting||a.fitted)&&(!"D03".equals(a.id)||a.stage<1)
@@ -114,7 +140,7 @@ public final class NativeDistrict extends SavedData {
         return db;
     }
     private static boolean supported(String id){
-        return Borough.names.containsKey(id)&&(id.matches("[A-K][0-9]{2}")||
+        return NativePathPlanner.valid(id)||Borough.names.containsKey(id)&&(id.matches("[A-K][0-9]{2}")||
             Set.of("WAY","HOUSE","FOOD","SHOP","UNION","PORT","BANK").contains(id));
     }
     private static IColony owner(ServerPlayer p){
@@ -145,6 +171,12 @@ public final class NativeDistrict extends SavedData {
         db.grids.put(c.getID(),new Grid(p.getUUID(),origin));db.setDirty();return null;
     }
     private static boolean inside(ServerPlayer p,IColony c,Grid g,Lot a){
+        if(NativePathPlanner.path(a.id)){
+            int radius=NativePathPlanner.radius(Math.max(1,a.stage+(a.pending()?1:0)));
+            var center=g.center(a.key);
+            for(int dx=-radius;dx<=radius;dx++)if(!owns(p,c,center.offset(dx,0,0)))return false;
+            return true;
+        }
         BlockPos b=g.center(a.key).offset(-8,0,-8);
         int x1=b.getX()+a.w*17-1,z1=b.getZ()+a.d*17-1;
         // Colony claims are chunk-based. Check every intersecting chunk, including the edges.
@@ -177,6 +209,28 @@ public final class NativeDistrict extends SavedData {
                 return "此处与已有农林牧选区重叠，请先整理圈地。";
         return NativeFieldsBinding.workAreaConflict(c,x,z,east,south);
     }
+    static String reservePath(ServerPlayer p,int key,Item plank){
+        if(!NativePathPlanner.materials().contains(plank))return "请选一种原版木板";
+        return reserve(p,NativePathPlanner.id(plank),key);
+    }
+    private static Lot ownedLot(ServerPlayer p,int key){
+        Grid g=current(p,owner(p));
+        return g==null?null:g.sites.get(key);
+    }
+    static int stage(ServerPlayer p,int key){
+        var a=ownedLot(p,key);return a==null?-1:a.stage;
+    }
+    static int orderId(ServerPlayer p,int key){
+        var a=ownedLot(p,key);return a!=null&&a.pending()?a.order:-1;
+    }
+    static Map<BlockPos,BlockState> pathPlan(ServerPlayer p,int key){
+        Grid g=current(p,owner(p));Lot a=g==null?null:g.sites.get(key);
+        if(a==null||!NativePathPlanner.path(a.id))return Map.of();
+        var center=g.center(key);
+        int phase=Math.max(1,a.stage+(a.pending()?1:0));
+        byte[] heights=a.heights.length==0?NativePathPlanner.survey(p.serverLevel(),center,phase,a.heights):a.heights;
+        return NativePathPlanner.plan(a.id,center,phase,heights);
+    }
     static String reserve(ServerPlayer p,String id,int key){
         IColony c=owner(p);Grid g=current(p,c);
         if(g==null||key<0||key>=SIZE||!supported(id))return "请检查领主权限、原点和用途";
@@ -189,7 +243,7 @@ public final class NativeDistrict extends SavedData {
     }
     private static Map<BlockPos,BlockState> shape(ServerPlayer p,IColony c,Grid g,Lot a,int stage){
         BlockPos center=g.center(a.key);
-        var plan=NativeLayout.plan(p,c,a.id,center,stage);
+        var plan=NativePathPlanner.path(a.id)?NativePathPlanner.plan(a.id,center,stage,a.heights):NativeLayout.plan(p,c,a.id,center,stage);
         if(plan.isEmpty())throw new IllegalArgumentException("图纸为空");
         if("D03".equals(a.id)&&!Collections.disjoint(plan.keySet(),NativeMill.plan(center).keySet()))
             throw new IllegalArgumentException("厂房图纸与手摇磨位置重叠，已停止施工");
@@ -199,6 +253,32 @@ public final class NativeDistrict extends SavedData {
                 throw new IllegalArgumentException("超出用地或限高 "+pos.toShortString());
         }
         return plan;
+    }
+    private static String issueHut(ServerPlayer p,IColony c,Grid g,Lot a){
+        var at=a.hut.anchor(g.center(a.key),a.w,a.d);
+        var db=data(p);
+        if(p.gameMode.getGameModeForPlayer()!=net.minecraft.world.level.GameType.SURVIVAL)return "原生小屋需生存领主派工";
+        if(a.anchor==null){
+            var need=NativeHutPlanner.missing(p,a.hut);
+            if(need!=null)return need;
+            NativeHutPlanner.checkSite(p,c,a.hut,at,1);
+            String reason=NativeFounding.placeHut(p,at,a.hut.block(),NativeHutPlanner.PACK,a.hut.path(1));
+            if(reason!=null)return reason;
+            a.anchor=at;a.sent=Math.max(1,p.serverLevel().getGameTime());db.setDirty();
+        }
+        var hut=NativeHutPlanner.building(p,c,a.hut,at);
+        if(hut==null)return "等待原生核心登记或核对建筑归属 · "+at.toShortString();
+        if(hut.getBuildingLevel()!=a.stage)return "工棚等级与上次验收不符，需核对市政厅 · "+at.toShortString();
+        var order=NativeHutPlanner.pending(c,a.hut,at,a.stage+1);
+        if(order==null){
+            NativeHutPlanner.checkSite(p,c,a.hut,at,a.stage+1);
+            hut.requestUpgrade(p,BlockPos.ZERO);
+            order=NativeHutPlanner.pending(c,a.hut,at,a.stage+1);
+        }
+        if(order==null)return "核心在位，未收到营造工单。检查研究、用地、建筑工等级及原生提示 · "+at.toShortString();
+        a.path=order.getStructurePath();a.order=order.getID();a.sent=p.serverLevel().getGameTime();
+        a.paused=false;a.note="原生小屋 #"+a.order+" · 核心 "+at.toShortString();db.setDirty();
+        return null;
     }
     static String issue(ServerPlayer p,int key){
         IColony c=owner(p);Grid g=current(p,c);
@@ -210,13 +290,25 @@ public final class NativeDistrict extends SavedData {
         if(!inside(p,c,g,a))return "请加载整块用地并核对领地范围";
         String conflict=fieldConflict(p,c,g,a);
         if(conflict!=null)return conflict;
+        byte[] old=a.heights;
         try{
+            if(a.hut!=null)return issueHut(p,c,g,a);
+            if(NativePathPlanner.path(a.id)){
+                var center=g.center(key);
+                for(int dx=-NativePathPlanner.radius(a.stage+1);dx<=NativePathPlanner.radius(a.stage+1);dx++)
+                    if(!owns(p,c,center.offset(dx,0,0)))return "整段木道需在已加载的领地内";
+                if(a.stage>0)for(var block:NativePathPlanner.plan(a.id,center,a.stage,a.heights).entrySet())
+                    if(!NativeBuildPlot.matches(p.serverLevel().getBlockState(block.getKey()),block.getValue()))
+                        return "木道已变动，先修复原有路面 · "+block.getKey().toShortString();
+                a.heights=NativePathPlanner.survey(p.serverLevel(),center,a.stage+1,old);
+            }
             var next=shape(p,c,g,a,a.stage+1);
             var result=a.stage==0?NativeBuild.submit(p,c,a.id,next):NativeBuild.submit(p,c,a.id,next,shape(p,c,g,a,a.stage));
             if(!result.ok())return result.message();
             a.path=result.path();a.order=result.orderId();a.sent=p.serverLevel().getGameTime();
             a.note=result.message();a.paused=false;data(p).setDirty();return null;
         }catch(IllegalArgumentException|IllegalStateException ex){return "无法派单 · "+ex.getMessage();}
+        finally{if(!a.pending())a.heights=old;}
     }
     /** Recheck the actual hall before making a separate, fixed equipment order. */
     static BlockPos millCenter(ServerPlayer p,IColony c,int key){
@@ -252,6 +344,18 @@ public final class NativeDistrict extends SavedData {
             a.note="安装手摇磨 · "+result.message();data(p).setDirty();return null;
         }catch(IllegalArgumentException|IllegalStateException ex){return "安装受阻 · "+ex.getMessage();}
     }
+    static boolean operationalMill(ServerLevel w,IColony c,BlockPos center){
+        if(w==null||c==null||center==null||!w.getServer().isSameThread()||w!=w.getServer().overworld()
+            ||c.getWorld()!=w||!w.hasChunkAt(center)||IColonyManager.getInstance().getColonyByPosFromWorld(w,center)!=c)return false;
+        NativeDistrict db=w.getDataStorage().get(new Factory<>(NativeDistrict::new,NativeDistrict::load),FILE);
+        Grid g=db==null?null:db.grids.get(c.getID());
+        if(g==null||!g.owner.equals(c.getPermissions().getOwner()))return false;
+        int key=cell(Math.floorDiv(center.getX()-g.origin.getX(),17),Math.floorDiv(center.getZ()-g.origin.getZ(),17));
+        Lot a=g.sites.get(key);
+        if(a==null||!g.center(key).equals(center)||!"D03".equals(a.id)||!a.fitted||a.fitting||a.pending()||a.stage<1)return false;
+        for(var at:NativeMill.plan(center).keySet())if(!w.hasChunkAt(at)||IColonyManager.getInstance().getColonyByPosFromWorld(w,at)!=c)return false;
+        return NativeMill.problem(w,center)==null;
+    }
     static boolean millInstalled(ServerPlayer p,int key){
         IColony c=owner(p);Grid g=current(p,c);Lot a=g==null?null:g.sites.get(key);
         return a!=null&&a.fitted&&inside(p,c,g,a)&&NativeMill.problem(p.serverLevel(),g.center(key))==null;
@@ -265,9 +369,30 @@ public final class NativeDistrict extends SavedData {
         }
         return a.note;
     }
+    private static String requests(IColony c,Lot a){
+        if(!a.pending())return "";
+        var job=c.getWorkManager().getWorkOrder(a.order);
+        if(job==null||!a.path.equals(job.getStructurePath()))return "等待现场核验";
+        if(!job.isClaimed()||job.getClaimedBy()==null)return "等待建筑工领单";
+        return "建筑工小屋 "+job.getClaimedBy().toShortString()+" · 含其他工单\n"+NativeFreight.requests(c,job.getClaimedBy());
+    }
+    private static String inspectHut(ServerPlayer p,IColony c,Grid g,Lot a){
+        var work=NativeHutPlanner.pending(c,a.hut,a.anchor,a.stage+1);
+        if(work!=null&&work.getID()==a.order&&a.path.equals(work.getStructurePath()))return requests(c,a);
+        if(!inside(p,c,g,a))return "等待加载整座原生小屋";
+        if(NativeHutPlanner.complete(p,c,a.hut,a.anchor,a.stage+1)){
+            a.stage++;a.note="原生小屋 #"+a.order+" 已竣工 · 实际等级 "+a.stage;
+        }else{
+            if(p.serverLevel().getGameTime()-a.sent<100)return "等待小屋与工单同步";
+            a.note="未通过原生等级和核心核验，请检查撤单或工地 · "+a.anchor.toShortString();
+            a.paused=true;
+        }
+        a.path="";a.order=-1;data(p).setDirty();return a.note;
+    }
     /** A vanished job isn't completion. Inspect loaded blocks before advancing or allowing a retry. */
     private static String inspect(ServerPlayer p,IColony c,Grid g,Lot a,boolean verbose){
         if(!a.pending())return a.note;
+        if(a.hut!=null)return inspectHut(p,c,g,a);
         if(NativeBuild.pending(c,a.order,a.path))
             return verbose?NativeBuild.status(p.serverLevel(),c,a.order,a.path,Map.of()):"在途 #"+a.order;
         if(c.getWorkManager().getWorkOrder(a.order)!=null)return "工单编号已被占用，请核对市政厅";
@@ -287,6 +412,10 @@ public final class NativeDistrict extends SavedData {
                 if(w.getGameTime()-a.sent<100)return "等待原生工单同步";
                 a.note=(a.fitting?"安装手摇磨 · ":"")+(fault==null?NativeBuild.status(w,c,a.order,a.path,plan):fault);
                 a.paused=true;
+                if(NativePathPlanner.path(a.id)){
+                    int r=NativePathPlanner.radius(a.stage),mid=a.heights.length/2;
+                    a.heights=r<0?new byte[0]:Arrays.copyOfRange(a.heights,mid-r,mid+r+1);
+                }
             }
             a.fitting=false;a.path="";a.order=-1;data(p).setDirty();return a.note;
         }catch(IllegalArgumentException|IllegalStateException ex){return "核验受阻 · "+ex.getMessage();}
@@ -343,6 +472,7 @@ public final class NativeDistrict extends SavedData {
                     "列入市政厅队列的全部工单 "+c.getWorkManager().getWorkOrders().size()+" 张。\n"
                     +(huts==0?"先在建筑工小屋发起自身建造，升至一级。":staff==0?"到小屋指派成年居民，检查有无暂停工作。":
                     "在职人数只计未暂停的建筑工。请去小屋核对工单、工具与材料请求。"));
+                NativeFreight.overview(u,ui,c);
                 if(g!=null){
                     guarded(ui,Items.FILLED_MAP,"原生划区 · 30×30",summary(g),g,q->map(q,g,View.home()));
                     guarded(ui,Items.WRITABLE_BOOK,"原生工单与升级",summary(g),g,q->orders(q,g,0));
@@ -387,7 +517,7 @@ public final class NativeDistrict extends SavedData {
             +"\n"+a.note;
     }
     private static void map(ServerPlayer p,Grid g,View v){
-        Panel.open(p,"原生划区 · "+(v.brush.isEmpty()?"查看":Borough.names.get(v.brush))+" · "+pos(cell(v.left,v.top)),(u,ui)->{
+        Panel.open(p,"原生划区 · "+(v.brush.isEmpty()?"查看":label(v.brush))+" · "+pos(cell(v.left,v.top)),(u,ui)->{
             if(g==null||current(u,owner(u))!=g){back(ui);return;}
             ui.grid(5,25);
             for(int j=0;j<5;j++)for(int i=0;i<5;i++){
@@ -407,7 +537,8 @@ public final class NativeDistrict extends SavedData {
             }
             if(!v.brush.isEmpty())ui.add(Items.ARROW,"结束绘制","返回地块检查模式。",q->map(q,g,v.tool("")));
             ui.add(Items.STONE_BRICKS,"直线画路","点起点、终点。选同一格可铺一格。"+(v.start<0?"":"\n起点 "+pos(v.start)),q->map(q,g,v.tool("WAY")));
-            ui.add(Items.OAK_DOOR,"住宅","选地后提交住宅外形。原生居民入住仍需原生住宅工棚。",q->map(q,g,v.tool("HOUSE")));
+            ui.add(Items.OAK_PLANKS,"木道 · 5 块木板","东西向直铺五格，后续扩为十一格、十七格。脚面上方留两格净空。",q->boardwalk(q,g,v));
+            ui.add(Items.OAK_DOOR,"原生住宅","随身携带建造工具和住宅核心。由原生建筑工按 Medieval Oak 住宅图纸营造。", q->map(q,g,v.tool("HOUSE")));
             ui.add(Items.BOOK,"设施图鉴","选设施，再点西北角。\n"+LIMITS,q->catalog(q,g,v,-1));
             ui.add(Items.WRITABLE_BOOK,"原生工单与升级",summary(g),q->orders(q,g,0));
             ui.add(Items.COMPASS,"回到原点","北在上方，每格 17×17。",q->map(q,g,new View(-2,-2,v.brush,v.start)));
@@ -417,6 +548,17 @@ public final class NativeDistrict extends SavedData {
                 ui.add(Items.ARROW,"向"+labels[i]+"平移","保留工具和起点，移动一页。",q->map(q,g,next));
             }
             back(ui);
+        });
+    }
+    private static void boardwalk(ServerPlayer p,Grid g,View v){
+        Panel.open(p,"木道 · 选一种木板",(u,ui)->{
+            if(current(u,owner(u))!=g){back(ui);return;}
+            for(var item:NativePathPlanner.materials()){
+                int stock=u.getInventory().countItem(item);
+                guarded(ui,item,item.getDescription().getString()+" × 5","随身 "+stock+" 块。放进建筑工小屋或接入原生仓库。点选东西向木道中心，施工不砍树。",g,
+                    q->map(q,g,v.tool(NativePathPlanner.id(item))));
+            }
+            ui.add(Items.ARROW,"返回地图","不更改工具。",q->map(q,g,v));
         });
     }
     private static void catalog(ServerPlayer p,Grid g,View v,int key){
@@ -435,7 +577,7 @@ public final class NativeDistrict extends SavedData {
         });
     }
     private static void pick(Panel ui,Grid g,View v,int key,String id){
-        guarded(ui,Items.PAPER,id+" · "+Borough.names.get(id),Borough.span(id,true)+"×"+Borough.span(id,false)
+        guarded(ui,Items.PAPER,(NativeHutPlanner.HUTS.containsKey(id)?"原生 · ":"")+id+" · "+Borough.names.get(id),NativeHutPlanner.span(id,true)+"×"+NativeHutPlanner.span(id,false)
             +" 格，向东南展开。\n"+LIMITS,g,q->{if(key<0)map(q,g,v.tool(id));else confirm(q,g,v.tool(id),key);});
     }
     private static void confirm(ServerPlayer p,Grid g,View v,int end){
@@ -443,7 +585,7 @@ public final class NativeDistrict extends SavedData {
         int dx=Integer.compare(x(end),x(first)),dz=Integer.compare(z(end),z(first));
         int count=distance(first,end)/5+1;
         String id=v.brush;
-        Panel.open(p,"确认原生委托 · "+Borough.names.get(id),(u,ui)->{
+        Panel.open(p,"确认原生委托 · "+label(id),(u,ui)->{
             if(current(u,owner(u))!=g){back(ui);return;}
             Lot a=new Lot(first,id);
             ui.info(Items.MAP,pos(first)+(count>1?" 至 "+pos(end):" · "+a.w+"×"+a.d+" 格"),
@@ -502,6 +644,7 @@ public final class NativeDistrict extends SavedData {
                 boolean missing=loaded&&NativeMill.problem(u.serverLevel(),center)!=null;
                 ui.info(Items.HOPPER,"手摇磨 · "+(a.fitting?"施工中":!loaded?"等待加载":missing?"尚未装齐":"设备在位"),
                     loaded?NativeMill.guide(u.serverLevel(),center):"请到厂房附近加载两格用地后刷新。");
+                if(loaded&&!missing&&a.fitted&&!a.pending())NativeFreight.controls(u,ui,c,center);
                 if(!a.pending()&&missing){
                     guarded(ui,Items.IRON_PICKAXE,"安装手摇磨",NativeMill.BILL+"\n另派一张原生工单。已有设备和库存保留，安装不会升级厂房。",g,q->{
                         if(g.sites.get(a.key)!=a)return;
@@ -510,7 +653,13 @@ public final class NativeDistrict extends SavedData {
                     });
                 }else if(a.fitting)ui.info(Items.CHEST,"安装工单用料",NativeMill.BILL);
             }
+            if(a.hut!=null){
+                var at=a.hut.anchor(g.center(a.key),a.w,a.d);
+                ui.info(a.hut.block().asItem(),"原生小屋 · "+a.hut.block().getName().getString(),NativeHutPlanner.PACK+" · 核心 "+at.toShortString()
+                    +"\n"+(a.anchor==null?"随身需建造工具和核心各 1 件。营造材料交给原生请求。":"已安置核心，继续委托不会重复扣取。"));
+            }
             if(a.pending()){
+                ui.info(Items.CHEST,"小屋领料与快递",requests(c,a));
                 guarded(ui,Items.CLOCK,"核验原生工单 #"+a.order,"检查 MineColonies 队列和现场方块。缺材料请在建筑工小屋核对请求。",g,q->{
                     if(g.sites.get(a.key)!=a)return;
                     say(q,verify(q,a.key));

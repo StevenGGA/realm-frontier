@@ -4,7 +4,7 @@ license="All Rights Reserved"
 [[mods]]
 modId="realmfrontier"
 enumExtensions="META-INF/realm-actions.json"
-version="1.6.0"
+version="1.7.0"
 displayName="Realm Frontier"
 description="Settlements, nations, magic and kinetic industry for the Realm campaign."
 [[dependencies.realmfrontier]]

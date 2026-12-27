@@ -4,7 +4,7 @@ plugins {
 }
 
 group = 'dev.realm'
-version = '1.6.0'
+version = '1.7.0'
 java.toolchain.languageVersion = JavaLanguageVersion.of(21)
 def smoke = providers.gradleProperty('realmSmoke').isPresent()
 if (smoke) {
@@ -41,6 +41,12 @@ neoForge {
             if (smoke) jvmArguments.addAll(['-Xms768m','-Xmx8G','-XX:ActiveProcessorCount=4','-XX:+UseG1GC','-XX:TieredStopAtLevel=2','-XX:ReservedCodeCacheSize=320m'])
             else jvmArguments.addAll(['-Xms1G','-Xmx8G','-XX:ActiveProcessorCount=4','-XX:+UseG1GC'])
             if (smoke) jvmArguments.add('-Drealm.smoke=true')
+            if (smoke && providers.gradleProperty('realmJourney').isPresent()){
+                def journey=providers.gradleProperty('realmJourney').get()
+                if(!(journey=='new' || journey ==~ /Proof-[a-f0-9-]{36}/))throw new GradleException('Invalid journey world')
+                jvmArguments.add('-Drealm.journey='+journey)
+                if(journey!='new')programArguments.addAll(['--quickPlaySingleplayer',journey])
+            }
             if (smoke && providers.gradleProperty('realmFoundry').isPresent()) jvmArguments.add('-Drealm.foundry='+providers.gradleProperty('realmFoundry').get())
             if (smoke && providers.gradleProperty('realmStaff').isPresent()) jvmArguments.add('-Drealm.staffproof=true')
             if (smoke && providers.gradleProperty('realmValley').isPresent()) jvmArguments.add('-Drealm.valley=true')
@@ -94,7 +100,7 @@ fileTree('src/test/java').matching { include '**/*Test.java' }.each { f ->
     def unit = tasks.register('check' + f.name.replace('.java',''), JavaExec) {
         dependsOn testClasses
         classpath = sourceSets.test.runtimeClasspath + configurations.compileClasspath
-        if (name.endsWith('.NativeFieldsTest') || name.endsWith('.CharterTest') || name.endsWith('.PlantLogisticsTest') || name.endsWith('.PlantBuildingTest') || name.endsWith('.IndustrialHallTest') || name.endsWith('.PressShopTest') || name.endsWith('.FactoryTest') || name.endsWith('.DockTest') || name.endsWith('.PierPlacementTest') || name.endsWith('.WharfTest') || name.endsWith('.YardPreviewTest') || name.endsWith('.ShipyardTest') || name.endsWith('.FreighterTest') || name.endsWith('.CargoGateTest')) {
+        if (name.endsWith('.NativeFieldsTest') || name.endsWith('.NativeFreightTest') || name.endsWith('.CharterTest') || name.endsWith('.PlantLogisticsTest') || name.endsWith('.PlantBuildingTest') || name.endsWith('.IndustrialHallTest') || name.endsWith('.PressShopTest') || name.endsWith('.FactoryTest') || name.endsWith('.DockTest') || name.endsWith('.PierPlacementTest') || name.endsWith('.WharfTest') || name.endsWith('.YardPreviewTest') || name.endsWith('.ShipyardTest') || name.endsWith('.FreighterTest') || name.endsWith('.CargoGateTest')) {
             // The vanilla registry bootstrap reads version.json and language resources.
             classpath += fileTree(layout.buildDirectory.dir('moddev/artifacts')) {
                 include '*-client-extra-aka-minecraft-resources.jar'

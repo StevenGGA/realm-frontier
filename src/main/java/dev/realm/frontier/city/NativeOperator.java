@@ -12,7 +12,8 @@ import net.minecraft.world.InteractionHand;
 /** This runs inside the native citizen's WORKING state. Sleep, raids, food and illness stay native. */
 public final class NativeOperator extends AbstractJob<NativeOperator.Agent,NativeOperator> {
     NativeStaff.Ticket ticket;
-    long lastWork=-1;
+    long lastWork=-1,nextMove;
+    String freightStatus="等待上工";
     public NativeOperator(ICitizenData citizen){super(citizen);}
     @Override public Agent generateAI(){return new Agent(this);}
     void bind(NativeStaff.Ticket t){
@@ -43,6 +44,7 @@ public final class NativeOperator extends AbstractJob<NativeOperator.Agent,Nativ
         @Override public Class<NativeOffice.Post> getExpectedBuildingClass(){return NativeOffice.Post.class;}
         @Override public void tick(){
             var ticket=job.ticket;
+            if(ticket==null&&NativeFreight.work(world,job,worker))return;
             var citizen=job.getCitizen();
             var site=ticket==null?null:NativeStaff.site(world,ticket);
             if(site==null||NativeStaff.operator(world,ticket)!=job||citizen.getEntity().orElse(null)!=worker

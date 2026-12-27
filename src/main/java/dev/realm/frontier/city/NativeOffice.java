@@ -134,6 +134,14 @@ public final class NativeOffice {
     public static final class Post extends AbstractBuilding {
         public Post(IColony colony,BlockPos pos){super(colony,pos);}
         @Override public String getSchematicName(){return DESK.getPath();}
+        @Override public int buildingRequiresCertainAmountOfItem(ItemStack item,
+                java.util.List<com.minecolonies.api.crafting.ItemStorage> kept,boolean inventory,JobEntry job){
+            if(!inventory&&NativeFreight.reserved(this)){
+                // The courier asks for the number it may TAKE. Never return fresh millstone inputs.
+                return NativeFreightCargo.is(item,net.minecraft.world.item.Items.GRAVEL)?item.getCount():0;
+            }
+            return super.buildingRequiresCertainAmountOfItem(item,kept,inventory,job);
+        }
         @Override public int getMaxBuildingLevel(){return 1;}
         // Only the existing colony chunk is used. Expanding into the destination would invalidate Works.free.
         @Override public int getClaimRadius(int level){return 0;}

@@ -19,7 +19,9 @@ import net.neoforged.neoforge.client.event.ClientTickEvent;
 /** Compiled only with -PrealmSmoke. Only ever touches its own fresh, random test world. */
 @EventBusSubscriber(modid=Frontier.ID,value=Dist.CLIENT)
 public final class FreshWorldSmoke {
-    private static final String NAME="Proof-"+UUID.randomUUID();
+    private static final String journey=System.getProperty("realm.journey","");
+    private static final Pioneer pioneer=journey.isBlank()?null:new Pioneer();
+    private static final String NAME=!journey.isBlank()&&!journey.equals("new")?journey:"Proof-"+UUID.randomUUID();
     private static int state=0, ticks=0, tab=0, previous=-1, round=0;
     private static long start=System.nanoTime();
     private static final Trail trail=new Trail();
@@ -74,6 +76,26 @@ public final class FreshWorldSmoke {
         if(!Boolean.getBoolean("realm.smoke")||state==99)return;
         Minecraft mc=Minecraft.getInstance();
         if(!mc.gameDirectory.toPath().toAbsolutePath().normalize().endsWith("smoke-game-dev4"))throw new IllegalStateException("Wrong game path");
+        if(pioneer!=null){
+            try {
+                if(System.nanoTime()-start>2400_000_000_000L)throw new AssertionError("journey timeout");
+                if(mc.getOverlay()!=null)return;
+                mc.options.pauseOnLostFocus=false;
+                if(!journey.equals("new")||state>0){
+                    if(pioneer.tick(mc,NAME,journey.equals("new"))){log("JOURNEY SAVED "+NAME);end(mc);}
+                    return;
+                }
+                if(!(mc.screen instanceof TitleScreen)||++ticks<25)return;
+                var path=mc.gameDirectory.toPath().resolve("saves").resolve(NAME);
+                if(Files.exists(path))throw new IllegalStateException("occupied test directory");
+                log("JOURNEY NEW "+NAME);
+                go(1);
+                var settings=new LevelSettings(NAME,GameType.SURVIVAL,false,Difficulty.NORMAL,false,new GameRules(),WorldDataConfiguration.DEFAULT);
+                mc.createWorldOpenFlows().createFreshLevel(NAME,settings,new WorldOptions(710035L,true,false),
+                    WorldPresets::createNormalWorldDimensions,mc.screen);
+            }catch(Throwable err){log("JOURNEY FAIL "+NAME+" "+err);err.printStackTrace();end(mc);}
+            return;
+        }
         if(VISIT){
             try{if(VisitProof.step(mc)){log("PASS exported visit");end(mc);}}
             catch(Throwable ex){log("FAIL exported visit "+ex);ex.printStackTrace();end(mc);}
