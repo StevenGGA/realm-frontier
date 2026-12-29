@@ -1,0 +1,422 @@
+{
+  "id": "5100000000000006",
+  "filename": "20_mcc_arts",
+  "order_index": 19,
+  "group": "5400000000000002",
+  "icon": {
+    "id": "minecraft:nether_star"
+  },
+  "default_quest_shape": "circle",
+  "default_quest_size": 1.0,
+  "consume_items": false,
+  "disable_toast": true,
+  "progression_mode": "linear",
+  "quests": [
+    {
+      "id": "5200000000020001",
+      "x": -3.4,
+      "y": -1.9,
+      "icon": {
+        "id": "minecraft:iron_sword"
+      },
+      "shape": "hexagon",
+      "size": 1.1,
+      "optional": true,
+      "disable_toast": true,
+      "tasks": [],
+      "rewards": []
+    },
+    {
+      "id": "5200000000020002",
+      "x": -3.4,
+      "y": 0.0,
+      "icon": {
+        "id": "minecraft:mace"
+      },
+      "shape": "hexagon",
+      "size": 1.1,
+      "optional": true,
+      "disable_toast": true,
+      "tasks": [],
+      "rewards": []
+    },
+    {
+      "id": "5200000000020003",
+      "x": -3.4,
+      "y": 1.9,
+      "icon": {
+        "id": "minecraft:golden_sword"
+      },
+      "shape": "hexagon",
+      "size": 1.1,
+      "optional": true,
+      "disable_toast": true,
+      "tasks": [],
+      "rewards": []
+    },
+    {
+      "id": "5200000000020004",
+      "x": 0.0,
+      "y": -0.95,
+      "icon": {
+        "id": "minecraft:bow"
+      },
+      "shape": "diamond",
+      "size": 1.1,
+      "optional": true,
+      "disable_toast": true,
+      "tasks": [],
+      "rewards": []
+    },
+    {
+      "id": "5200000000020005",
+      "x": 0.0,
+      "y": 0.95,
+      "icon": {
+        "id": "create:potato_cannon"
+      },
+      "shape": "diamond",
+      "size": 1.1,
+      "optional": true,
+      "disable_toast": true,
+      "tasks": [],
+      "rewards": []
+    },
+    {
+      "id": "5200000000020006",
+      "x": 3.4,
+      "y": -5.699999999999999,
+      "icon": {
+        "id": "minecraft:diamond_sword"
+      },
+      "shape": "circle",
+      "size": 1.1,
+      "optional": true,
+      "disable_toast": true,
+      "tasks": [],
+      "rewards": []
+    },
+    {
+      "id": "5200000000020007",
+      "x": 3.4,
+      "y": -3.8,
+      "icon": {
+        "id": "minecraft:lightning_rod"
+      },
+      "shape": "circle",
+      "size": 1.1,
+      "optional": true,
+      "disable_toast": true,
+      "tasks": [],
+      "rewards": []
+    },
+    {
+      "id": "5200000000020008",
+      "x": 3.4,
+      "y": -1.9,
+      "icon": {
+        "id": "minecraft:packed_ice"
+      },
+      "shape": "circle",
+      "size": 1.1,
+      "optional": true,
+      "disable_toast": true,
+      "tasks": [],
+      "rewards": []
+    },
+    {
+      "id": "5200000000020009",
+      "x": 3.4,
+      "y": 0.0,
+      "icon": {
+        "id": "minecraft:soul_campfire"
+      },
+      "shape": "circle",
+      "size": 1.1,
+      "optional": true,
+      "disable_toast": true,
+      "tasks": [],
+      "rewards": []
+    },
+    {
+      "id": "520000000002000A",
+      "x": 3.4,
+      "y": 1.9,
+      "icon": {
+        "id": "minecraft:ender_pearl"
+      },
+      "shape": "circle",
+      "size": 1.1,
+      "optional": true,
+      "disable_toast": true,
+      "tasks": [],
+      "rewards": []
+    },
+    {
+      "id": "520000000002000B",
+      "x": 3.4,
+      "y": 3.8,
+      "icon": {
+        "id": "minecraft:end_rod"
+      },
+      "shape": "circle",
+      "size": 1.1,
+      "optional": true,
+      "disable_toast": true,
+      "tasks": [],
+      "rewards": []
+    },
+    {
+      "id": "520000000002000C",
+      "x": 3.4,
+      "y": 5.699999999999999,
+      "icon": {
+        "id": "minecraft:lantern"
+      },
+      "shape": "circle",
+      "size": 1.1,
+      "optional": true,
+      "disable_toast": true,
+      "tasks": [],
+      "rewards": []
+    }
+  ],
+  "images": [
+    {
+      "id": "5300000000060001",
+      "image": "#183338",
+      "x": 0.0,
+      "y": -7.66,
+      "width": 9.4,
+      "height": 0.64,
+      "text_on_image": true,
+      "text_shadow": true,
+      "text_inset": 8,
+      "text_h_align": "middle",
+      "text_v_align": "middle",
+      "position_locked": true
+    },
+    {
+      "id": "5300000000060002",
+      "image": "#8D4131",
+      "x": -3.4,
+      "y": -6.8,
+      "width": 2.8,
+      "height": 0.62,
+      "text_on_image": true,
+      "text_shadow": true,
+      "text_inset": 8,
+      "text_h_align": "middle",
+      "text_v_align": "middle",
+      "position_locked": true
+    },
+    {
+      "id": "5300000000060003",
+      "image": "#856127",
+      "x": 0.0,
+      "y": -6.8,
+      "width": 2.8,
+      "height": 0.62,
+      "text_on_image": true,
+      "text_shadow": true,
+      "text_inset": 8,
+      "text_h_align": "middle",
+      "text_v_align": "middle",
+      "position_locked": true
+    },
+    {
+      "id": "5300000000060004",
+      "image": "#365880",
+      "x": 3.4,
+      "y": -6.8,
+      "width": 2.8,
+      "height": 0.62,
+      "text_on_image": true,
+      "text_shadow": true,
+      "text_inset": 8,
+      "text_h_align": "middle",
+      "text_v_align": "middle",
+      "position_locked": true
+    },
+    {
+      "id": "5300000000060065",
+      "image": "#243340",
+      "x": -3.4,
+      "y": -1.05,
+      "width": 2.8,
+      "height": 0.45,
+      "text_on_image": true,
+      "text_shadow": true,
+      "text_inset": 8,
+      "text_h_align": "middle",
+      "text_v_align": "middle",
+      "position_locked": true,
+      "click_action": "open_quest:5200000000020001"
+    },
+    {
+      "id": "5300000000060066",
+      "image": "#243340",
+      "x": -3.4,
+      "y": 0.85,
+      "width": 2.8,
+      "height": 0.45,
+      "text_on_image": true,
+      "text_shadow": true,
+      "text_inset": 8,
+      "text_h_align": "middle",
+      "text_v_align": "middle",
+      "position_locked": true,
+      "click_action": "open_quest:5200000000020002"
+    },
+    {
+      "id": "5300000000060067",
+      "image": "#243340",
+      "x": -3.4,
+      "y": 2.75,
+      "width": 2.8,
+      "height": 0.45,
+      "text_on_image": true,
+      "text_shadow": true,
+      "text_inset": 8,
+      "text_h_align": "middle",
+      "text_v_align": "middle",
+      "position_locked": true,
+      "click_action": "open_quest:5200000000020003"
+    },
+    {
+      "id": "5300000000060068",
+      "image": "#243340",
+      "x": 0.0,
+      "y": -0.1,
+      "width": 2.8,
+      "height": 0.45,
+      "text_on_image": true,
+      "text_shadow": true,
+      "text_inset": 8,
+      "text_h_align": "middle",
+      "text_v_align": "middle",
+      "position_locked": true,
+      "click_action": "open_quest:5200000000020004"
+    },
+    {
+      "id": "5300000000060069",
+      "image": "#243340",
+      "x": 0.0,
+      "y": 1.8,
+      "width": 2.8,
+      "height": 0.45,
+      "text_on_image": true,
+      "text_shadow": true,
+      "text_inset": 8,
+      "text_h_align": "middle",
+      "text_v_align": "middle",
+      "position_locked": true,
+      "click_action": "open_quest:5200000000020005"
+    },
+    {
+      "id": "530000000006006A",
+      "image": "#243340",
+      "x": 3.4,
+      "y": -4.85,
+      "width": 2.8,
+      "height": 0.45,
+      "text_on_image": true,
+      "text_shadow": true,
+      "text_inset": 8,
+      "text_h_align": "middle",
+      "text_v_align": "middle",
+      "position_locked": true,
+      "click_action": "open_quest:5200000000020006"
+    },
+    {
+      "id": "530000000006006B",
+      "image": "#243340",
+      "x": 3.4,
+      "y": -2.95,
+      "width": 2.8,
+      "height": 0.45,
+      "text_on_image": true,
+      "text_shadow": true,
+      "text_inset": 8,
+      "text_h_align": "middle",
+      "text_v_align": "middle",
+      "position_locked": true,
+      "click_action": "open_quest:5200000000020007"
+    },
+    {
+      "id": "530000000006006C",
+      "image": "#243340",
+      "x": 3.4,
+      "y": -1.05,
+      "width": 2.8,
+      "height": 0.45,
+      "text_on_image": true,
+      "text_shadow": true,
+      "text_inset": 8,
+      "text_h_align": "middle",
+      "text_v_align": "middle",
+      "position_locked": true,
+      "click_action": "open_quest:5200000000020008"
+    },
+    {
+      "id": "530000000006006D",
+      "image": "#243340",
+      "x": 3.4,
+      "y": 0.85,
+      "width": 2.8,
+      "height": 0.45,
+      "text_on_image": true,
+      "text_shadow": true,
+      "text_inset": 8,
+      "text_h_align": "middle",
+      "text_v_align": "middle",
+      "position_locked": true,
+      "click_action": "open_quest:5200000000020009"
+    },
+    {
+      "id": "530000000006006E",
+      "image": "#243340",
+      "x": 3.4,
+      "y": 2.75,
+      "width": 2.8,
+      "height": 0.45,
+      "text_on_image": true,
+      "text_shadow": true,
+      "text_inset": 8,
+      "text_h_align": "middle",
+      "text_v_align": "middle",
+      "position_locked": true,
+      "click_action": "open_quest:520000000002000A"
+    },
+    {
+      "id": "530000000006006F",
+      "image": "#243340",
+      "x": 3.4,
+      "y": 4.65,
+      "width": 2.8,
+      "height": 0.45,
+      "text_on_image": true,
+      "text_shadow": true,
+      "text_inset": 8,
+      "text_h_align": "middle",
+      "text_v_align": "middle",
+      "position_locked": true,
+      "click_action": "open_quest:520000000002000B"
+    },
+    {
+      "id": "5300000000060070",
+      "image": "#243340",
+      "x": 3.4,
+      "y": 6.55,
+      "width": 2.8,
+      "height": 0.45,
+      "text_on_image": true,
+      "text_shadow": true,
+      "text_inset": 8,
+      "text_h_align": "middle",
+      "text_v_align": "middle",
+      "position_locked": true,
+      "click_action": "open_quest:520000000002000C"
+    }
+  ]
+}

@@ -1,0 +1,323 @@
+{
+  "id": "4100000000000001",
+  "filename": "01_founders",
+  "order_index": 0,
+  "group": "4400000000000001",
+  "icon": {
+    "id": "minecolonies:supplycampdeployer"
+  },
+  "default_quest_shape": "circle",
+  "default_quest_size": 1.0,
+  "consume_items": false,
+  "progression_mode": "linear",
+  "quests": [
+    {
+      "id": "4200000000010001",
+      "x": -5.0,
+      "y": 0.0,
+      "icon": {
+        "id": "minecraft:oak_log"
+      },
+      "shape": "hexagon",
+      "size": 1.12,
+      "optional": false,
+      "tasks": [
+        {
+          "id": "4300000100010001",
+          "type": "advancement",
+          "advancement": "harbor_chronicle:first_log",
+          "criterion": "",
+          "icon": {
+            "id": "minecraft:oak_log"
+          }
+        }
+      ],
+      "rewards": [
+        {
+          "id": "5B00000001000101",
+          "type": "item",
+          "item": {
+            "id": "minecraft:torch",
+            "count": 1
+          },
+          "team_reward": true,
+          "auto": "disabled",
+          "exclude_from_claim_all": true,
+          "count": 4
+        }
+      ]
+    },
+    {
+      "id": "4200000000010002",
+      "x": -3.0,
+      "y": 0.0,
+      "icon": {
+        "id": "minecraft:crafting_table"
+      },
+      "shape": "hexagon",
+      "size": 1.12,
+      "optional": false,
+      "dependencies": [
+        "4200000000010001"
+      ],
+      "tasks": [
+        {
+          "id": "4300000100020001",
+          "type": "advancement",
+          "advancement": "minecraft:story/root",
+          "criterion": "",
+          "icon": {
+            "id": "minecraft:crafting_table"
+          }
+        }
+      ],
+      "rewards": [
+        {
+          "id": "5B00000001000201",
+          "type": "item",
+          "item": {
+            "id": "minecraft:baked_potato",
+            "count": 1
+          },
+          "team_reward": true,
+          "auto": "disabled",
+          "exclude_from_claim_all": true,
+          "count": 4
+        }
+      ]
+    },
+    {
+      "id": "4200000000010003",
+      "x": -1.0,
+      "y": 0.0,
+      "icon": {
+        "id": "minecolonies:supplycampdeployer"
+      },
+      "shape": "hexagon",
+      "size": 1.12,
+      "optional": false,
+      "dependencies": [
+        "4200000000010002"
+      ],
+      "tasks": [
+        {
+          "id": "4300000100030001",
+          "type": "advancement",
+          "advancement": "minecolonies:minecolonies/root",
+          "criterion": "",
+          "icon": {
+            "id": "minecolonies:supplycampdeployer"
+          }
+        }
+      ],
+      "rewards": [
+        {
+          "id": "5B00000001000301",
+          "type": "item",
+          "item": {
+            "id": "minecraft:ladder",
+            "count": 1
+          },
+          "team_reward": true,
+          "auto": "disabled",
+          "exclude_from_claim_all": true,
+          "count": 8
+        }
+      ]
+    },
+    {
+      "id": "4200000000010004",
+      "x": 1.0,
+      "y": 0.0,
+      "icon": {
+        "id": "minecolonies:blockhuttownhall"
+      },
+      "shape": "hexagon",
+      "size": 1.12,
+      "optional": false,
+      "dependencies": [
+        "4200000000010003"
+      ],
+      "tasks": [
+        {
+          "id": "4300000100040001",
+          "type": "observation",
+          "observation_type": "block",
+          "observe_type": 0,
+          "timer": 20,
+          "to_observe": "minecolonies:blockhuttownhall",
+          "icon": {
+            "id": "minecolonies:blockhuttownhall"
+          }
+        }
+      ],
+      "rewards": [
+        {
+          "id": "5B00000001000401",
+          "type": "item",
+          "item": {
+            "id": "minecraft:cobblestone",
+            "count": 1
+          },
+          "team_reward": true,
+          "auto": "disabled",
+          "exclude_from_claim_all": true,
+          "count": 16
+        }
+      ]
+    },
+    {
+      "id": "4200000000010005",
+      "x": 3.0,
+      "y": 0.0,
+      "icon": {
+        "id": "structurize:sceptergold"
+      },
+      "shape": "hexagon",
+      "size": 1.12,
+      "optional": false,
+      "dependencies": [
+        "4200000000010004"
+      ],
+      "tasks": [
+        {
+          "id": "4300000100050001",
+          "type": "advancement",
+          "advancement": "harbor_chronicle:first_work_order",
+          "criterion": "",
+          "icon": {
+            "id": "structurize:sceptergold"
+          }
+        }
+      ],
+      "rewards": [
+        {
+          "id": "5B00000001000501",
+          "type": "item",
+          "item": {
+            "id": "minecraft:oak_planks",
+            "count": 1
+          },
+          "team_reward": true,
+          "auto": "disabled",
+          "exclude_from_claim_all": true,
+          "count": 12
+        }
+      ]
+    },
+    {
+      "id": "4200000000010006",
+      "x": 5.0,
+      "y": 0.0,
+      "icon": {
+        "id": "minecolonies:blockhutbuilder"
+      },
+      "shape": "diamond",
+      "size": 1.36,
+      "optional": false,
+      "dependencies": [
+        "4200000000010005"
+      ],
+      "tasks": [
+        {
+          "id": "4300000100060001",
+          "type": "advancement",
+          "advancement": "minecolonies:minecolonies/build_builder",
+          "criterion": "",
+          "icon": {
+            "id": "minecolonies:blockhutbuilder"
+          }
+        }
+      ],
+      "rewards": [
+        {
+          "id": "5B00000001000601",
+          "type": "item",
+          "item": {
+            "id": "minecraft:scaffolding",
+            "count": 1
+          },
+          "team_reward": true,
+          "auto": "disabled",
+          "exclude_from_claim_all": true,
+          "count": 12
+        }
+      ]
+    },
+    {
+      "id": "4200000000010007",
+      "x": -1.0,
+      "y": 2.0,
+      "icon": {
+        "id": "minecraft:stone_pickaxe"
+      },
+      "shape": "circle",
+      "size": 0.93,
+      "optional": true,
+      "dependencies": [
+        "4200000000010002"
+      ],
+      "tasks": [
+        {
+          "id": "4300000100070001",
+          "type": "advancement",
+          "advancement": "minecraft:story/upgrade_tools",
+          "criterion": "",
+          "icon": {
+            "id": "minecraft:stone_pickaxe"
+          }
+        }
+      ]
+    },
+    {
+      "id": "4200000000010008",
+      "x": 3.0,
+      "y": -2.0,
+      "icon": {
+        "id": "minecraft:bread"
+      },
+      "shape": "circle",
+      "size": 0.93,
+      "optional": true,
+      "dependencies": [
+        "4200000000010004"
+      ],
+      "tasks": [
+        {
+          "id": "4300000100080001",
+          "type": "advancement",
+          "advancement": "minecolonies:minecolonies/citizen_eat_food_first",
+          "criterion": "",
+          "icon": {
+            "id": "minecraft:bread"
+          }
+        }
+      ]
+    },
+    {
+      "id": "4200000000010009",
+      "x": 5.0,
+      "y": -2.0,
+      "icon": {
+        "id": "minecolonies:clipboard"
+      },
+      "shape": "circle",
+      "size": 0.93,
+      "optional": true,
+      "dependencies": [
+        "4200000000010005"
+      ],
+      "tasks": [
+        {
+          "id": "4300000100090001",
+          "type": "advancement",
+          "advancement": "minecolonies:minecolonies/fulfill_request",
+          "criterion": "",
+          "icon": {
+            "id": "minecolonies:clipboard"
+          }
+        }
+      ]
+    }
+  ]
+}

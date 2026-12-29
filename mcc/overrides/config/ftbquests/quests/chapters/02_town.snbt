@@ -1,0 +1,389 @@
+{
+  "id": "4100000000000002",
+  "filename": "02_town",
+  "order_index": 1,
+  "group": "4400000000000001",
+  "icon": {
+    "id": "minecolonies:blockhutwarehouse"
+  },
+  "default_quest_shape": "circle",
+  "default_quest_size": 1.0,
+  "consume_items": false,
+  "progression_mode": "linear",
+  "quests": [
+    {
+      "id": "4200000000020001",
+      "x": -5.0,
+      "y": 0.0,
+      "icon": {
+        "id": "minecolonies:blockhutcitizen"
+      },
+      "shape": "hexagon",
+      "size": 1.12,
+      "optional": false,
+      "dependencies": [
+        "4200000000010006"
+      ],
+      "tasks": [
+        {
+          "id": "4300000200010001",
+          "type": "advancement",
+          "advancement": "minecolonies:minecolonies/build_citizen",
+          "criterion": "",
+          "icon": {
+            "id": "minecolonies:blockhutcitizen"
+          }
+        }
+      ],
+      "rewards": [
+        {
+          "id": "5B00000002000101",
+          "type": "item",
+          "item": {
+            "id": "minecraft:glass_pane",
+            "count": 1
+          },
+          "team_reward": true,
+          "auto": "disabled",
+          "exclude_from_claim_all": true,
+          "count": 16
+        }
+      ]
+    },
+    {
+      "id": "4200000000020002",
+      "x": -3.0,
+      "y": -1.5,
+      "icon": {
+        "id": "minecolonies:blockhutlumberjack"
+      },
+      "shape": "hexagon",
+      "size": 1.12,
+      "optional": false,
+      "dependencies": [
+        "4200000000020001"
+      ],
+      "tasks": [
+        {
+          "id": "4300000200020001",
+          "type": "advancement",
+          "advancement": "minecolonies:production/build_lumberjack",
+          "criterion": "",
+          "icon": {
+            "id": "minecolonies:blockhutlumberjack"
+          }
+        }
+      ],
+      "rewards": [
+        {
+          "id": "5B00000002000201",
+          "type": "item",
+          "item": {
+            "id": "minecraft:oak_sapling",
+            "count": 1
+          },
+          "team_reward": true,
+          "auto": "disabled",
+          "exclude_from_claim_all": true,
+          "count": 4
+        }
+      ]
+    },
+    {
+      "id": "4200000000020003",
+      "x": -3.0,
+      "y": 1.5,
+      "icon": {
+        "id": "minecolonies:blockhutfarmer"
+      },
+      "shape": "hexagon",
+      "size": 1.12,
+      "optional": false,
+      "dependencies": [
+        "4200000000020001"
+      ],
+      "tasks": [
+        {
+          "id": "4300000200030001",
+          "type": "advancement",
+          "advancement": "minecolonies:production/build_farmer",
+          "criterion": "",
+          "icon": {
+            "id": "minecolonies:blockhutfarmer"
+          }
+        }
+      ],
+      "rewards": [
+        {
+          "id": "5B00000002000301",
+          "type": "item",
+          "item": {
+            "id": "minecraft:bone_meal",
+            "count": 1
+          },
+          "team_reward": true,
+          "auto": "disabled",
+          "exclude_from_claim_all": true,
+          "count": 6
+        }
+      ]
+    },
+    {
+      "id": "4200000000020004",
+      "x": -1.0,
+      "y": 0.0,
+      "icon": {
+        "id": "minecolonies:blockhutwarehouse"
+      },
+      "shape": "hexagon",
+      "size": 1.12,
+      "optional": false,
+      "dependencies": [
+        "4200000000020002",
+        "4200000000020003"
+      ],
+      "tasks": [
+        {
+          "id": "4300000200040001",
+          "type": "advancement",
+          "advancement": "minecolonies:production/build_warehouse",
+          "criterion": "",
+          "icon": {
+            "id": "minecolonies:blockhutwarehouse"
+          }
+        }
+      ],
+      "rewards": [
+        {
+          "id": "5B00000002000401",
+          "type": "item",
+          "item": {
+            "id": "minecraft:item_frame",
+            "count": 1
+          },
+          "team_reward": true,
+          "auto": "disabled",
+          "exclude_from_claim_all": true,
+          "count": 4
+        }
+      ]
+    },
+    {
+      "id": "4200000000020005",
+      "x": 1.0,
+      "y": 0.0,
+      "icon": {
+        "id": "minecolonies:blockhutdeliveryman"
+      },
+      "shape": "hexagon",
+      "size": 1.12,
+      "optional": false,
+      "dependencies": [
+        "4200000000020004"
+      ],
+      "tasks": [
+        {
+          "id": "4300000200050001",
+          "type": "advancement",
+          "advancement": "minecolonies:production/build_delivery_person",
+          "criterion": "",
+          "icon": {
+            "id": "minecolonies:blockhutdeliveryman"
+          }
+        }
+      ],
+      "rewards": [
+        {
+          "id": "5B00000002000501",
+          "type": "item",
+          "item": {
+            "id": "minecraft:gravel",
+            "count": 1
+          },
+          "team_reward": true,
+          "auto": "disabled",
+          "exclude_from_claim_all": true,
+          "count": 12
+        }
+      ]
+    },
+    {
+      "id": "4200000000020006",
+      "x": 3.0,
+      "y": 0.0,
+      "icon": {
+        "id": "minecolonies:blockhuttownhall"
+      },
+      "shape": "hexagon",
+      "size": 1.12,
+      "optional": false,
+      "dependencies": [
+        "4200000000020005"
+      ],
+      "tasks": [
+        {
+          "id": "4300000200060001",
+          "type": "advancement",
+          "advancement": "minecolonies:minecolonies/build_town_hall",
+          "criterion": "",
+          "icon": {
+            "id": "minecolonies:blockhuttownhall"
+          }
+        }
+      ],
+      "rewards": [
+        {
+          "id": "5B00000002000601",
+          "type": "item",
+          "item": {
+            "id": "minecraft:lantern",
+            "count": 1
+          },
+          "team_reward": true,
+          "auto": "disabled",
+          "exclude_from_claim_all": true,
+          "count": 4
+        }
+      ]
+    },
+    {
+      "id": "4200000000020007",
+      "x": 5.0,
+      "y": 0.0,
+      "icon": {
+        "id": "minecraft:bell"
+      },
+      "shape": "diamond",
+      "size": 1.36,
+      "optional": false,
+      "dependencies": [
+        "4200000000020006"
+      ],
+      "tasks": [
+        {
+          "id": "4300000200070001",
+          "type": "advancement",
+          "advancement": "minecolonies:minecolonies/colony_population_10",
+          "criterion": "",
+          "icon": {
+            "id": "minecraft:bell"
+          }
+        }
+      ],
+      "rewards": [
+        {
+          "id": "5B00000002000701",
+          "type": "item",
+          "item": {
+            "id": "minecraft:stone_bricks",
+            "count": 1
+          },
+          "team_reward": true,
+          "auto": "disabled",
+          "exclude_from_claim_all": true,
+          "count": 24
+        }
+      ]
+    },
+    {
+      "id": "4200000000020008",
+      "x": -1.0,
+      "y": 3.0,
+      "icon": {
+        "id": "minecolonies:blockhutcook"
+      },
+      "shape": "circle",
+      "size": 0.93,
+      "optional": true,
+      "dependencies": [
+        "4200000000020003"
+      ],
+      "tasks": [
+        {
+          "id": "4300000200080001",
+          "type": "advancement",
+          "advancement": "minecolonies:production/build_cook",
+          "criterion": "",
+          "icon": {
+            "id": "minecolonies:blockhutcook"
+          }
+        }
+      ]
+    },
+    {
+      "id": "4200000000020009",
+      "x": -1.0,
+      "y": -3.0,
+      "icon": {
+        "id": "minecolonies:blockhutminer"
+      },
+      "shape": "circle",
+      "size": 0.93,
+      "optional": true,
+      "dependencies": [
+        "4200000000020002"
+      ],
+      "tasks": [
+        {
+          "id": "4300000200090001",
+          "type": "advancement",
+          "advancement": "minecolonies:production/build_miner",
+          "criterion": "",
+          "icon": {
+            "id": "minecolonies:blockhutminer"
+          }
+        }
+      ]
+    },
+    {
+      "id": "420000000002000A",
+      "x": 3.0,
+      "y": -2.0,
+      "icon": {
+        "id": "minecolonies:blockhutbuilder"
+      },
+      "shape": "circle",
+      "size": 0.93,
+      "optional": true,
+      "dependencies": [
+        "4200000000020005"
+      ],
+      "tasks": [
+        {
+          "id": "43000002000A0001",
+          "type": "advancement",
+          "advancement": "minecolonies:minecolonies/build_builder_2",
+          "criterion": "",
+          "icon": {
+            "id": "minecolonies:blockhutbuilder"
+          }
+        }
+      ]
+    },
+    {
+      "id": "420000000002000B",
+      "x": 3.0,
+      "y": 2.0,
+      "icon": {
+        "id": "minecolonies:blockhutguardtower"
+      },
+      "shape": "circle",
+      "size": 0.93,
+      "optional": true,
+      "dependencies": [
+        "4200000000020005"
+      ],
+      "tasks": [
+        {
+          "id": "43000002000B0001",
+          "type": "advancement",
+          "advancement": "minecolonies:minecolonies/build_guard_tower",
+          "criterion": "",
+          "icon": {
+            "id": "minecolonies:blockhutguardtower"
+          }
+        }
+      ]
+    }
+  ]
+}

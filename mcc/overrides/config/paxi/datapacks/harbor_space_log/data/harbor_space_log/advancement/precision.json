@@ -1,0 +1,30 @@
+{
+  "criteria": {
+    "precision_mechanism": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "create:precision_mechanism"
+          }
+        ]
+      }
+    },
+    "portal_wand": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "immersive_portals:portal_wand"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "precision_mechanism",
+      "portal_wand"
+    ]
+  ]
+}

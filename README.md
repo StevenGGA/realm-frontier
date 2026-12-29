@@ -1,8 +1,14 @@
-# 列国纪元 · Realm Frontier
+# 魔法、齿轮与殖民地 · Magic, Cogs & Colonies
+
+**MCC 1.0 Alpha 1** · [下载客户端、服务端和装备表](https://github.com/StevenGGA/realm-frontier/releases/tag/mcc-v1.0.0-alpha.1) · [从零开局](mcc/overrides/先读我.txt) · [战斗与双持](mcc/overrides/战斗与双持.md) · [源码与构建](mcc/) · [独立服安装](mcc/server/README.zh-CN.md)
+
+本分支的当前工程在 `mcc/`。PCL 玩家下载 Release 中的 **Client-PCL.zip**，整包拖入启动器。独立服已验证安装，尚未启动验证或联机压测。下方为历史项目说明。
+
+## 列国纪元 · Realm Frontier
 
 > **澄港 05 · 空间工程** ｜ [客户端和服务端下载](https://github.com/StevenGGA/realm-frontier/releases/tag/harbor-lab-v0.5.0) · [整合包源码和构建](harbor-lab/) · [七章主线和七条旅程](harbor-lab/overrides/任务总览.md)
 >
-> 本分支的整合包独立放在 `harbor-lab/`，无需编译根工程，不加载 Realm 系列自研模组。下文是原有 1.7 开发工程的说明。
+> 旧版澄港 05 的整合包独立放在 `harbor-lab/`，无需编译根工程，不加载 Realm 系列自研模组。下文是原有 1.7 开发工程的说明。
 
 ## 原有 1.7 开发工程
 

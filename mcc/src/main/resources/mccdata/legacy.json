@@ -1,0 +1,429 @@
+[
+  {
+    "id": "mcc:legacy_01",
+    "name": "远古龙血",
+    "source": "末影龙",
+    "mechanism": "龙翼短距滑翔，空中蓄力俯冲，落地范围冲击视为重击。随高度增加并设上限",
+    "event": {
+      "kind": "首领",
+      "all": [
+        "末影龙"
+      ],
+      "proof": null,
+      "dropRate": null
+    },
+    "compatibility": {
+      "mcc:origin_01": {
+        "allowed": true,
+        "rule": "可"
+      },
+      "mcc:origin_10": {
+        "allowed": null,
+        "rule": "驱动逐项待核"
+      }
+    },
+    "cost": null,
+    "cooldownSeconds": null,
+    "multiplier": null,
+    "status": "设计待实现",
+    "runtimeReady": false
+  },
+  {
+    "id": "mcc:legacy_02",
+    "name": "深渊的回眸",
+    "source": "利维坦",
+    "mechanism": "持续凝视敌人或位置生成漩涡，牵引附近敌人与部分弹射物。水下扩大范围，无法拖动的首领改为短时削防",
+    "event": {
+      "kind": "首领",
+      "all": [
+        "利维坦"
+      ],
+      "proof": null,
+      "dropRate": null
+    },
+    "compatibility": {
+      "mcc:origin_01": {
+        "allowed": false,
+        "rule": "禁"
+      },
+      "mcc:origin_10": {
+        "allowed": null,
+        "rule": "驱动逐项待核"
+      }
+    },
+    "cost": null,
+    "cooldownSeconds": null,
+    "multiplier": null,
+    "status": "设计待实现",
+    "runtimeReady": false
+  },
+  {
+    "id": "mcc:legacy_03",
+    "name": "不灭薪火",
+    "source": "焰魔",
+    "mechanism": "普攻留火种，重击或蓄力引爆，传播至附近无火种者。可与火系能力联动，限制重复传播",
+    "event": {
+      "kind": "首领",
+      "all": [
+        "焰魔"
+      ],
+      "proof": null,
+      "dropRate": null
+    },
+    "compatibility": {
+      "mcc:origin_01": {
+        "allowed": false,
+        "rule": "禁"
+      },
+      "mcc:origin_10": {
+        "allowed": null,
+        "rule": "驱动逐项待核"
+      }
+    },
+    "cost": null,
+    "cooldownSeconds": null,
+    "multiplier": null,
+    "status": "设计待实现",
+    "runtimeReady": false
+  },
+  {
+    "id": "mcc:legacy_04",
+    "name": "机械之心",
+    "source": "先驱者",
+    "mechanism": "攻击、格挡、冲刺为飞轮储能。满能记录下一次合格攻击，在原处延迟复刻。独立伤害系数，不能复制奥义或再次复刻。0.5 秒延迟与工厂预充为候选",
+    "event": {
+      "kind": "首领",
+      "all": [
+        "先驱者"
+      ],
+      "proof": null,
+      "dropRate": null
+    },
+    "compatibility": {
+      "mcc:origin_01": {
+        "allowed": true,
+        "rule": "可"
+      },
+      "mcc:origin_10": {
+        "allowed": null,
+        "rule": "驱动逐项待核"
+      }
+    },
+    "cost": null,
+    "cooldownSeconds": null,
+    "multiplier": null,
+    "status": "设计待实现",
+    "runtimeReady": false
+  },
+  {
+    "id": "mcc:legacy_05",
+    "name": "冥府契约",
+    "source": "凋灵",
+    "mechanism": "损血的一部分短时显示为灰血，分别标记来源敌人。反击对应敌人追回，逾期失效，不能超过各自欠额，无复活。损失 10 点可追回 6 点为试算",
+    "event": {
+      "kind": "首领",
+      "all": [
+        "凋灵"
+      ],
+      "proof": null,
+      "dropRate": null
+    },
+    "compatibility": {
+      "mcc:origin_01": {
+        "allowed": false,
+        "rule": "禁"
+      },
+      "mcc:origin_10": {
+        "allowed": null,
+        "rule": "驱动逐项待核"
+      }
+    },
+    "cost": null,
+    "cooldownSeconds": null,
+    "multiplier": null,
+    "status": "设计待实现",
+    "runtimeReady": false
+  },
+  {
+    "id": "mcc:legacy_06",
+    "name": "森林的祝福",
+    "source": "暮色森林探索",
+    "mechanism": "用背包种子催生临时花园，治疗本人、友军和己方召唤物，藤蔓缠敌，过量治疗积成果实，拾取给临时护盾。结束后不改地形",
+    "event": {
+      "kind": "探索",
+      "all": [
+        "暮色森林探索"
+      ],
+      "proof": null,
+      "dropRate": null
+    },
+    "compatibility": {
+      "mcc:origin_01": {
+        "allowed": false,
+        "rule": "禁"
+      },
+      "mcc:origin_10": {
+        "allowed": null,
+        "rule": "驱动逐项待核"
+      }
+    },
+    "cost": null,
+    "cooldownSeconds": null,
+    "multiplier": null,
+    "status": "设计待实现",
+    "runtimeReady": false
+  },
+  {
+    "id": "mcc:legacy_07",
+    "name": "虚空行者",
+    "source": "末地城探索",
+    "mechanism": "留下空间锚点后短移，时限内再用可回原处。仅回位置，生命、法力、物品与冷却保持当前状态。返回前验证安全落点",
+    "event": {
+      "kind": "探索",
+      "all": [
+        "末地城探索"
+      ],
+      "proof": null,
+      "dropRate": null
+    },
+    "compatibility": {
+      "mcc:origin_01": {
+        "allowed": false,
+        "rule": "禁"
+      },
+      "mcc:origin_10": {
+        "allowed": null,
+        "rule": "驱动逐项待核"
+      }
+    },
+    "cost": null,
+    "cooldownSeconds": null,
+    "multiplier": null,
+    "status": "设计待实现",
+    "runtimeReady": false
+  },
+  {
+    "id": "mcc:legacy_08",
+    "name": "百工之祖",
+    "source": "建匠魂熔炉和工匠砧，完成金属浇铸、合金制造、5 种不同器型、1 次高级改造及 Create 金属加工线",
+    "mechanism": "自制装备每件可选 1 项大师工艺，允许重调，卸下传承后附加效果失效",
+    "event": {
+      "kind": "复合试炼",
+      "all": [
+        "建匠魂熔炉",
+        "建工匠砧",
+        "金属浇铸",
+        "合金制造",
+        {
+          "不同器型": 5
+        },
+        {
+          "高级改造": 1
+        },
+        "Create 金属加工线"
+      ],
+      "proof": null,
+      "dropRate": null
+    },
+    "compatibility": {
+      "mcc:origin_01": {
+        "allowed": true,
+        "rule": "可，导魔受限"
+      },
+      "mcc:origin_10": {
+        "allowed": null,
+        "rule": "驱动逐项待核"
+      }
+    },
+    "cost": null,
+    "cooldownSeconds": null,
+    "multiplier": null,
+    "status": "设计待实现",
+    "runtimeReady": false,
+    "choices": {
+      "rule": "每件自制装备选一，卸下失效",
+      "options": [
+        "轻量化",
+        "重心前移",
+        "精密研磨",
+        "千锤百炼",
+        "导魔刻纹",
+        "模块化"
+      ]
+    }
+  },
+  {
+    "id": "mcc:legacy_09",
+    "name": "钢铁意志",
+    "source": "单场累计有效承伤超过自身最大生命，低血击杀精英，完成村庄或殖民地防卫，另有无死亡首领胜利",
+    "mechanism": "受击退、眩晕、冻结或减速积累意志，满后主动解控，短时霸体和高击退抗性，部分控制转为下一击冲击力",
+    "event": {
+      "kind": "复合试炼",
+      "all": [
+        "单场累计有效承伤超过自身最大生命",
+        "低血击杀精英",
+        {
+          "任选一": [
+            "村庄防卫",
+            "殖民地防卫"
+          ]
+        },
+        "无死亡首领胜利"
+      ],
+      "proof": null,
+      "dropRate": null
+    },
+    "compatibility": {
+      "mcc:origin_01": {
+        "allowed": true,
+        "rule": "可"
+      },
+      "mcc:origin_10": {
+        "allowed": null,
+        "rule": "驱动逐项待核"
+      }
+    },
+    "cost": null,
+    "cooldownSeconds": null,
+    "multiplier": null,
+    "status": "设计待实现",
+    "runtimeReady": false
+  },
+  {
+    "id": "mcc:legacy_10",
+    "name": "万民之主",
+    "source": "50 人领地，大学、医院、兵营、仓库建成，具备稳定职业体系并完成领地防卫",
+    "mechanism": "从真实在岗职业中选 1 项王国支援，检查产能、权限和库存，按实际消耗扣料",
+    "event": {
+      "kind": "复合试炼",
+      "all": [
+        {
+          "领地人口": 50
+        },
+        "大学建成",
+        "医院建成",
+        "兵营建成",
+        "仓库建成",
+        "稳定职业体系",
+        "领地防卫"
+      ],
+      "proof": null,
+      "dropRate": null
+    },
+    "compatibility": {
+      "mcc:origin_01": {
+        "allowed": true,
+        "rule": "可，禁主动施法支援"
+      },
+      "mcc:origin_10": {
+        "allowed": null,
+        "rule": "驱动逐项待核"
+      }
+    },
+    "cost": null,
+    "cooldownSeconds": null,
+    "multiplier": null,
+    "status": "设计待实现",
+    "runtimeReady": false,
+    "choices": {
+      "rule": "选一，检查在岗、权限、产能和库存",
+      "options": [
+        "铁匠维修",
+        "医生急救",
+        "厨师宴席",
+        "守卫护卫",
+        "炼金师供药",
+        "工程师便携防御"
+      ]
+    }
+  },
+  {
+    "id": "mcc:legacy_11",
+    "name": "开拓者",
+    "source": "15 种生物群系、5 种遗迹结构、1 次远洋航行、进入下界、远离主领地建野外营地",
+    "mechanism": "可收回营地提供休息、烹饪、维修、地图记录及有限储物。长期活动适应当地严寒、深水等环境",
+    "event": {
+      "kind": "复合试炼",
+      "all": [
+        {
+          "不同生物群系": 15
+        },
+        {
+          "不同遗迹结构": 5
+        },
+        {
+          "远洋航行": 1
+        },
+        "进入下界",
+        "远离主领地建野外营地"
+      ],
+      "proof": null,
+      "dropRate": null
+    },
+    "compatibility": {
+      "mcc:origin_01": {
+        "allowed": true,
+        "rule": "可"
+      },
+      "mcc:origin_10": {
+        "allowed": null,
+        "rule": "驱动逐项待核"
+      }
+    },
+    "cost": null,
+    "cooldownSeconds": null,
+    "multiplier": null,
+    "status": "设计待实现",
+    "runtimeReady": false
+  },
+  {
+    "id": "mcc:legacy_12",
+    "name": "炼金贤者",
+    "source": "制酿造台，亲酿 10 种药剂，掌握喷溅与滞留，收集下界和末地炼金材料，完成 1 次高阶复方实验",
+    "mechanism": "两种药剂调和，允许调整释放方式。低于 30% 生命自动用药仅作后续候选",
+    "event": {
+      "kind": "复合试炼",
+      "all": [
+        "制酿造台",
+        {
+          "亲酿不同药剂": 10
+        },
+        "掌握喷溅",
+        "掌握滞留",
+        "下界炼金材料",
+        "末地炼金材料",
+        {
+          "高阶复方实验": 1
+        }
+      ],
+      "proof": null,
+      "dropRate": null
+    },
+    "compatibility": {
+      "mcc:origin_01": {
+        "allowed": true,
+        "rule": "可，限物质炼金"
+      },
+      "mcc:origin_10": {
+        "allowed": null,
+        "rule": "驱动逐项待核"
+      }
+    },
+    "cost": null,
+    "cooldownSeconds": null,
+    "multiplier": null,
+    "status": "设计待实现",
+    "runtimeReady": false,
+    "choices": {
+      "rule": "复方候选",
+      "options": [
+        "力量＋迅捷",
+        "治疗＋再生",
+        "抗火＋水下呼吸",
+        "中毒＋缓慢",
+        "隐身＋迅捷",
+        "瞬间伤害＋虚弱"
+      ]
+    }
+  }
+]

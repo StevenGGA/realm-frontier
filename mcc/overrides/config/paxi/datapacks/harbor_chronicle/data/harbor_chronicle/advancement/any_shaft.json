@@ -1,0 +1,39 @@
+{
+  "criteria": {
+    "any_shaft": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structures": [
+                  "bettermineshafts:mineshaft_acacia",
+                  "bettermineshafts:mineshaft_desert",
+                  "bettermineshafts:mineshaft_dripstone",
+                  "bettermineshafts:mineshaft_ice",
+                  "bettermineshafts:mineshaft_jungle",
+                  "bettermineshafts:mineshaft_lush",
+                  "bettermineshafts:mineshaft_mesa",
+                  "bettermineshafts:mineshaft_mushroom",
+                  "bettermineshafts:mineshaft_oak",
+                  "bettermineshafts:mineshaft_overgrown",
+                  "bettermineshafts:mineshaft_red_desert",
+                  "bettermineshafts:mineshaft_spruce",
+                  "bettermineshafts:mineshaft_spruce_snowy"
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "any_shaft"
+    ]
+  ]
+}

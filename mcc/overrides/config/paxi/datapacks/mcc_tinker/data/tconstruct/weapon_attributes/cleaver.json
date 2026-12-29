@@ -1,0 +1,26 @@
+{
+  "parent": "bettercombat:claymore",
+  "attributes": {
+    "two_handed": false,
+    "pose": "",
+    "attacks": [
+      {
+        "hitbox": "FORWARD_BOX",
+        "angle": 80,
+        "animation": "bettercombat:one_handed_slash_horizontal_right",
+        "upswing": 0.52,
+        "damage_multiplier": 1
+      },
+      {
+        "hitbox": "FORWARD_BOX",
+        "angle": 60,
+        "animation": "bettercombat:one_handed_slam",
+        "upswing": 0.56,
+        "damage_multiplier": 1,
+        "swing_sound": {
+          "id": "bettercombat:claymore_slam"
+        }
+      }
+    ]
+  }
+}

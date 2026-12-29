@@ -1,0 +1,351 @@
+{
+  "id": "4100000000000003",
+  "filename": "03_wheelworks",
+  "order_index": 2,
+  "group": "4400000000000001",
+  "icon": {
+    "id": "create:mechanical_press"
+  },
+  "default_quest_shape": "circle",
+  "default_quest_size": 1.0,
+  "consume_items": false,
+  "progression_mode": "linear",
+  "quests": [
+    {
+      "id": "4200000000030001",
+      "x": -5.0,
+      "y": 0.0,
+      "icon": {
+        "id": "create:andesite_alloy"
+      },
+      "shape": "hexagon",
+      "size": 1.12,
+      "optional": false,
+      "dependencies": [
+        "4200000000010002"
+      ],
+      "tasks": [
+        {
+          "id": "4300000300010001",
+          "type": "advancement",
+          "advancement": "create:andesite_alloy",
+          "criterion": "",
+          "icon": {
+            "id": "create:andesite_alloy"
+          }
+        },
+        {
+          "id": "4300000300010002",
+          "type": "advancement",
+          "advancement": "create:andesite_casing",
+          "criterion": "",
+          "icon": {
+            "id": "create:andesite_alloy"
+          }
+        }
+      ],
+      "rewards": [
+        {
+          "id": "5B00000003000101",
+          "type": "item",
+          "item": {
+            "id": "minecraft:andesite",
+            "count": 1
+          },
+          "team_reward": true,
+          "auto": "disabled",
+          "exclude_from_claim_all": true,
+          "count": 8
+        }
+      ]
+    },
+    {
+      "id": "4200000000030002",
+      "x": -3.0,
+      "y": 0.0,
+      "icon": {
+        "id": "create:water_wheel"
+      },
+      "shape": "hexagon",
+      "size": 1.12,
+      "optional": false,
+      "dependencies": [
+        "4200000000030001"
+      ],
+      "tasks": [
+        {
+          "id": "4300000300020001",
+          "type": "advancement",
+          "advancement": "create:water_wheel",
+          "criterion": "",
+          "icon": {
+            "id": "create:water_wheel"
+          }
+        }
+      ],
+      "rewards": [
+        {
+          "id": "5B00000003000201",
+          "type": "item",
+          "item": {
+            "id": "create:shaft",
+            "count": 1
+          },
+          "team_reward": true,
+          "auto": "disabled",
+          "exclude_from_claim_all": true,
+          "count": 4
+        }
+      ]
+    },
+    {
+      "id": "4200000000030003",
+      "x": -1.0,
+      "y": -1.5,
+      "icon": {
+        "id": "create:belt_connector"
+      },
+      "shape": "hexagon",
+      "size": 1.12,
+      "optional": false,
+      "dependencies": [
+        "4200000000030002"
+      ],
+      "tasks": [
+        {
+          "id": "4300000300030001",
+          "type": "advancement",
+          "advancement": "create:belt",
+          "criterion": "",
+          "icon": {
+            "id": "create:belt_connector"
+          }
+        }
+      ],
+      "rewards": [
+        {
+          "id": "5B00000003000301",
+          "type": "item",
+          "item": {
+            "id": "minecraft:barrel",
+            "count": 1
+          },
+          "team_reward": true,
+          "auto": "disabled",
+          "exclude_from_claim_all": true,
+          "count": 2
+        }
+      ]
+    },
+    {
+      "id": "4200000000030004",
+      "x": -1.0,
+      "y": 1.5,
+      "icon": {
+        "id": "create:mechanical_press"
+      },
+      "shape": "hexagon",
+      "size": 1.12,
+      "optional": false,
+      "dependencies": [
+        "4200000000030002"
+      ],
+      "tasks": [
+        {
+          "id": "4300000300040001",
+          "type": "advancement",
+          "advancement": "create:mechanical_press",
+          "criterion": "",
+          "icon": {
+            "id": "create:mechanical_press"
+          }
+        }
+      ],
+      "rewards": [
+        {
+          "id": "5B00000003000401",
+          "type": "item",
+          "item": {
+            "id": "create:cogwheel",
+            "count": 1
+          },
+          "team_reward": true,
+          "auto": "disabled",
+          "exclude_from_claim_all": true,
+          "count": 2
+        }
+      ]
+    },
+    {
+      "id": "4200000000030005",
+      "x": 1.0,
+      "y": 0.0,
+      "icon": {
+        "id": "create:iron_sheet"
+      },
+      "shape": "hexagon",
+      "size": 1.12,
+      "optional": false,
+      "dependencies": [
+        "4200000000030004",
+        "4200000000030003"
+      ],
+      "tasks": [
+        {
+          "id": "4300000300050001",
+          "type": "item",
+          "item": {
+            "id": "create:iron_sheet",
+            "count": 1
+          },
+          "count": 8,
+          "consume_items": false
+        }
+      ],
+      "rewards": [
+        {
+          "id": "5B00000003000501",
+          "type": "item",
+          "item": {
+            "id": "minecraft:glass",
+            "count": 1
+          },
+          "team_reward": true,
+          "auto": "disabled",
+          "exclude_from_claim_all": true,
+          "count": 8
+        }
+      ]
+    },
+    {
+      "id": "4200000000030006",
+      "x": 3.0,
+      "y": 0.0,
+      "icon": {
+        "id": "create:mechanical_mixer"
+      },
+      "shape": "hexagon",
+      "size": 1.12,
+      "optional": false,
+      "dependencies": [
+        "4200000000030005"
+      ],
+      "tasks": [
+        {
+          "id": "4300000300060001",
+          "type": "advancement",
+          "advancement": "create:mechanical_mixer",
+          "criterion": "",
+          "icon": {
+            "id": "create:mechanical_mixer"
+          }
+        }
+      ],
+      "rewards": [
+        {
+          "id": "5B00000003000601",
+          "type": "item",
+          "item": {
+            "id": "minecraft:gravel",
+            "count": 1
+          },
+          "team_reward": true,
+          "auto": "disabled",
+          "exclude_from_claim_all": true,
+          "count": 8
+        }
+      ]
+    },
+    {
+      "id": "4200000000030007",
+      "x": 5.0,
+      "y": 0.0,
+      "icon": {
+        "id": "create:encased_fan"
+      },
+      "shape": "diamond",
+      "size": 1.36,
+      "optional": false,
+      "dependencies": [
+        "4200000000030006"
+      ],
+      "tasks": [
+        {
+          "id": "4300000300070001",
+          "type": "advancement",
+          "advancement": "create:fan_processing",
+          "criterion": "",
+          "icon": {
+            "id": "create:encased_fan"
+          }
+        }
+      ],
+      "rewards": [
+        {
+          "id": "5B00000003000701",
+          "type": "item",
+          "item": {
+            "id": "create:andesite_funnel",
+            "count": 1
+          },
+          "team_reward": true,
+          "auto": "disabled",
+          "exclude_from_claim_all": true,
+          "count": 2
+        }
+      ]
+    },
+    {
+      "id": "4200000000030008",
+      "x": -3.0,
+      "y": -2.5,
+      "icon": {
+        "id": "create:millstone"
+      },
+      "shape": "circle",
+      "size": 0.93,
+      "optional": true,
+      "dependencies": [
+        "4200000000030002"
+      ],
+      "tasks": [
+        {
+          "id": "4300000300080001",
+          "type": "advancement",
+          "advancement": "create:millstone",
+          "criterion": "",
+          "icon": {
+            "id": "create:millstone"
+          }
+        }
+      ]
+    },
+    {
+      "id": "4200000000030009",
+      "x": 1.0,
+      "y": -2.5,
+      "icon": {
+        "id": "create:item_vault"
+      },
+      "shape": "circle",
+      "size": 0.93,
+      "optional": true,
+      "dependencies": [
+        "4200000000030003"
+      ],
+      "tasks": [
+        {
+          "id": "4300000300090001",
+          "type": "observation",
+          "observation_type": "block",
+          "observe_type": 0,
+          "timer": 20,
+          "to_observe": "create:item_vault",
+          "icon": {
+            "id": "create:item_vault"
+          }
+        }
+      ]
+    }
+  ]
+}

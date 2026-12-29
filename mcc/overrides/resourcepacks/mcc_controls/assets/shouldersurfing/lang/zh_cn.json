@@ -1,0 +1,22 @@
+{
+  "Shoulder Surfing": "越肩视角",
+  "key.shouldersurfing.adjust_camera_left": "镜头左移",
+  "key.shouldersurfing.adjust_camera_right": "镜头右移",
+  "key.shouldersurfing.adjust_camera_in": "拉近镜头",
+  "key.shouldersurfing.adjust_camera_out": "拉远镜头",
+  "key.shouldersurfing.adjust_camera_up": "抬高镜头",
+  "key.shouldersurfing.adjust_camera_down": "降低镜头",
+  "key.shouldersurfing.swap_shoulder": "左右换肩",
+  "key.shouldersurfing.free_look": "自由观察",
+  "key.shouldersurfing.toggle_first_person": "切换第一人称",
+  "key.shouldersurfing.toggle_third_person_front": "切换第三人称正面视角",
+  "key.shouldersurfing.toggle_third_person_back": "切换第三人称背面视角",
+  "key.shouldersurfing.toggle_camera_coupling": "切换镜头与角色朝向联动",
+  "key.shouldersurfing.toggle_x_offset_presets": "切换镜头水平偏移预设",
+  "key.shouldersurfing.toggle_y_offset_presets": "切换镜头高度预设",
+  "key.shouldersurfing.toggle_z_offset_presets": "切换镜头距离预设",
+  "key.shouldersurfing.enter_first_person": "进入第一人称",
+  "key.shouldersurfing.enter_third_person_front": "进入第三人称正面视角",
+  "key.shouldersurfing.enter_third_person_back": "进入第三人称背面视角",
+  "key.shouldersurfing.enter_shoulder_surfing": "进入越肩视角"
+}

@@ -1,0 +1,442 @@
+{
+  "id": "4100000000000007",
+  "filename": "07_capital",
+  "order_index": 6,
+  "group": "4400000000000001",
+  "icon": {
+    "id": "minecolonies:blockhuttownhall"
+  },
+  "default_quest_shape": "circle",
+  "default_quest_size": 1.0,
+  "consume_items": false,
+  "progression_mode": "linear",
+  "quests": [
+    {
+      "id": "4200000000070001",
+      "x": -5.0,
+      "y": 0.0,
+      "icon": {
+        "id": "minecolonies:blockhuttavern"
+      },
+      "shape": "hexagon",
+      "size": 1.12,
+      "optional": false,
+      "dependencies": [
+        "4200000000020007"
+      ],
+      "tasks": [
+        {
+          "id": "4300000700010001",
+          "type": "advancement",
+          "advancement": "minecolonies:minecolonies/colony_population_25",
+          "criterion": "",
+          "icon": {
+            "id": "minecolonies:blockhuttavern"
+          }
+        }
+      ],
+      "rewards": [
+        {
+          "id": "5B00000007000101",
+          "type": "item",
+          "item": {
+            "id": "minecraft:bricks",
+            "count": 1
+          },
+          "team_reward": true,
+          "auto": "disabled",
+          "exclude_from_claim_all": true,
+          "count": 24
+        }
+      ]
+    },
+    {
+      "id": "4200000000070002",
+      "x": -3.0,
+      "y": -1.5,
+      "icon": {
+        "id": "minecolonies:blockhutuniversity"
+      },
+      "shape": "hexagon",
+      "size": 1.12,
+      "optional": false,
+      "dependencies": [
+        "4200000000070001"
+      ],
+      "tasks": [
+        {
+          "id": "4300000700020001",
+          "type": "observation",
+          "observation_type": "block",
+          "observe_type": 0,
+          "timer": 20,
+          "to_observe": "minecolonies:blockhutuniversity",
+          "icon": {
+            "id": "minecolonies:blockhutuniversity"
+          }
+        }
+      ],
+      "rewards": [
+        {
+          "id": "5B00000007000201",
+          "type": "item",
+          "item": {
+            "id": "minecraft:paper",
+            "count": 1
+          },
+          "team_reward": true,
+          "auto": "disabled",
+          "exclude_from_claim_all": true,
+          "count": 8
+        }
+      ]
+    },
+    {
+      "id": "4200000000070003",
+      "x": -3.0,
+      "y": 1.5,
+      "icon": {
+        "id": "minecolonies:blockhutsawmill"
+      },
+      "shape": "hexagon",
+      "size": 1.12,
+      "optional": false,
+      "dependencies": [
+        "4200000000070001"
+      ],
+      "tasks": [
+        {
+          "id": "4300000700030001",
+          "type": "advancement",
+          "advancement": "minecolonies:production/build_sawmill",
+          "criterion": "",
+          "icon": {
+            "id": "minecolonies:blockhutsawmill"
+          }
+        }
+      ],
+      "rewards": [
+        {
+          "id": "5B00000007000301",
+          "type": "item",
+          "item": {
+            "id": "minecraft:scaffolding",
+            "count": 1
+          },
+          "team_reward": true,
+          "auto": "disabled",
+          "exclude_from_claim_all": true,
+          "count": 16
+        }
+      ]
+    },
+    {
+      "id": "4200000000070004",
+      "x": -1.0,
+      "y": 1.5,
+      "icon": {
+        "id": "minecolonies:blockhutstonemason"
+      },
+      "shape": "hexagon",
+      "size": 1.12,
+      "optional": false,
+      "dependencies": [
+        "4200000000070003"
+      ],
+      "tasks": [
+        {
+          "id": "4300000700040001",
+          "type": "advancement",
+          "advancement": "minecolonies:production/build_stonemason",
+          "criterion": "",
+          "icon": {
+            "id": "minecolonies:blockhutstonemason"
+          }
+        }
+      ],
+      "rewards": [
+        {
+          "id": "5B00000007000401",
+          "type": "item",
+          "item": {
+            "id": "minecraft:stone_bricks",
+            "count": 1
+          },
+          "team_reward": true,
+          "auto": "disabled",
+          "exclude_from_claim_all": true,
+          "count": 32
+        }
+      ]
+    },
+    {
+      "id": "4200000000070005",
+      "x": -1.0,
+      "y": -1.5,
+      "icon": {
+        "id": "minecolonies:blockhutlibrary"
+      },
+      "shape": "hexagon",
+      "size": 1.12,
+      "optional": false,
+      "dependencies": [
+        "4200000000070002"
+      ],
+      "tasks": [
+        {
+          "id": "4300000700050001",
+          "type": "advancement",
+          "advancement": "minecolonies:minecolonies/colony_population_50",
+          "criterion": "",
+          "icon": {
+            "id": "minecolonies:blockhutlibrary"
+          }
+        }
+      ],
+      "rewards": [
+        {
+          "id": "5B00000007000501",
+          "type": "item",
+          "item": {
+            "id": "minecraft:lantern",
+            "count": 1
+          },
+          "team_reward": true,
+          "auto": "disabled",
+          "exclude_from_claim_all": true,
+          "count": 8
+        }
+      ]
+    },
+    {
+      "id": "4200000000070006",
+      "x": 1.0,
+      "y": 0.0,
+      "icon": {
+        "id": "minecolonies:blockhuttownhall"
+      },
+      "shape": "gear",
+      "size": 1.18,
+      "optional": false,
+      "dependencies": [
+        "4200000000070005",
+        "4200000000070004"
+      ],
+      "tasks": [
+        {
+          "id": "4300000700060001",
+          "type": "advancement",
+          "advancement": "minecolonies:minecolonies/build_town_hall_5",
+          "criterion": "",
+          "icon": {
+            "id": "minecolonies:blockhuttownhall"
+          }
+        }
+      ],
+      "rewards": [
+        {
+          "id": "5B00000007000601",
+          "type": "item",
+          "item": {
+            "id": "minecraft:red_carpet",
+            "count": 1
+          },
+          "team_reward": true,
+          "auto": "disabled",
+          "exclude_from_claim_all": true,
+          "count": 24
+        }
+      ]
+    },
+    {
+      "id": "4200000000070007",
+      "x": 3.0,
+      "y": 0.0,
+      "icon": {
+        "id": "minecraft:bell"
+      },
+      "shape": "diamond",
+      "size": 1.36,
+      "optional": false,
+      "dependencies": [
+        "4200000000070006",
+        "420000000005000A",
+        "4200000000060009"
+      ],
+      "tasks": [
+        {
+          "id": "4300000700070001",
+          "type": "advancement",
+          "advancement": "minecolonies:minecolonies/colony_population_75",
+          "criterion": "",
+          "icon": {
+            "id": "minecraft:bell"
+          }
+        }
+      ],
+      "rewards": [
+        {
+          "id": "5B00000007000701",
+          "type": "item",
+          "item": {
+            "id": "minecraft:bell",
+            "count": 1
+          },
+          "team_reward": true,
+          "auto": "disabled",
+          "exclude_from_claim_all": true
+        }
+      ]
+    },
+    {
+      "id": "4200000000070008",
+      "x": 5.0,
+      "y": 0.0,
+      "icon": {
+        "id": "minecraft:emerald"
+      },
+      "shape": "circle",
+      "size": 0.93,
+      "optional": true,
+      "dependencies": [
+        "4200000000070007"
+      ],
+      "tasks": [
+        {
+          "id": "4300000700080001",
+          "type": "advancement",
+          "advancement": "harbor_chronicle:citizens_100",
+          "criterion": "",
+          "icon": {
+            "id": "minecraft:emerald"
+          }
+        }
+      ]
+    },
+    {
+      "id": "4200000000070009",
+      "x": 5.0,
+      "y": 2.0,
+      "icon": {
+        "id": "minecraft:emerald_block"
+      },
+      "shape": "circle",
+      "size": 0.93,
+      "optional": true,
+      "dependencies": [
+        "4200000000070008"
+      ],
+      "tasks": [
+        {
+          "id": "4300000700090001",
+          "type": "advancement",
+          "advancement": "harbor_chronicle:citizens_150",
+          "criterion": "",
+          "icon": {
+            "id": "minecraft:emerald_block"
+          }
+        }
+      ]
+    },
+    {
+      "id": "420000000007000A",
+      "x": 3.0,
+      "y": 2.0,
+      "icon": {
+        "id": "minecraft:beacon"
+      },
+      "shape": "circle",
+      "size": 0.93,
+      "optional": true,
+      "dependencies": [
+        "4200000000070009"
+      ],
+      "tasks": [
+        {
+          "id": "43000007000A0001",
+          "type": "advancement",
+          "advancement": "harbor_chronicle:citizens_250",
+          "criterion": "",
+          "icon": {
+            "id": "minecraft:beacon"
+          }
+        }
+      ]
+    },
+    {
+      "id": "420000000007000B",
+      "x": -3.0,
+      "y": -3.5,
+      "icon": {
+        "id": "minecolonies:blockhutbarracks"
+      },
+      "shape": "circle",
+      "size": 0.93,
+      "optional": true,
+      "dependencies": [
+        "4200000000070001"
+      ],
+      "tasks": [
+        {
+          "id": "43000007000B0001",
+          "type": "advancement",
+          "advancement": "minecolonies:military/build_barracks",
+          "criterion": "",
+          "icon": {
+            "id": "minecolonies:blockhutbarracks"
+          }
+        }
+      ]
+    },
+    {
+      "id": "420000000007000C",
+      "x": -1.0,
+      "y": -3.5,
+      "icon": {
+        "id": "minecraft:shield"
+      },
+      "shape": "circle",
+      "size": 0.93,
+      "optional": true,
+      "dependencies": [
+        "420000000007000B"
+      ],
+      "tasks": [
+        {
+          "id": "43000007000C0001",
+          "type": "advancement",
+          "advancement": "minecolonies:military/army_8",
+          "criterion": "",
+          "icon": {
+            "id": "minecraft:shield"
+          }
+        }
+      ]
+    },
+    {
+      "id": "420000000007000D",
+      "x": 3.0,
+      "y": -2.0,
+      "icon": {
+        "id": "minecolonies:blockhutmysticalsite"
+      },
+      "shape": "circle",
+      "size": 0.93,
+      "optional": true,
+      "dependencies": [
+        "4200000000070006"
+      ],
+      "tasks": [
+        {
+          "id": "43000007000D0001",
+          "type": "advancement",
+          "advancement": "minecolonies:minecolonies/build_mysticalsite_5",
+          "criterion": "",
+          "icon": {
+            "id": "minecolonies:blockhutmysticalsite"
+          }
+        }
+      ]
+    }
+  ]
+}

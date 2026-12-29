@@ -1,0 +1,215 @@
+{
+  "id": "410000000000000D",
+  "filename": "13_sea",
+  "order_index": 12,
+  "group": "4400000000000002",
+  "icon": {
+    "id": "minecraft:oak_boat"
+  },
+  "default_quest_shape": "circle",
+  "default_quest_size": 1.0,
+  "consume_items": false,
+  "progression_mode": "linear",
+  "quests": [
+    {
+      "id": "42000000000D0001",
+      "x": -5.0,
+      "y": 0.0,
+      "icon": {
+        "id": "minecraft:fishing_rod"
+      },
+      "shape": "hexagon",
+      "size": 1.12,
+      "optional": false,
+      "tasks": [
+        {
+          "id": "4300000D00010001",
+          "type": "advancement",
+          "advancement": "minecraft:husbandry/fishy_business",
+          "criterion": "",
+          "icon": {
+            "id": "minecraft:fishing_rod"
+          }
+        }
+      ]
+    },
+    {
+      "id": "42000000000D0002",
+      "x": -2.5,
+      "y": -1.5,
+      "icon": {
+        "id": "minecraft:oak_boat"
+      },
+      "shape": "hexagon",
+      "size": 1.12,
+      "optional": false,
+      "dependencies": [
+        "42000000000D0001"
+      ],
+      "tasks": [
+        {
+          "id": "4300000D00020001",
+          "type": "advancement",
+          "advancement": "harbor_chronicle:any_wreck",
+          "criterion": "",
+          "icon": {
+            "id": "minecraft:oak_boat"
+          }
+        }
+      ]
+    },
+    {
+      "id": "42000000000D0003",
+      "x": 0.0,
+      "y": -1.5,
+      "icon": {
+        "id": "minecraft:heart_of_the_sea"
+      },
+      "shape": "hexagon",
+      "size": 1.12,
+      "optional": false,
+      "dependencies": [
+        "42000000000D0002"
+      ],
+      "tasks": [
+        {
+          "id": "4300000D00030001",
+          "type": "item",
+          "item": {
+            "id": "minecraft:heart_of_the_sea",
+            "count": 1
+          },
+          "count": 1,
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "42000000000D0004",
+      "x": 2.5,
+      "y": -1.5,
+      "icon": {
+        "id": "minecraft:conduit"
+      },
+      "shape": "hexagon",
+      "size": 1.12,
+      "optional": false,
+      "dependencies": [
+        "42000000000D0003"
+      ],
+      "tasks": [
+        {
+          "id": "4300000D00040001",
+          "type": "item",
+          "item": {
+            "id": "minecraft:conduit",
+            "count": 1
+          },
+          "count": 1,
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "42000000000D0005",
+      "x": -2.5,
+      "y": 1.5,
+      "icon": {
+        "id": "minecraft:pufferfish_bucket"
+      },
+      "shape": "circle",
+      "size": 0.93,
+      "optional": true,
+      "dependencies": [
+        "42000000000D0001"
+      ],
+      "tasks": [
+        {
+          "id": "4300000D00050001",
+          "type": "advancement",
+          "advancement": "minecraft:husbandry/tactical_fishing",
+          "criterion": "",
+          "icon": {
+            "id": "minecraft:pufferfish_bucket"
+          }
+        }
+      ]
+    },
+    {
+      "id": "42000000000D0006",
+      "x": 0.0,
+      "y": 1.5,
+      "icon": {
+        "id": "minecolonies:blockhutfisherman"
+      },
+      "shape": "circle",
+      "size": 0.93,
+      "optional": true,
+      "dependencies": [
+        "42000000000D0005"
+      ],
+      "tasks": [
+        {
+          "id": "4300000D00060001",
+          "type": "advancement",
+          "advancement": "minecolonies:production/build_fisherman",
+          "criterion": "",
+          "icon": {
+            "id": "minecolonies:blockhutfisherman"
+          }
+        }
+      ]
+    },
+    {
+      "id": "42000000000D0007",
+      "x": 2.5,
+      "y": 1.5,
+      "icon": {
+        "id": "minecraft:prismarine_bricks"
+      },
+      "shape": "hexagon",
+      "size": 1.12,
+      "optional": false,
+      "dependencies": [
+        "42000000000D0001"
+      ],
+      "tasks": [
+        {
+          "id": "4300000D00070001",
+          "type": "structure",
+          "structure": "minecraft:monument",
+          "icon": {
+            "id": "minecraft:prismarine_bricks"
+          }
+        }
+      ]
+    },
+    {
+      "id": "42000000000D0008",
+      "x": 5.0,
+      "y": 0.0,
+      "icon": {
+        "id": "minecraft:sea_lantern"
+      },
+      "shape": "diamond",
+      "size": 1.36,
+      "optional": false,
+      "dependencies": [
+        "42000000000D0007",
+        "42000000000D0004"
+      ],
+      "tasks": [
+        {
+          "id": "4300000D00080001",
+          "type": "item",
+          "item": {
+            "id": "minecraft:sea_lantern",
+            "count": 1
+          },
+          "count": 4,
+          "consume_items": false
+        }
+      ]
+    }
+  ]
+}

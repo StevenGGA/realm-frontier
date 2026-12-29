@@ -1,0 +1,31 @@
+plugins {
+    id 'java-library'
+    id 'net.neoforged.moddev' version '2.0.148'
+}
+group = 'mcc'
+version = '1.0.0-dev'
+java.toolchain.languageVersion = JavaLanguageVersion.of(21)
+repositories { mavenCentral() }
+neoForge { version = '21.1.262' }
+def sourceMods = providers.gradleProperty('modsDir').getOrElse('deps')
+// Create embeds Ponder. Java compilation needs its interfaces on the classpath.
+def extractPonder = tasks.register('extractPonder', Sync) {
+    from({ fileTree(dir: sourceMods, include: ['create-*.jar']).collect { zipTree(it) } })
+    include 'META-INF/jarjar/ponder-*.jar'
+    into layout.buildDirectory.dir('nested')
+}
+dependencies {
+    compileOnly fileTree(dir: sourceMods, include: ['*.jar'], exclude: ['mcc-*.jar'])
+    compileOnly files(extractPonder).asFileTree.matching { include '**/*.jar' }
+}
+tasks.named('compileJava') { dependsOn extractPonder }
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+    options.release = 21
+    options.debugOptions.debugLevel = 'source,lines'
+    options.compilerArgs.add('-proc:none')
+}
+tasks.named('jar') {
+    preserveFileTimestamps = false
+    reproducibleFileOrder = true
+}

@@ -1,0 +1,19 @@
+{
+  "criteria": {
+    "brass_loader": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "create_power_loader:brass_chunk_loader"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "brass_loader"
+    ]
+  ]
+}

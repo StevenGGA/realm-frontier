@@ -1,0 +1,14 @@
+{
+  "pack": {
+    "pack_format": 48,
+    "description": "MCC · 近战、双持与副手防御"
+  },
+  "filter": {
+    "block": [
+      {
+        "namespace": "^cataclysm$",
+        "path": "^weapon_attributes/bulwark_of_the_flame\\.json$"
+      }
+    ]
+  }
+}

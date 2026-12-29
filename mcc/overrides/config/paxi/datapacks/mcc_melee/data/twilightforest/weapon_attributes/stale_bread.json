@@ -1,0 +1,13 @@
+{
+  "parent": "bettercombat:cutlass",
+  "attributes": {
+    "attacks": [
+      {
+        "angle": 65
+      },
+      {
+        "angle": 65
+      }
+    ]
+  }
+}

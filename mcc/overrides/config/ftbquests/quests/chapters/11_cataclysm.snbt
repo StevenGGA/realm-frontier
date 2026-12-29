@@ -1,0 +1,341 @@
+{
+  "id": "410000000000000B",
+  "filename": "11_cataclysm",
+  "order_index": 10,
+  "group": "4400000000000002",
+  "icon": {
+    "id": "cataclysm:monstrous_eye"
+  },
+  "default_quest_shape": "circle",
+  "default_quest_size": 1.0,
+  "consume_items": false,
+  "progression_mode": "linear",
+  "quests": [
+    {
+      "id": "42000000000B0001",
+      "x": 0.0,
+      "y": -3.0,
+      "icon": {
+        "id": "minecraft:iron_sword"
+      },
+      "shape": "hexagon",
+      "size": 1.12,
+      "optional": false,
+      "tasks": [
+        {
+          "id": "4300000B00010001",
+          "type": "advancement",
+          "advancement": "cataclysm:root",
+          "criterion": "",
+          "icon": {
+            "id": "minecraft:iron_sword"
+          }
+        }
+      ]
+    },
+    {
+      "id": "42000000000B0002",
+      "x": -5.6,
+      "y": 0.0,
+      "icon": {
+        "id": "cataclysm:mech_eye"
+      },
+      "shape": "hexagon",
+      "size": 1.12,
+      "optional": false,
+      "dependencies": [
+        "42000000000B0001"
+      ],
+      "tasks": [
+        {
+          "id": "4300000B00020001",
+          "type": "advancement",
+          "advancement": "cataclysm:find_ancient_factory",
+          "criterion": "",
+          "icon": {
+            "id": "cataclysm:mech_eye"
+          }
+        },
+        {
+          "id": "4300000B00020002",
+          "type": "advancement",
+          "advancement": "cataclysm:kill_harbinger",
+          "criterion": "",
+          "icon": {
+            "id": "cataclysm:mech_eye"
+          }
+        }
+      ]
+    },
+    {
+      "id": "42000000000B0003",
+      "x": -4.0,
+      "y": 0.0,
+      "icon": {
+        "id": "cataclysm:desert_eye"
+      },
+      "shape": "hexagon",
+      "size": 1.12,
+      "optional": false,
+      "dependencies": [
+        "42000000000B0001"
+      ],
+      "tasks": [
+        {
+          "id": "4300000B00030001",
+          "type": "advancement",
+          "advancement": "cataclysm:find_cursed_pyramid",
+          "criterion": "",
+          "icon": {
+            "id": "cataclysm:desert_eye"
+          }
+        },
+        {
+          "id": "4300000B00030002",
+          "type": "advancement",
+          "advancement": "cataclysm:kill_remnant",
+          "criterion": "",
+          "icon": {
+            "id": "cataclysm:desert_eye"
+          }
+        }
+      ]
+    },
+    {
+      "id": "42000000000B0004",
+      "x": -2.4,
+      "y": 0.0,
+      "icon": {
+        "id": "cataclysm:cursed_eye"
+      },
+      "shape": "hexagon",
+      "size": 1.12,
+      "optional": false,
+      "dependencies": [
+        "42000000000B0001"
+      ],
+      "tasks": [
+        {
+          "id": "4300000B00040001",
+          "type": "advancement",
+          "advancement": "cataclysm:find_frosted_prison",
+          "criterion": "",
+          "icon": {
+            "id": "cataclysm:cursed_eye"
+          }
+        },
+        {
+          "id": "4300000B00040002",
+          "type": "advancement",
+          "advancement": "cataclysm:kill_maledictus",
+          "criterion": "",
+          "icon": {
+            "id": "cataclysm:cursed_eye"
+          }
+        }
+      ]
+    },
+    {
+      "id": "42000000000B0005",
+      "x": -0.8,
+      "y": 0.0,
+      "icon": {
+        "id": "cataclysm:abyss_eye"
+      },
+      "shape": "hexagon",
+      "size": 1.12,
+      "optional": false,
+      "dependencies": [
+        "42000000000B0001"
+      ],
+      "tasks": [
+        {
+          "id": "4300000B00050001",
+          "type": "advancement",
+          "advancement": "cataclysm:find_sunken_city",
+          "criterion": "",
+          "icon": {
+            "id": "cataclysm:abyss_eye"
+          }
+        },
+        {
+          "id": "4300000B00050002",
+          "type": "advancement",
+          "advancement": "cataclysm:kill_leviathan",
+          "criterion": "",
+          "icon": {
+            "id": "cataclysm:abyss_eye"
+          }
+        }
+      ]
+    },
+    {
+      "id": "42000000000B0006",
+      "x": 0.8,
+      "y": 0.0,
+      "icon": {
+        "id": "cataclysm:storm_eye"
+      },
+      "shape": "hexagon",
+      "size": 1.12,
+      "optional": false,
+      "dependencies": [
+        "42000000000B0001"
+      ],
+      "tasks": [
+        {
+          "id": "4300000B00060001",
+          "type": "advancement",
+          "advancement": "cataclysm:find_acropolis",
+          "criterion": "",
+          "icon": {
+            "id": "cataclysm:storm_eye"
+          }
+        },
+        {
+          "id": "4300000B00060002",
+          "type": "advancement",
+          "advancement": "cataclysm:kill_scylla",
+          "criterion": "",
+          "icon": {
+            "id": "cataclysm:storm_eye"
+          }
+        }
+      ]
+    },
+    {
+      "id": "42000000000B0007",
+      "x": 2.4,
+      "y": 0.0,
+      "icon": {
+        "id": "cataclysm:monstrous_eye"
+      },
+      "shape": "hexagon",
+      "size": 1.12,
+      "optional": false,
+      "dependencies": [
+        "42000000000B0001"
+      ],
+      "tasks": [
+        {
+          "id": "4300000B00070001",
+          "type": "advancement",
+          "advancement": "cataclysm:find_soul_black_smith",
+          "criterion": "",
+          "icon": {
+            "id": "cataclysm:monstrous_eye"
+          }
+        },
+        {
+          "id": "4300000B00070002",
+          "type": "advancement",
+          "advancement": "cataclysm:kill_monstrosity",
+          "criterion": "",
+          "icon": {
+            "id": "cataclysm:monstrous_eye"
+          }
+        }
+      ]
+    },
+    {
+      "id": "42000000000B0008",
+      "x": 4.0,
+      "y": 0.0,
+      "icon": {
+        "id": "cataclysm:flame_eye"
+      },
+      "shape": "hexagon",
+      "size": 1.12,
+      "optional": false,
+      "dependencies": [
+        "42000000000B0001"
+      ],
+      "tasks": [
+        {
+          "id": "4300000B00080001",
+          "type": "advancement",
+          "advancement": "cataclysm:find_burning_arena",
+          "criterion": "",
+          "icon": {
+            "id": "cataclysm:flame_eye"
+          }
+        },
+        {
+          "id": "4300000B00080002",
+          "type": "advancement",
+          "advancement": "cataclysm:kill_ignis",
+          "criterion": "",
+          "icon": {
+            "id": "cataclysm:flame_eye"
+          }
+        }
+      ]
+    },
+    {
+      "id": "42000000000B0009",
+      "x": 5.6,
+      "y": 0.0,
+      "icon": {
+        "id": "cataclysm:void_eye"
+      },
+      "shape": "hexagon",
+      "size": 1.12,
+      "optional": false,
+      "dependencies": [
+        "42000000000B0001"
+      ],
+      "tasks": [
+        {
+          "id": "4300000B00090001",
+          "type": "advancement",
+          "advancement": "cataclysm:find_ruined_citadel",
+          "criterion": "",
+          "icon": {
+            "id": "cataclysm:void_eye"
+          }
+        },
+        {
+          "id": "4300000B00090002",
+          "type": "advancement",
+          "advancement": "cataclysm:kill_ender_guardian",
+          "criterion": "",
+          "icon": {
+            "id": "cataclysm:void_eye"
+          }
+        }
+      ]
+    },
+    {
+      "id": "42000000000B000A",
+      "x": 0.0,
+      "y": 3.0,
+      "icon": {
+        "id": "cataclysm:the_incinerator"
+      },
+      "shape": "diamond",
+      "size": 1.36,
+      "optional": false,
+      "dependencies": [
+        "42000000000B0002",
+        "42000000000B0003",
+        "42000000000B0004",
+        "42000000000B0005",
+        "42000000000B0006",
+        "42000000000B0007",
+        "42000000000B0008",
+        "42000000000B0009"
+      ],
+      "tasks": [
+        {
+          "id": "4300000B000A0001",
+          "type": "advancement",
+          "advancement": "cataclysm:kill_all_bosses",
+          "criterion": "",
+          "icon": {
+            "id": "cataclysm:the_incinerator"
+          }
+        }
+      ]
+    }
+  ]
+}

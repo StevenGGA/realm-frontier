@@ -1,0 +1,19 @@
+{
+  "parent": "bettercombat:sickle",
+  "attributes": {
+    "attacks": [
+      {
+        "hitbox": "FORWARD_BOX",
+        "angle": 65,
+        "upswing": 0.35,
+        "damage_multiplier": 1
+      },
+      {
+        "hitbox": "FORWARD_BOX",
+        "angle": 65,
+        "upswing": 0.35,
+        "damage_multiplier": 1
+      }
+    ]
+  }
+}

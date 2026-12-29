@@ -1,0 +1,28 @@
+{
+  "structures": [
+    {
+      "structure": "minecolonies:barbarian_camp",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "salt": 1223366777,
+    "spacing": 55,
+    "separation": 25,
+    "type": "yungsapi:enhanced_random_spread",
+    "exclusion_zone": {
+      "other_set": "minecraft:villages",
+      "chunk_count": 8
+    },
+    "enhanced_exclusion_zone": {
+      "other_set": [
+        "minecolonies:empty_colony",
+        "cataclysm:frosted_prison",
+        "minecraft:woodland_mansions",
+        "irons_spellbooks:evoker_fort",
+        "irons_spellbooks:pyromancer_tower"
+      ],
+      "chunk_count": 8
+    }
+  }
+}

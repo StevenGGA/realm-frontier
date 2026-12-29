@@ -1,0 +1,131 @@
+[
+  {
+    "id": "mcc:ult_01", "name": "天地一线", "driver": "physical", "chapter": 1,
+    "cooldown": 45, "damage": 72, "multiplier": 7.2,
+    "fullHit": "完美拔刀，基础暴伤",
+    "unlock": "盾挡后 2 秒内用刀剑反击同一敌人累计 3 次，或一次刀剑横扫命中 3 敌。",
+    "rules": {
+      "quick": 2.6, "charged": 4.8, "perfectStart": 0.8, "perfectEnd": 1.1,
+      "extendedBy": "mcc:origin_04", "extendedEnd": 1.25, "baseCrit": 1.5, "maxCrit": 1.8,
+      "range": 12, "width": 3, "maxTargets": 8, "evade": 0.2, "delay": 0.35
+    }
+  },
+  {
+    "id": "mcc:ult_02", "name": "法天象地", "driver": "physical", "chapter": 4,
+    "cooldown": 90, "damage": 200, "multiplier": 20,
+    "fullHit": "6 次横扫，单次终结",
+    "unlock": "在下界近战各杀疣猪兽、凋灵骷髅、烈焰人 1 只，在玄武岩三角洲或下界要塞消耗金块和岩浆膏各 1 淬体。",
+    "rules": {
+      "duration": 8, "attacks": 6, "interval": 1.1, "sweep": 2.4, "stomp": 1.8,
+      "finisher": 5.6, "sweepRange": 9, "stompRadius": 6, "finisherRadius": 6, "reduction": 0.35
+    }
+  },
+  {
+    "id": "mcc:ult_03", "name": "刹那千击", "driver": "physical", "chapter": 2,
+    "cooldown": 55, "damage": 112, "multiplier": 11.2,
+    "fullHit": "攻速至少 2.4，10 斩加终结",
+    "unlock": "5 秒内近战有效命中 6 次且未受伤，可换敌、双持。",
+    "rules": {
+      "duration": 2.4, "range": 12, "retargetRange": 8, "maxTargets": 5, "reduction": 0.6,
+      "speedThresholds": [1.6, 1.8, 2, 2.2, 2.4], "slashes": [6, 7, 8, 9, 10],
+      "perSlash": 0.8, "finisher": 3.2
+    }
+  },
+  {
+    "id": "mcc:ult_04", "name": "落日贯城", "driver": "universal", "chapter": 2,
+    "cooldown": 60, "damage": 84, "multiplier": 8.4,
+    "fullHit": "满蓄，贯穿与延爆命中时均距发射点至少 40 格",
+    "unlock": "30 格外命中标靶中心 1 次或击杀 3 敌。",
+    "rules": {
+      "modes": ["实箭", "法箭"], "range": 96, "maxTargets": 8, "charge": 1.5,
+      "minimum": 2, "pierce": 4, "burst": 2, "delay": 0.5,
+      "distanceStep": 10, "perStep": 0.1, "maxBonus": 0.4
+    }
+  },
+  {
+    "id": "mcc:ult_05", "name": "神机降世", "driver": "universal", "chapter": 5,
+    "cooldown": 90, "damage": 192, "multiplier": 19.2,
+    "fullHit": "4 发机炮接 1 次满标记肩炮，重复两轮",
+    "unlock": "接通 Create 动力，用动力合成器造土豆加农炮并命中敌人，取得 FTB 图纸后首次装配神机核心。",
+    "rules": {
+      "modes": ["机械", "魔导"], "duration": 8, "power": 100, "interval": 0.4,
+      "gunCost": 5, "gun": 0.8, "cannonCost": 30, "cannon": 4, "radius": 4,
+      "maxMarks": 4, "perMark": 0.6, "reduction": 0.25
+    }
+  },
+  {
+    "id": "mcc:ult_06", "name": "万剑归宗", "driver": "magic", "chapter": 3,
+    "cooldown": 75, "damage": 96, "multiplier": 9.6,
+    "fullHit": "登记 28 种，单体 4 轮集火加巨剑",
+    "unlock": "在书架旁登记 3 种不同实物剑，再成功使用 1 次御物魔法。",
+    "rules": {
+      "minUnlockKinds": 3, "maxKinds": 28, "perKind": 0.01, "maxVisualSwords": 120,
+      "windup": 1, "duration": 4, "range": 36, "rounds": 4,
+      "focus": 1, "spread": 0.65, "maxSpreadTargets": 5, "finisher": 3.5, "finisherRadius": 5
+    }
+  },
+  {
+    "id": "mcc:ult_07", "name": "九霄神雷", "driver": "magic", "chapter": 4,
+    "cooldown": 75, "damage": 95, "multiplier": 9.5,
+    "fullHit": "同敌 2 次穿梭加雷柱，水中或明确潮湿加成一次",
+    "unlock": "雷暴中用充能核心右击避雷针制成雷霆之杖，或在下界要塞放置避雷针，消耗烈焰棒 1 和红石粉 4 引雷。",
+    "rules": {
+      "duration": 5, "maxDashes": 3, "maxDashesPerTarget": 2, "dash": 1.5,
+      "pillar": 5, "radius": 5, "wetBonus": 1.5
+    }
+  },
+  {
+    "id": "mcc:ult_08", "name": "千里冰封", "driver": "magic", "chapter": 3,
+    "cooldown": 65, "damage": 70, "multiplier": 7,
+    "fullHit": "预冻或在水中加成一次，冻结后 1 秒内主动碎冰",
+    "unlock": "在积雪群系的自然冰面用雪球命中 3 名不同敌人，或在该群系用冰霜法术完全冻结 3 名敌人。",
+    "rules": {
+      "expansion": 0.8, "radius": 10, "maxTargets": 16, "duration": 3, "initial": 1.5,
+      "earlyWindow": 1, "earlyShatter": 4.5, "lateShatter": 3, "frozenOrWaterBonus": 1
+    }
+  },
+  {
+    "id": "mcc:ult_09", "name": "百鬼渡河", "driver": "magic", "chapter": 4,
+    "cooldown": 75, "damage": 94, "multiplier": 9.4,
+    "fullHit": "3 轮冲锋加鬼将终结，消耗 3 魂",
+    "unlock": "在下界灵魂沙峡谷点燃灵魂营火，在其 16 格内杀 3 名亡灵敌人。",
+    "rules": {
+      "duration": 5, "length": 24, "width": 10, "rounds": 3, "perRound": 1.5,
+      "finisher": 2.5, "maxSouls": 3, "perSoul": 0.8, "outOfCombatExpiry": 20
+    }
+  },
+  {
+    "id": "mcc:ult_10", "name": "归墟", "driver": "magic", "chapter": 6,
+    "cooldown": 80, "damage": 85, "multiplier": 8.5,
+    "fullHit": "持续 3 秒加 3 层终爆",
+    "unlock": "在末地用末影珍珠传送至少 24 格，安全着陆存活 5 秒，随后在末地打开末影箱。",
+    "rules": {
+      "range": 28, "radius": 10, "maxTargets": 16, "maxProjectiles": 12,
+      "duration": 3, "perSecond": 1, "finisher": 4, "finisherRadius": 7,
+      "projectilesPerStack": 4, "extraManaPerStack": 100, "maxStacks": 3, "perStack": 0.5
+    }
+  },
+  {
+    "id": "mcc:ult_11", "name": "星海无岸", "driver": "magic", "chapter": 6,
+    "cooldown": 90, "damage": 90, "multiplier": 9,
+    "fullHit": "4 轮落星，三星闭合后 3 轮轰击，与未闭合收尾互斥",
+    "unlock": "探索末地城，在紫珀块上以 3 根末地烛组成边长 4–12 格的三角形，在中心完成仪式。",
+    "rules": {
+      "duration": 8, "radius": 12, "minSeparation": 4, "interval": 2, "rounds": 4,
+      "perRound": 0.75, "closedRounds": 3, "closedHit": 2, "openHit": 3, "openRadius": 5
+    }
+  },
+  {
+    "id": "mcc:ult_12", "name": "万家灯火", "driver": "magic", "chapter": 2,
+    "cooldown": 90, "damage": 30, "multiplier": 3,
+    "fullHit": "初始对敌伤害，治疗和护盾另按受益者最大生命计算",
+    "unlock": "关联领地首座正式住宅有居民入住后，具备相应权限者夜间回领地亲手点灯。",
+    "rules": {
+      "initial": 3, "duration": 8, "radius": 14, "maxBeneficiaries": 16, "reduction": 0.15,
+      "population": [1, 5, 12, 24, 40, 75], "shield": [0.2, 0.22, 0.24, 0.26, 0.28, 0.28],
+      "fallbackShield": 0.2, "celebrationMinPopulation": 75, "celebrationRequiresCrown": true,
+      "healInterval": 2, "pulses": 4, "healPerPulse": 0.05,
+      "watchPerPendingPulse": 0.04, "watchDuration": 6, "maxSupportBonus": 0.5
+    }
+  }
+]

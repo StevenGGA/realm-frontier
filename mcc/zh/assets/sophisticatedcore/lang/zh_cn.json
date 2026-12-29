@@ -1,0 +1,7 @@
+{
+  "item.sophisticatedcore.storage.tooltip.fluid_xp": "%s 级经验 %s",
+  "item.sophisticatedcore.storage.tooltip.fluid_with_capacity": "%s / %s mB %s",
+  "item.sophisticatedcore.storage.tooltip.fluid_xp_with_capacity": "%s / %s 级经验 %s",
+  "sophisticatedcore.configuration.disabledItems": "禁用的模组物品",
+  "sophisticatedcore.configuration.disabledItems.tooltip": "填入要禁用的物品注册名。这些物品的配方将被禁用，物品也会从创造模式物品栏隐藏。未列出的物品保持可用。\n例如 sophisticatedbackpacks:smelting_upgrade"
+}

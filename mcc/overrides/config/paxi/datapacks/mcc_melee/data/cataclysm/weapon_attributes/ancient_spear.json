@@ -1,0 +1,20 @@
+{
+  "attributes": {
+    "category": "spear",
+    "two_handed": true,
+    "range_bonus": 2,
+    "pose": "bettercombat:pose_two_handed_polearm",
+    "attacks": [
+      {
+        "hitbox": "FORWARD_BOX",
+        "angle": 0,
+        "upswing": 0.5,
+        "damage_multiplier": 1,
+        "animation": "bettercombat:two_handed_stab_right",
+        "swing_sound": {
+          "id": "bettercombat:spear_stab"
+        }
+      }
+    ]
+  }
+}

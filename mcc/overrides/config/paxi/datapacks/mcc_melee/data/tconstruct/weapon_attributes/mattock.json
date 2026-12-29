@@ -1,0 +1,17 @@
+{
+  "parent": "bettercombat:axe",
+  "attributes": {
+    "attacks": [
+      {
+        "angle": 80,
+        "upswing": 0.39
+      },
+      {
+        "angle": 70,
+        "upswing": 0.4,
+        "hitbox": "VERTICAL_PLANE",
+        "animation": "bettercombat:one_handed_slam"
+      }
+    ]
+  }
+}

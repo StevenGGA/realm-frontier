@@ -1,0 +1,4167 @@
+[
+  {
+    "id": "mcc:gf_00",
+    "name": "试剑篇",
+    "grade": "凡",
+    "driver": "武",
+    "chapter": 1,
+    "icon": "mcc:textures/gui/gongfa/gf_00.png",
+    "page": "刀剑与身法",
+    "prerequisite": {
+      "kind": "起点",
+      "required": 0,
+      "options": [],
+      "crossInsightAll": [],
+      "civilizationAlternative": null
+    },
+    "lineage": [
+      "mcc:gf_00"
+    ],
+    "clue": "打造首把剑，完成有效剑击",
+    "passive": "连续挥剑命中提高出手效率",
+    "proposalOnly": null,
+    "realms": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "specialTrial": null,
+    "trialNotes": null,
+    "coverage": "仅登记",
+    "status": "设计待实现",
+    "runtimeReady": false
+  },
+  {
+    "id": "mcc:gf_01",
+    "name": "疾风劲",
+    "grade": "良",
+    "driver": "武",
+    "chapter": 2,
+    "icon": "mcc:textures/gui/gongfa/gf_01.png",
+    "page": "刀剑与身法",
+    "prerequisite": {
+      "kind": "分",
+      "required": 1,
+      "options": [
+        {
+          "id": "mcc:gf_00",
+          "minRealm": "小成"
+        }
+      ],
+      "crossInsightAll": [],
+      "civilizationAlternative": null
+    },
+    "lineage": [
+      "mcc:gf_01"
+    ],
+    "clue": "试剑小成后连击，或过密室试炼",
+    "passive": "连击累积攻速，交替出手积累更快",
+    "proposalOnly": null,
+    "realms": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "specialTrial": null,
+    "trialNotes": null,
+    "coverage": "仅登记",
+    "status": "设计待实现",
+    "runtimeReady": false
+  },
+  {
+    "id": "mcc:gf_02",
+    "name": "疾风连刃诀",
+    "grade": "上",
+    "driver": "武",
+    "chapter": 3,
+    "icon": "mcc:textures/gui/gongfa/gf_02.png",
+    "page": "刀剑与身法",
+    "prerequisite": {
+      "kind": "升",
+      "required": 1,
+      "options": [
+        {
+          "id": "mcc:gf_01",
+          "minRealm": null
+        }
+      ],
+      "crossInsightAll": [],
+      "civilizationAlternative": null
+    },
+    "lineage": [
+      "mcc:gf_01",
+      "mcc:gf_02"
+    ],
+    "clue": "交替武器命中，维持连击",
+    "passive": "攻速积累到档后交替攻击追加轻击",
+    "proposalOnly": null,
+    "realms": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "specialTrial": null,
+    "trialNotes": null,
+    "coverage": "仅登记",
+    "status": "设计待实现",
+    "runtimeReady": false
+  },
+  {
+    "id": "mcc:gf_03",
+    "name": "疾风无间经",
+    "grade": "绝",
+    "driver": "武",
+    "chapter": 4,
+    "icon": "mcc:textures/gui/gongfa/gf_03.png",
+    "page": "刀剑与身法",
+    "prerequisite": {
+      "kind": "升",
+      "required": 1,
+      "options": [
+        {
+          "id": "mcc:gf_02",
+          "minRealm": null
+        }
+      ],
+      "crossInsightAll": [],
+      "civilizationAlternative": null
+    },
+    "lineage": [
+      "mcc:gf_01",
+      "mcc:gf_02",
+      "mcc:gf_03"
+    ],
+    "clue": "不中断攻势并转移目标",
+    "passive": "满连击接短步，换目标短时保留攻速",
+    "proposalOnly": null,
+    "realms": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "specialTrial": null,
+    "trialNotes": null,
+    "coverage": "仅登记",
+    "status": "设计待实现",
+    "runtimeReady": false
+  },
+  {
+    "id": "mcc:gf_04",
+    "name": "疾风无量经",
+    "grade": "仙",
+    "driver": "武",
+    "chapter": 6,
+    "icon": "mcc:textures/gui/gongfa/gf_04.png",
+    "page": "刀剑与身法",
+    "prerequisite": {
+      "kind": "升",
+      "required": 1,
+      "options": [
+        {
+          "id": "mcc:gf_03",
+          "minRealm": "圆满"
+        }
+      ],
+      "crossInsightAll": [],
+      "civilizationAlternative": null
+    },
+    "lineage": [
+      "mcc:gf_01",
+      "mcc:gf_02",
+      "mcc:gf_03",
+      "mcc:gf_04"
+    ],
+    "clue": "无间圆满后完成连续攻击高阶试炼",
+    "passive": "部分溢出攻速转为追加斩击，派生斩不自触发",
+    "proposalOnly": null,
+    "realms": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "specialTrial": null,
+    "trialNotes": null,
+    "coverage": "仅登记",
+    "status": "设计待实现",
+    "runtimeReady": false
+  },
+  {
+    "id": "mcc:gf_05",
+    "name": "踏雪无痕",
+    "grade": "上",
+    "driver": "武",
+    "chapter": 3,
+    "icon": "mcc:textures/gui/gongfa/gf_05.png",
+    "page": "刀剑与身法",
+    "prerequisite": {
+      "kind": "分",
+      "required": 1,
+      "options": [
+        {
+          "id": "mcc:gf_01",
+          "minRealm": "登堂"
+        },
+        {
+          "id": "mcc:gf_16",
+          "minRealm": null
+        }
+      ],
+      "crossInsightAll": [],
+      "civilizationAlternative": null
+    },
+    "lineage": [
+      "mcc:gf_05"
+    ],
+    "clue": "疾风登堂或燕行身法，完成雪山穿越",
+    "passive": "连续移动积轻身，提高跳跃、闪避和机动",
+    "proposalOnly": null,
+    "realms": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "specialTrial": null,
+    "trialNotes": null,
+    "coverage": "仅登记",
+    "status": "设计待实现",
+    "runtimeReady": false
+  },
+  {
+    "id": "mcc:gf_06",
+    "name": "踏雪凌波诀",
+    "grade": "绝",
+    "driver": "武",
+    "chapter": 5,
+    "icon": "mcc:textures/gui/gongfa/gf_06.png",
+    "page": "刀剑与身法",
+    "prerequisite": {
+      "kind": "升",
+      "required": 1,
+      "options": [
+        {
+          "id": "mcc:gf_05",
+          "minRealm": "大成"
+        }
+      ],
+      "crossInsightAll": [],
+      "civilizationAlternative": null
+    },
+    "lineage": [
+      "mcc:gf_05",
+      "mcc:gf_06"
+    ],
+    "clue": "踏雪大成，完成水面与雪山试炼",
+    "passive": "高速短暂踏水、沿墙借力",
+    "proposalOnly": null,
+    "realms": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "specialTrial": null,
+    "trialNotes": null,
+    "coverage": "仅登记",
+    "status": "设计待实现",
+    "runtimeReady": false
+  },
+  {
+    "id": "mcc:gf_07",
+    "name": "踏雪登天经",
+    "grade": "仙",
+    "driver": "武",
+    "chapter": 6,
+    "icon": "mcc:textures/gui/gongfa/gf_07.png",
+    "page": "刀剑与身法",
+    "prerequisite": {
+      "kind": "升",
+      "required": 1,
+      "options": [
+        {
+          "id": "mcc:gf_06",
+          "minRealm": "圆满"
+        }
+      ],
+      "crossInsightAll": [],
+      "civilizationAlternative": null
+    },
+    "lineage": [
+      "mcc:gf_05",
+      "mcc:gf_06",
+      "mcc:gf_07"
+    ],
+    "clue": "凌波圆满，完成高空身法挑战",
+    "passive": "踏箭、落石或敌人再次借力，无依托会落地",
+    "proposalOnly": null,
+    "realms": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "specialTrial": null,
+    "trialNotes": null,
+    "coverage": "仅登记",
+    "status": "设计待实现",
+    "runtimeReady": false
+  },
+  {
+    "id": "mcc:gf_08",
+    "name": "断脉经",
+    "grade": "上",
+    "driver": "武",
+    "chapter": 3,
+    "icon": "mcc:textures/gui/gongfa/gf_08.png",
+    "page": "刀剑与身法",
+    "prerequisite": {
+      "kind": "分",
+      "required": 1,
+      "options": [
+        {
+          "id": "mcc:gf_01",
+          "minRealm": "登堂"
+        },
+        {
+          "id": "mcc:gf_12",
+          "minRealm": null
+        }
+      ],
+      "crossInsightAll": [],
+      "civilizationAlternative": null
+    },
+    "lineage": [
+      "mcc:gf_08"
+    ],
+    "clue": "疾风登堂或猎刃路线，宅邸藏书与追击",
+    "passive": "加深流血，伤者移动时受到额外伤害",
+    "proposalOnly": null,
+    "realms": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "specialTrial": null,
+    "trialNotes": null,
+    "coverage": "仅登记",
+    "status": "设计待实现",
+    "runtimeReady": false
+  },
+  {
+    "id": "mcc:gf_09",
+    "name": "拔刀诀",
+    "grade": "良",
+    "driver": "武",
+    "chapter": 2,
+    "icon": "mcc:textures/gui/gongfa/gf_09.png",
+    "page": "刀剑与身法",
+    "prerequisite": {
+      "kind": "分",
+      "required": 1,
+      "options": [
+        {
+          "id": "mcc:gf_00",
+          "minRealm": "小成"
+        }
+      ],
+      "crossInsightAll": [],
+      "civilizationAlternative": null
+    },
+    "lineage": [
+      "mcc:gf_09"
+    ],
+    "clue": "试剑小成，完成首击制敌或客栈挑战",
+    "passive": "停攻蓄刀势，强化下一次首击暴击",
+    "proposalOnly": null,
+    "realms": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "specialTrial": null,
+    "trialNotes": null,
+    "coverage": "仅登记",
+    "status": "设计待实现",
+    "runtimeReady": false
+  },
+  {
+    "id": "mcc:gf_10",
+    "name": "独孤剑经",
+    "grade": "绝",
+    "driver": "武",
+    "chapter": 4,
+    "icon": "mcc:textures/gui/gongfa/gf_10.png",
+    "page": "刀剑与身法",
+    "prerequisite": {
+      "kind": "分",
+      "required": 1,
+      "options": [
+        {
+          "id": "mcc:gf_09",
+          "minRealm": "大成"
+        },
+        {
+          "id": "mcc:gf_08",
+          "minRealm": "大成"
+        }
+      ],
+      "crossInsightAll": [],
+      "civilizationAlternative": null
+    },
+    "lineage": [
+      "mcc:gf_10"
+    ],
+    "clue": "任一大成后剑客试炼，或古剑客遗物",
+    "passive": "持续交手积破绽、看破护甲，精准格挡助破招",
+    "proposalOnly": null,
+    "realms": [
+      {
+        "realm": "入门",
+        "trigger": null,
+        "condition": null,
+        "resource": null,
+        "effect": "追击积破绽",
+        "durationSeconds": null,
+        "internalCooldownSeconds": null,
+        "maxStacks": null
+      },
+      {
+        "realm": "小成",
+        "trigger": null,
+        "condition": null,
+        "resource": null,
+        "effect": "延长破绽",
+        "durationSeconds": null,
+        "internalCooldownSeconds": null,
+        "maxStacks": null
+      },
+      {
+        "realm": "登堂",
+        "trigger": null,
+        "condition": null,
+        "resource": null,
+        "effect": "按层穿甲",
+        "durationSeconds": null,
+        "internalCooldownSeconds": null,
+        "maxStacks": null
+      },
+      {
+        "realm": "大成",
+        "trigger": "格挡",
+        "condition": null,
+        "resource": null,
+        "effect": "格挡积破绽",
+        "durationSeconds": null,
+        "internalCooldownSeconds": null,
+        "maxStacks": null
+      },
+      {
+        "realm": "圆满",
+        "trigger": null,
+        "condition": null,
+        "resource": null,
+        "effect": "看破后精准一击命中要害",
+        "durationSeconds": null,
+        "internalCooldownSeconds": null,
+        "maxStacks": null
+      }
+    ],
+    "specialTrial": "用剑击败 5 种不同首领",
+    "trialNotes": "用剑击败 5 种不同首领",
+    "coverage": "五境样例",
+    "status": "设计待实现",
+    "runtimeReady": false
+  },
+  {
+    "id": "mcc:gf_11",
+    "name": "独孤无相剑经",
+    "grade": "仙",
+    "driver": "武",
+    "chapter": 6,
+    "icon": "mcc:textures/gui/gongfa/gf_11.png",
+    "page": "刀剑与身法",
+    "prerequisite": {
+      "kind": "升",
+      "required": 1,
+      "options": [
+        {
+          "id": "mcc:gf_10",
+          "minRealm": null
+        }
+      ],
+      "crossInsightAll": [],
+      "civilizationAlternative": null
+    },
+    "lineage": [
+      "mcc:gf_10",
+      "mcc:gf_11"
+    ],
+    "clue": "同敌攻防，精准截断出招",
+    "passive": "看破后破招，能斩落部分可拦投射物",
+    "proposalOnly": null,
+    "realms": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "specialTrial": null,
+    "trialNotes": null,
+    "coverage": "仅登记",
+    "status": "设计待实现",
+    "runtimeReady": false
+  },
+  {
+    "id": "mcc:gf_12",
+    "name": "猎刃诀",
+    "grade": "良",
+    "driver": "武",
+    "chapter": 2,
+    "icon": "mcc:textures/gui/gongfa/gf_12.png",
+    "page": "刀剑与身法",
+    "prerequisite": {
+      "kind": "起点",
+      "required": 0,
+      "options": [],
+      "crossInsightAll": [],
+      "civilizationAlternative": null
+    },
+    "lineage": [
+      "mcc:gf_12"
+    ],
+    "clue": "狩猎不同生物，用匕首绕后",
+    "passive": "背袭或攻击未察觉目标时增伤",
+    "proposalOnly": null,
+    "realms": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "specialTrial": null,
+    "trialNotes": null,
+    "coverage": "仅登记",
+    "status": "设计待实现",
+    "runtimeReady": false
+  },
+  {
+    "id": "mcc:gf_13",
+    "name": "草木皆兵",
+    "grade": "上",
+    "driver": "武",
+    "chapter": 3,
+    "icon": "mcc:textures/gui/gongfa/gf_13.png",
+    "page": "刀剑与身法",
+    "prerequisite": {
+      "kind": "分",
+      "required": 1,
+      "options": [
+        {
+          "id": "mcc:gf_00",
+          "minRealm": null
+        },
+        {
+          "id": "mcc:gf_18",
+          "minRealm": null
+        }
+      ],
+      "crossInsightAll": [],
+      "civilizationAlternative": null
+    },
+    "lineage": [
+      "mcc:gf_13"
+    ],
+    "clue": "用 5 种低阶武器胜强敌",
+    "passive": "基础武器越朴素，越能发挥角色自身修为",
+    "proposalOnly": null,
+    "realms": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "specialTrial": null,
+    "trialNotes": null,
+    "coverage": "仅登记",
+    "status": "设计待实现",
+    "runtimeReady": false
+  },
+  {
+    "id": "mcc:gf_14",
+    "name": "返璞归真",
+    "grade": "仙",
+    "driver": "武",
+    "chapter": 7,
+    "icon": "mcc:textures/gui/gongfa/gf_14.png",
+    "page": "刀剑与身法",
+    "prerequisite": {
+      "kind": "升",
+      "required": 1,
+      "options": [
+        {
+          "id": "mcc:gf_13",
+          "minRealm": "圆满"
+        }
+      ],
+      "crossInsightAll": [],
+      "civilizationAlternative": null
+    },
+    "lineage": [
+      "mcc:gf_13",
+      "mcc:gf_14"
+    ],
+    "clue": "草木圆满后用凡兵完成传奇挑战",
+    "passive": "放大低阶兵器的修为收益，保留凡兵路线",
+    "proposalOnly": null,
+    "realms": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "specialTrial": null,
+    "trialNotes": null,
+    "coverage": "仅登记",
+    "status": "设计待实现",
+    "runtimeReady": false
+  },
+  {
+    "id": "mcc:gf_15",
+    "name": "走桩步",
+    "grade": "凡",
+    "driver": "武",
+    "chapter": 1,
+    "icon": "mcc:textures/gui/gongfa/gf_15.png",
+    "page": "刀剑与身法",
+    "prerequisite": {
+      "kind": "起点",
+      "required": 0,
+      "options": [],
+      "crossInsightAll": [],
+      "civilizationAlternative": null
+    },
+    "lineage": [
+      "mcc:gf_15"
+    ],
+    "clue": "奔跑、起跳、连续翻越障碍",
+    "passive": "连续移动渐增灵活性",
+    "proposalOnly": null,
+    "realms": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "specialTrial": null,
+    "trialNotes": null,
+    "coverage": "仅登记",
+    "status": "设计待实现",
+    "runtimeReady": false
+  },
+  {
+    "id": "mcc:gf_16",
+    "name": "燕行步",
+    "grade": "良",
+    "driver": "武",
+    "chapter": 2,
+    "icon": "mcc:textures/gui/gongfa/gf_16.png",
+    "page": "刀剑与身法",
+    "prerequisite": {
+      "kind": "升",
+      "required": 1,
+      "options": [
+        {
+          "id": "mcc:gf_15",
+          "minRealm": "小成"
+        }
+      ],
+      "crossInsightAll": [],
+      "civilizationAlternative": null
+    },
+    "lineage": [
+      "mcc:gf_15",
+      "mcc:gf_16"
+    ],
+    "clue": "走桩小成，完成地形穿越",
+    "passive": "冲刺跳得更远，减免轻微跌落伤害",
+    "proposalOnly": null,
+    "realms": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "specialTrial": null,
+    "trialNotes": null,
+    "coverage": "仅登记",
+    "status": "设计待实现",
+    "runtimeReady": false
+  },
+  {
+    "id": "mcc:gf_17",
+    "name": "樵夫斧法",
+    "grade": "凡",
+    "driver": "武",
+    "chapter": 1,
+    "icon": "mcc:textures/gui/gongfa/gf_17.png",
+    "page": "刀剑与身法",
+    "prerequisite": {
+      "kind": "起点",
+      "required": 0,
+      "options": [],
+      "crossInsightAll": [],
+      "civilizationAlternative": null
+    },
+    "lineage": [
+      "mcc:gf_17"
+    ],
+    "clue": "亲手伐木，以斧自卫",
+    "passive": "强化伐木效率和斧类重击",
+    "proposalOnly": null,
+    "realms": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "specialTrial": null,
+    "trialNotes": null,
+    "coverage": "仅登记",
+    "status": "设计待实现",
+    "runtimeReady": false
+  },
+  {
+    "id": "mcc:gf_18",
+    "name": "开山斧法",
+    "grade": "良",
+    "driver": "武",
+    "chapter": 2,
+    "icon": "mcc:textures/gui/gongfa/gf_18.png",
+    "page": "刀剑与身法",
+    "prerequisite": {
+      "kind": "升",
+      "required": 1,
+      "options": [
+        {
+          "id": "mcc:gf_17",
+          "minRealm": "小成"
+        }
+      ],
+      "crossInsightAll": [],
+      "civilizationAlternative": null
+    },
+    "lineage": [
+      "mcc:gf_17",
+      "mcc:gf_18"
+    ],
+    "clue": "樵夫小成，用斧破盾",
+    "passive": "斧击更擅破甲、破盾",
+    "proposalOnly": null,
+    "realms": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "specialTrial": null,
+    "trialNotes": null,
+    "coverage": "仅登记",
+    "status": "设计待实现",
+    "runtimeReady": false
+  },
+  {
+    "id": "mcc:gf_19",
+    "name": "锻体诀",
+    "grade": "凡",
+    "driver": "武",
+    "chapter": 1,
+    "icon": "mcc:textures/gui/gongfa/gf_19.png",
+    "page": "拳掌与横练",
+    "prerequisite": {
+      "kind": "起点",
+      "required": 0,
+      "options": [],
+      "crossInsightAll": [],
+      "civilizationAlternative": null
+    },
+    "lineage": [
+      "mcc:gf_19"
+    ],
+    "clue": "开荒劳动、基础战斗",
+    "passive": "改善锻体效率，增加少量生命",
+    "proposalOnly": null,
+    "realms": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "specialTrial": null,
+    "trialNotes": null,
+    "coverage": "仅登记",
+    "status": "设计待实现",
+    "runtimeReady": false
+  },
+  {
+    "id": "mcc:gf_20",
+    "name": "八极劲",
+    "grade": "良",
+    "driver": "武",
+    "chapter": 2,
+    "icon": "mcc:textures/gui/gongfa/gf_20.png",
+    "page": "拳掌与横练",
+    "prerequisite": {
+      "kind": "分",
+      "required": 1,
+      "options": [
+        {
+          "id": "mcc:gf_19",
+          "minRealm": "小成"
+        }
+      ],
+      "crossInsightAll": [],
+      "civilizationAlternative": null
+    },
+    "lineage": [
+      "mcc:gf_20"
+    ],
+    "clue": "锻体小成，徒手制敌",
+    "passive": "寸劲击退，撞墙追加伤害",
+    "proposalOnly": null,
+    "realms": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "specialTrial": null,
+    "trialNotes": null,
+    "coverage": "仅登记",
+    "status": "设计待实现",
+    "runtimeReady": false
+  },
+  {
+    "id": "mcc:gf_21",
+    "name": "八极拳经",
+    "grade": "上",
+    "driver": "武",
+    "chapter": 3,
+    "icon": "mcc:textures/gui/gongfa/gf_21.png",
+    "page": "拳掌与横练",
+    "prerequisite": {
+      "kind": "升",
+      "required": 1,
+      "options": [
+        {
+          "id": "mcc:gf_20",
+          "minRealm": null
+        }
+      ],
+      "crossInsightAll": [],
+      "civilizationAlternative": null
+    },
+    "lineage": [
+      "mcc:gf_20",
+      "mcc:gf_21"
+    ],
+    "clue": "连续空拳，从不同方向发力",
+    "passive": "积蓄寸劲，可通过出拳方向改变击退方向",
+    "proposalOnly": null,
+    "realms": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "specialTrial": null,
+    "trialNotes": null,
+    "coverage": "仅登记",
+    "status": "设计待实现",
+    "runtimeReady": false
+  },
+  {
+    "id": "mcc:gf_22",
+    "name": "八极崩山经",
+    "grade": "绝",
+    "driver": "武",
+    "chapter": 5,
+    "icon": "mcc:textures/gui/gongfa/gf_22.png",
+    "page": "拳掌与横练",
+    "prerequisite": {
+      "kind": "升",
+      "required": 1,
+      "options": [
+        {
+          "id": "mcc:gf_21",
+          "minRealm": null
+        }
+      ],
+      "crossInsightAll": [],
+      "civilizationAlternative": null
+    },
+    "lineage": [
+      "mcc:gf_20",
+      "mcc:gf_21",
+      "mcc:gf_22"
+    ],
+    "clue": "拳击破甲、冲撞强敌",
+    "passive": "打入内劲，延迟爆发并忽略部分护甲",
+    "proposalOnly": null,
+    "realms": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "specialTrial": null,
+    "trialNotes": null,
+    "coverage": "仅登记",
+    "status": "设计待实现",
+    "runtimeReady": false
+  },
+  {
+    "id": "mcc:gf_23",
+    "name": "龙象功",
+    "grade": "上",
+    "driver": "武",
+    "chapter": 3,
+    "icon": "mcc:textures/gui/gongfa/gf_23.png",
+    "page": "拳掌与横练",
+    "prerequisite": {
+      "kind": "分",
+      "required": 1,
+      "options": [
+        {
+          "id": "mcc:gf_20",
+          "minRealm": "登堂"
+        },
+        {
+          "id": "mcc:gf_36",
+          "minRealm": null
+        }
+      ],
+      "crossInsightAll": [],
+      "civilizationAlternative": null
+    },
+    "lineage": [
+      "mcc:gf_23"
+    ],
+    "clue": "八极登堂或铁匠路线，工匠砧及重器试炼",
+    "passive": "随 R 和重量提高重击、击退与冲击",
+    "proposalOnly": null,
+    "realms": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "specialTrial": null,
+    "trialNotes": null,
+    "coverage": "仅登记",
+    "status": "设计待实现",
+    "runtimeReady": false
+  },
+  {
+    "id": "mcc:gf_24",
+    "name": "龙象经",
+    "grade": "绝",
+    "driver": "武",
+    "chapter": 4,
+    "icon": "mcc:textures/gui/gongfa/gf_24.png",
+    "page": "拳掌与横练",
+    "prerequisite": {
+      "kind": "升",
+      "required": 1,
+      "options": [
+        {
+          "id": "mcc:gf_23",
+          "minRealm": "大成"
+        }
+      ],
+      "crossInsightAll": [],
+      "civilizationAlternative": null
+    },
+    "lineage": [
+      "mcc:gf_23",
+      "mcc:gf_24"
+    ],
+    "clue": "龙象功大成，锻重器、挑战大型目标",
+    "passive": "蓄力发劲，重击产生范围震荡",
+    "proposalOnly": "R 40、以重器战胜 3 种大型精英并在远古遗迹取得龙象经",
+    "realms": [
+      {
+        "realm": "入门",
+        "trigger": null,
+        "condition": null,
+        "resource": null,
+        "effect": "继承龙象功",
+        "durationSeconds": null,
+        "internalCooldownSeconds": null,
+        "maxStacks": null
+      },
+      {
+        "realm": "小成",
+        "trigger": null,
+        "condition": null,
+        "resource": null,
+        "effect": "重击范围震荡",
+        "durationSeconds": null,
+        "internalCooldownSeconds": null,
+        "maxStacks": null
+      },
+      {
+        "realm": "登堂",
+        "trigger": null,
+        "condition": null,
+        "resource": null,
+        "effect": "蓄力",
+        "durationSeconds": null,
+        "internalCooldownSeconds": null,
+        "maxStacks": null
+      },
+      {
+        "realm": "大成",
+        "trigger": null,
+        "condition": null,
+        "resource": null,
+        "effect": "扩大冲击",
+        "durationSeconds": null,
+        "internalCooldownSeconds": null,
+        "maxStacks": null
+      },
+      {
+        "realm": "圆满",
+        "trigger": null,
+        "condition": null,
+        "resource": null,
+        "effect": "巨兽之力",
+        "durationSeconds": null,
+        "internalCooldownSeconds": null,
+        "maxStacks": null
+      }
+    ],
+    "specialTrial": null,
+    "trialNotes": "龙象功大成后进阶，后续须本经圆满加巨兽传承才走通常的大荒龙象经路线",
+    "coverage": "五境样例",
+    "status": "设计待实现",
+    "runtimeReady": false
+  },
+  {
+    "id": "mcc:gf_25",
+    "name": "大荒龙象经",
+    "grade": "仙",
+    "driver": "武",
+    "chapter": 6,
+    "icon": "mcc:textures/gui/gongfa/gf_25.png",
+    "page": "拳掌与横练",
+    "prerequisite": {
+      "kind": "升",
+      "required": 1,
+      "options": [
+        {
+          "id": "mcc:gf_24",
+          "minRealm": "圆满"
+        }
+      ],
+      "crossInsightAll": [],
+      "civilizationAlternative": null
+    },
+    "lineage": [
+      "mcc:gf_23",
+      "mcc:gf_24",
+      "mcc:gf_25"
+    ],
+    "clue": "龙象经圆满，取远古巨兽传承",
+    "passive": "重击沿地面发出范围冲击波",
+    "proposalOnly": "R 70、击败下界合金巨兽并以巨兽遗骨淬体",
+    "realms": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "specialTrial": null,
+    "trialNotes": null,
+    "coverage": "仅登记",
+    "status": "设计待实现",
+    "runtimeReady": false
+  },
+  {
+    "id": "mcc:gf_26",
+    "name": "不动山经",
+    "grade": "良",
+    "driver": "武",
+    "chapter": 2,
+    "icon": "mcc:textures/gui/gongfa/gf_26.png",
+    "page": "拳掌与横练",
+    "prerequisite": {
+      "kind": "分",
+      "required": 1,
+      "options": [
+        {
+          "id": "mcc:gf_19",
+          "minRealm": "小成"
+        }
+      ],
+      "crossInsightAll": [],
+      "civilizationAlternative": null
+    },
+    "lineage": [
+      "mcc:gf_26"
+    ],
+    "clue": "锻体小成，格挡或领地防卫",
+    "passive": "抵挡部分威力留作下一击反击",
+    "proposalOnly": null,
+    "realms": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "specialTrial": null,
+    "trialNotes": null,
+    "coverage": "仅登记",
+    "status": "设计待实现",
+    "runtimeReady": false
+  },
+  {
+    "id": "mcc:gf_27",
+    "name": "以柔克刚",
+    "grade": "上",
+    "driver": "武",
+    "chapter": 3,
+    "icon": "mcc:textures/gui/gongfa/gf_27.png",
+    "page": "拳掌与横练",
+    "prerequisite": {
+      "kind": "分",
+      "required": 1,
+      "options": [
+        {
+          "id": "mcc:gf_20",
+          "minRealm": "登堂"
+        },
+        {
+          "id": "mcc:gf_26",
+          "minRealm": "登堂"
+        }
+      ],
+      "crossInsightAll": [
+        "mcc:gf_26",
+        "mcc:gf_20"
+      ],
+      "civilizationAlternative": null
+    },
+    "lineage": [
+      "mcc:gf_27"
+    ],
+    "clue": "任一登堂，完成借力感悟",
+    "passive": "精准卸力，将冲击转为反击",
+    "proposalOnly": null,
+    "realms": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "specialTrial": null,
+    "trialNotes": null,
+    "coverage": "仅登记",
+    "status": "设计待实现",
+    "runtimeReady": false
+  },
+  {
+    "id": "mcc:gf_28",
+    "name": "金刚不坏功",
+    "grade": "绝",
+    "driver": "武",
+    "chapter": 5,
+    "icon": "mcc:textures/gui/gongfa/gf_28.png",
+    "page": "拳掌与横练",
+    "prerequisite": {
+      "kind": "分",
+      "required": 1,
+      "options": [
+        {
+          "id": "mcc:gf_26",
+          "minRealm": "大成"
+        },
+        {
+          "id": "mcc:gf_34",
+          "minRealm": null
+        }
+      ],
+      "crossInsightAll": [],
+      "civilizationAlternative": null
+    },
+    "lineage": [
+      "mcc:gf_28"
+    ],
+    "clue": "不动山大成或铁布衫路线，极限防御",
+    "passive": "部分最大生命转为抗击打能力",
+    "proposalOnly": null,
+    "realms": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "specialTrial": null,
+    "trialNotes": null,
+    "coverage": "仅登记",
+    "status": "设计待实现",
+    "runtimeReady": false
+  },
+  {
+    "id": "mcc:gf_29",
+    "name": "不灭金刚经",
+    "grade": "仙",
+    "driver": "武",
+    "chapter": 7,
+    "icon": "mcc:textures/gui/gongfa/gf_29.png",
+    "page": "拳掌与横练",
+    "prerequisite": {
+      "kind": "升",
+      "required": 1,
+      "options": [
+        {
+          "id": "mcc:gf_28",
+          "minRealm": null
+        }
+      ],
+      "crossInsightAll": [],
+      "civilizationAlternative": null
+    },
+    "lineage": [
+      "mcc:gf_28",
+      "mcc:gf_29"
+    ],
+    "clue": "连续承受同类攻击并站稳反击",
+    "passive": "逐步适应伤害，站稳抗击退，积威震退周围敌人",
+    "proposalOnly": null,
+    "realms": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "specialTrial": null,
+    "trialNotes": null,
+    "coverage": "仅登记",
+    "status": "设计待实现",
+    "runtimeReady": false
+  },
+  {
+    "id": "mcc:gf_30",
+    "name": "逆血功",
+    "grade": "上",
+    "driver": "武",
+    "chapter": 3,
+    "icon": "mcc:textures/gui/gongfa/gf_30.png",
+    "page": "拳掌与横练",
+    "prerequisite": {
+      "kind": "分",
+      "required": 1,
+      "options": [
+        {
+          "id": "mcc:gf_19",
+          "minRealm": null
+        }
+      ],
+      "crossInsightAll": [],
+      "civilizationAlternative": null
+    },
+    "lineage": [
+      "mcc:gf_30"
+    ],
+    "clue": "低血反杀精英，再从低血恢复",
+    "passive": "低于 50% 生命时增伤，进阶解锁攻速与近战恢复",
+    "proposalOnly": null,
+    "realms": [
+      {
+        "realm": "入门",
+        "trigger": null,
+        "condition": {
+          "healthFractionBelow": 0.5
+        },
+        "resource": null,
+        "effect": "低于半血增伤",
+        "durationSeconds": null,
+        "internalCooldownSeconds": null,
+        "maxStacks": null
+      },
+      {
+        "realm": "小成",
+        "trigger": null,
+        "condition": null,
+        "resource": null,
+        "effect": "加攻速",
+        "durationSeconds": null,
+        "internalCooldownSeconds": null,
+        "maxStacks": null
+      },
+      {
+        "realm": "登堂",
+        "trigger": null,
+        "condition": null,
+        "resource": null,
+        "effect": "近战恢复",
+        "durationSeconds": null,
+        "internalCooldownSeconds": null,
+        "maxStacks": null
+      },
+      {
+        "realm": "大成",
+        "trigger": null,
+        "condition": null,
+        "resource": null,
+        "effect": "越低恢复越强",
+        "durationSeconds": null,
+        "internalCooldownSeconds": null,
+        "maxStacks": null
+      },
+      {
+        "realm": "圆满",
+        "trigger": null,
+        "condition": null,
+        "resource": null,
+        "effect": "恢复后短留强化",
+        "durationSeconds": null,
+        "internalCooldownSeconds": null,
+        "maxStacks": null
+      }
+    ],
+    "specialTrial": "低于 10% 生命反杀强敌",
+    "trialNotes": "低于 10% 生命反杀强敌。与逆血真经的延续效果同源取优",
+    "coverage": "五境样例",
+    "status": "设计待实现",
+    "runtimeReady": false
+  },
+  {
+    "id": "mcc:gf_31",
+    "name": "逆血真经",
+    "grade": "绝",
+    "driver": "武",
+    "chapter": 4,
+    "icon": "mcc:textures/gui/gongfa/gf_31.png",
+    "page": "拳掌与横练",
+    "prerequisite": {
+      "kind": "升",
+      "required": 1,
+      "options": [
+        {
+          "id": "mcc:gf_30",
+          "minRealm": null
+        }
+      ],
+      "crossInsightAll": [],
+      "civilizationAlternative": null
+    },
+    "lineage": [
+      "mcc:gf_30",
+      "mcc:gf_31"
+    ],
+    "clue": "从真实濒危恢复至安全血量",
+    "passive": "脱离低血后暂留强化",
+    "proposalOnly": null,
+    "realms": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "specialTrial": null,
+    "trialNotes": null,
+    "coverage": "仅登记",
+    "status": "设计待实现",
+    "runtimeReady": false
+  },
+  {
+    "id": "mcc:gf_32",
+    "name": "九转逆血经",
+    "grade": "仙",
+    "driver": "武",
+    "chapter": 7,
+    "icon": "mcc:textures/gui/gongfa/gf_32.png",
+    "page": "拳掌与横练",
+    "prerequisite": {
+      "kind": "升",
+      "required": 1,
+      "options": [
+        {
+          "id": "mcc:gf_31",
+          "minRealm": null
+        }
+      ],
+      "crossInsightAll": [],
+      "civilizationAlternative": null
+    },
+    "lineage": [
+      "mcc:gf_30",
+      "mcc:gf_31",
+      "mcc:gf_32"
+    ],
+    "clue": "同场多次濒危并实际恢复",
+    "passive": "每次完成气血周转叠强度，每战最多 9 转",
+    "proposalOnly": null,
+    "realms": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "specialTrial": null,
+    "trialNotes": null,
+    "coverage": "仅登记",
+    "status": "设计待实现",
+    "runtimeReady": false
+  },
+  {
+    "id": "mcc:gf_33",
+    "name": "站桩功",
+    "grade": "凡",
+    "driver": "武",
+    "chapter": 1,
+    "icon": "mcc:textures/gui/gongfa/gf_33.png",
+    "page": "拳掌与横练",
+    "prerequisite": {
+      "kind": "起点",
+      "required": 0,
+      "options": [],
+      "crossInsightAll": [],
+      "civilizationAlternative": null
+    },
+    "lineage": [
+      "mcc:gf_33"
+    ],
+    "clue": "武道教学，着地稳定防御",
+    "passive": "双足着地时更稳，提高抗击退",
+    "proposalOnly": null,
+    "realms": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "specialTrial": null,
+    "trialNotes": null,
+    "coverage": "仅登记",
+    "status": "设计待实现",
+    "runtimeReady": false
+  },
+  {
+    "id": "mcc:gf_34",
+    "name": "铁布衫",
+    "grade": "良",
+    "driver": "武",
+    "chapter": 2,
+    "icon": "mcc:textures/gui/gongfa/gf_34.png",
+    "page": "拳掌与横练",
+    "prerequisite": {
+      "kind": "升",
+      "required": 1,
+      "options": [
+        {
+          "id": "mcc:gf_33",
+          "minRealm": "小成"
+        }
+      ],
+      "crossInsightAll": [],
+      "civilizationAlternative": null
+    },
+    "lineage": [
+      "mcc:gf_33",
+      "mcc:gf_34"
+    ],
+    "clue": "站桩小成，多次有效防御",
+    "passive": "肉身减伤，轻甲或无甲获益更多",
+    "proposalOnly": null,
+    "realms": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "specialTrial": null,
+    "trialNotes": null,
+    "coverage": "仅登记",
+    "status": "设计待实现",
+    "runtimeReady": false
+  },
+  {
+    "id": "mcc:gf_35",
+    "name": "抡锤篇",
+    "grade": "凡",
+    "driver": "武",
+    "chapter": 1,
+    "icon": "mcc:textures/gui/gongfa/gf_35.png",
+    "page": "拳掌与横练",
+    "prerequisite": {
+      "kind": "起点",
+      "required": 0,
+      "options": [],
+      "crossInsightAll": [],
+      "civilizationAlternative": null
+    },
+    "lineage": [
+      "mcc:gf_35"
+    ],
+    "clue": "制造第一件锤具并锻造",
+    "passive": "改善重器发力",
+    "proposalOnly": null,
+    "realms": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "specialTrial": null,
+    "trialNotes": null,
+    "coverage": "仅登记",
+    "status": "设计待实现",
+    "runtimeReady": false
+  },
+  {
+    "id": "mcc:gf_36",
+    "name": "百锻锤法",
+    "grade": "良",
+    "driver": "武",
+    "chapter": 2,
+    "icon": "mcc:textures/gui/gongfa/gf_36.png",
+    "page": "拳掌与横练",
+    "prerequisite": {
+      "kind": "升",
+      "required": 1,
+      "options": [
+        {
+          "id": "mcc:gf_35",
+          "minRealm": null
+        }
+      ],
+      "crossInsightAll": [],
+      "civilizationAlternative": null
+    },
+    "lineage": [
+      "mcc:gf_35",
+      "mcc:gf_36"
+    ],
+    "clue": "使用工匠砧锻多件武器",
+    "passive": "连续重击蓄力，强化下一次满蓄攻击",
+    "proposalOnly": null,
+    "realms": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "specialTrial": null,
+    "trialNotes": null,
+    "coverage": "仅登记",
+    "status": "设计待实现",
+    "runtimeReady": false
+  },
+  {
+    "id": "mcc:gf_37",
+    "name": "基础吐纳法",
+    "grade": "凡",
+    "driver": "通",
+    "chapter": 1,
+    "icon": "mcc:textures/gui/gongfa/gf_37.png",
+    "page": "心法与百艺",
+    "prerequisite": {
+      "kind": "起点",
+      "required": 0,
+      "options": [],
+      "crossInsightAll": [],
+      "civilizationAlternative": null
+    },
+    "lineage": [
+      "mcc:gf_37"
+    ],
+    "clue": "完成性命教学，主动吐纳",
+    "passive": "打坐帮助平衡性命，不发挂机经验",
+    "proposalOnly": null,
+    "realms": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "specialTrial": null,
+    "trialNotes": null,
+    "coverage": "仅登记",
+    "status": "设计待实现",
+    "runtimeReady": false
+  },
+  {
+    "id": "mcc:gf_38",
+    "name": "藏剑经",
+    "grade": "上",
+    "driver": "通",
+    "chapter": 3,
+    "icon": "mcc:textures/gui/gongfa/gf_38.png",
+    "page": "心法与百艺",
+    "prerequisite": {
+      "kind": "分",
+      "required": 1,
+      "options": [
+        {
+          "id": "mcc:gf_37",
+          "minRealm": null
+        }
+      ],
+      "crossInsightAll": [],
+      "civilizationAlternative": null
+    },
+    "lineage": [
+      "mcc:gf_38"
+    ],
+    "clue": "收藏 5 种不同剑，使用不同剑种",
+    "passive": "积累剑道感悟，强化剑类攻击，与奥义剑谱分账",
+    "proposalOnly": null,
+    "realms": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "specialTrial": null,
+    "trialNotes": null,
+    "coverage": "仅登记",
+    "status": "设计待实现",
+    "runtimeReady": false
+  },
+  {
+    "id": "mcc:gf_39",
+    "name": "大藏剑经",
+    "grade": "绝",
+    "driver": "通",
+    "chapter": 5,
+    "icon": "mcc:textures/gui/gongfa/gf_39.png",
+    "page": "心法与百艺",
+    "prerequisite": {
+      "kind": "升",
+      "required": 1,
+      "options": [
+        {
+          "id": "mcc:gf_38",
+          "minRealm": null
+        }
+      ],
+      "crossInsightAll": [],
+      "civilizationAlternative": null
+    },
+    "lineage": [
+      "mcc:gf_38",
+      "mcc:gf_39"
+    ],
+    "clue": "完成特定剑系收藏",
+    "passive": "解锁对应剑术心得",
+    "proposalOnly": null,
+    "realms": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "specialTrial": null,
+    "trialNotes": null,
+    "coverage": "仅登记",
+    "status": "设计待实现",
+    "runtimeReady": false
+  },
+  {
+    "id": "mcc:gf_40",
+    "name": "万剑藏锋经",
+    "grade": "仙",
+    "driver": "通",
+    "chapter": 7,
+    "icon": "mcc:textures/gui/gongfa/gf_40.png",
+    "page": "心法与百艺",
+    "prerequisite": {
+      "kind": "升",
+      "required": 1,
+      "options": [
+        {
+          "id": "mcc:gf_39",
+          "minRealm": null
+        }
+      ],
+      "crossInsightAll": [],
+      "civilizationAlternative": null
+    },
+    "lineage": [
+      "mcc:gf_38",
+      "mcc:gf_39",
+      "mcc:gf_40"
+    ],
+    "clue": "收集名剑并切换运用多类心得",
+    "passive": "可并用多种剑术心得",
+    "proposalOnly": null,
+    "realms": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "specialTrial": null,
+    "trialNotes": null,
+    "coverage": "仅登记",
+    "status": "设计待实现",
+    "runtimeReady": false
+  },
+  {
+    "id": "mcc:gf_41",
+    "name": "引弓篇",
+    "grade": "凡",
+    "driver": "通",
+    "chapter": 1,
+    "icon": "mcc:textures/gui/gongfa/gf_41.png",
+    "page": "心法与百艺",
+    "prerequisite": {
+      "kind": "起点",
+      "required": 0,
+      "options": [],
+      "crossInsightAll": [],
+      "civilizationAlternative": null
+    },
+    "lineage": [
+      "mcc:gf_41"
+    ],
+    "clue": "制弓箭，首次有效射击",
+    "passive": "改善拉弓速度",
+    "proposalOnly": null,
+    "realms": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "specialTrial": null,
+    "trialNotes": null,
+    "coverage": "仅登记",
+    "status": "设计待实现",
+    "runtimeReady": false
+  },
+  {
+    "id": "mcc:gf_42",
+    "name": "鹰眼诀",
+    "grade": "良",
+    "driver": "通",
+    "chapter": 2,
+    "icon": "mcc:textures/gui/gongfa/gf_42.png",
+    "page": "心法与百艺",
+    "prerequisite": {
+      "kind": "升",
+      "required": 1,
+      "options": [
+        {
+          "id": "mcc:gf_41",
+          "minRealm": null
+        }
+      ],
+      "crossInsightAll": [],
+      "civilizationAlternative": null
+    },
+    "lineage": [
+      "mcc:gf_41",
+      "mcc:gf_42"
+    ],
+    "clue": "完成猎人远射或远航狩猎",
+    "passive": "瞄准积专注，强化下一箭的穿透和暴击",
+    "proposalOnly": null,
+    "realms": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "specialTrial": null,
+    "trialNotes": null,
+    "coverage": "仅登记",
+    "status": "设计待实现",
+    "runtimeReady": false
+  },
+  {
+    "id": "mcc:gf_43",
+    "name": "穿杨箭诀",
+    "grade": "上",
+    "driver": "通",
+    "chapter": 3,
+    "icon": "mcc:textures/gui/gongfa/gf_43.png",
+    "page": "心法与百艺",
+    "prerequisite": {
+      "kind": "升",
+      "required": 1,
+      "options": [
+        {
+          "id": "mcc:gf_42",
+          "minRealm": "登堂"
+        }
+      ],
+      "crossInsightAll": [],
+      "civilizationAlternative": null
+    },
+    "lineage": [
+      "mcc:gf_41",
+      "mcc:gf_42",
+      "mcc:gf_43"
+    ],
+    "clue": "鹰眼登堂，命中远距离移动靶",
+    "passive": "连续精准命中提高穿透",
+    "proposalOnly": null,
+    "realms": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "specialTrial": null,
+    "trialNotes": null,
+    "coverage": "仅登记",
+    "status": "设计待实现",
+    "runtimeReady": false
+  },
+  {
+    "id": "mcc:gf_44",
+    "name": "贯日箭经",
+    "grade": "绝",
+    "driver": "通",
+    "chapter": 4,
+    "icon": "mcc:textures/gui/gongfa/gf_44.png",
+    "page": "心法与百艺",
+    "prerequisite": {
+      "kind": "升",
+      "required": 1,
+      "options": [
+        {
+          "id": "mcc:gf_43",
+          "minRealm": null
+        }
+      ],
+      "crossInsightAll": [],
+      "civilizationAlternative": null
+    },
+    "lineage": [
+      "mcc:gf_41",
+      "mcc:gf_42",
+      "mcc:gf_43",
+      "mcc:gf_44"
+    ],
+    "clue": "穿杨路线完成极限远射",
+    "passive": "随距离提高威力，增加穿透",
+    "proposalOnly": null,
+    "realms": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "specialTrial": null,
+    "trialNotes": null,
+    "coverage": "仅登记",
+    "status": "设计待实现",
+    "runtimeReady": false
+  },
+  {
+    "id": "mcc:gf_45",
+    "name": "射日真经",
+    "grade": "仙",
+    "driver": "通",
+    "chapter": 6,
+    "icon": "mcc:textures/gui/gongfa/gf_45.png",
+    "page": "心法与百艺",
+    "prerequisite": {
+      "kind": "升",
+      "required": 1,
+      "options": [
+        {
+          "id": "mcc:gf_44",
+          "minRealm": "圆满"
+        }
+      ],
+      "crossInsightAll": [],
+      "civilizationAlternative": null
+    },
+    "lineage": [
+      "mcc:gf_41",
+      "mcc:gf_42",
+      "mcc:gf_43",
+      "mcc:gf_44",
+      "mcc:gf_45"
+    ],
+    "clue": "贯日圆满，超远距离击败强敌",
+    "passive": "降低下坠，远距离满弦贯穿多人",
+    "proposalOnly": null,
+    "realms": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "specialTrial": null,
+    "trialNotes": null,
+    "coverage": "仅登记",
+    "status": "设计待实现",
+    "runtimeReady": false
+  },
+  {
+    "id": "mcc:gf_46",
+    "name": "采药记",
+    "grade": "凡",
+    "driver": "通",
+    "chapter": 1,
+    "icon": "mcc:textures/gui/gongfa/gf_46.png",
+    "page": "心法与百艺",
+    "prerequisite": {
+      "kind": "起点",
+      "required": 0,
+      "options": [],
+      "crossInsightAll": [],
+      "civilizationAlternative": null
+    },
+    "lineage": [
+      "mcc:gf_46"
+    ],
+    "clue": "收集多种植物、花和菌类",
+    "passive": "指定药材有额外采收机会",
+    "proposalOnly": null,
+    "realms": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "specialTrial": null,
+    "trialNotes": null,
+    "coverage": "仅登记",
+    "status": "设计待实现",
+    "runtimeReady": false
+  },
+  {
+    "id": "mcc:gf_47",
+    "name": "百草经",
+    "grade": "良",
+    "driver": "通",
+    "chapter": 2,
+    "icon": "mcc:textures/gui/gongfa/gf_47.png",
+    "page": "心法与百艺",
+    "prerequisite": {
+      "kind": "升",
+      "required": 1,
+      "options": [
+        {
+          "id": "mcc:gf_46",
+          "minRealm": null
+        }
+      ],
+      "crossInsightAll": [],
+      "civilizationAlternative": null
+    },
+    "lineage": [
+      "mcc:gf_46",
+      "mcc:gf_47"
+    ],
+    "clue": "建农田、酿多种基础药水",
+    "passive": "强化药剂，对异常目标延长部分药效",
+    "proposalOnly": null,
+    "realms": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "specialTrial": null,
+    "trialNotes": null,
+    "coverage": "仅登记",
+    "status": "设计待实现",
+    "runtimeReady": false
+  },
+  {
+    "id": "mcc:gf_48",
+    "name": "万毒不侵",
+    "grade": "上",
+    "driver": "通",
+    "chapter": 3,
+    "icon": "mcc:textures/gui/gongfa/gf_48.png",
+    "page": "心法与百艺",
+    "prerequisite": {
+      "kind": "分",
+      "required": 1,
+      "options": [
+        {
+          "id": "mcc:gf_47",
+          "minRealm": "登堂"
+        }
+      ],
+      "crossInsightAll": [],
+      "civilizationAlternative": null
+    },
+    "lineage": [
+      "mcc:gf_48"
+    ],
+    "clue": "百草登堂，研究多种毒物",
+    "passive": "逐渐适应毒素，部分毒素转为增益",
+    "proposalOnly": null,
+    "realms": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "specialTrial": null,
+    "trialNotes": null,
+    "coverage": "仅登记",
+    "status": "设计待实现",
+    "runtimeReady": false
+  },
+  {
+    "id": "mcc:gf_49",
+    "name": "神农百草经",
+    "grade": "绝",
+    "driver": "通",
+    "chapter": 5,
+    "icon": "mcc:textures/gui/gongfa/gf_49.png",
+    "page": "心法与百艺",
+    "prerequisite": {
+      "kind": "升",
+      "required": 1,
+      "options": [
+        {
+          "id": "mcc:gf_47",
+          "minRealm": null
+        }
+      ],
+      "crossInsightAll": [
+        "mcc:gf_47",
+        "mcc:gf_94"
+      ],
+      "civilizationAlternative": null
+    },
+    "lineage": [
+      "mcc:gf_46",
+      "mcc:gf_47",
+      "mcc:gf_49"
+    ],
+    "clue": "种植、育种、炼药和药膳，或医药感悟",
+    "passive": "辨识药性、育特殊作物，保留部分药性入食，自种药材提高炼制效率",
+    "proposalOnly": null,
+    "realms": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "specialTrial": null,
+    "trialNotes": null,
+    "coverage": "仅登记",
+    "status": "设计待实现",
+    "runtimeReady": false
+  },
+  {
+    "id": "mcc:gf_50",
+    "name": "驯兽篇",
+    "grade": "凡",
+    "driver": "通",
+    "chapter": 1,
+    "icon": "mcc:textures/gui/gongfa/gf_50.png",
+    "page": "心法与百艺",
+    "prerequisite": {
+      "kind": "起点",
+      "required": 0,
+      "options": [],
+      "crossInsightAll": [],
+      "civilizationAlternative": null
+    },
+    "lineage": [
+      "mcc:gf_50"
+    ],
+    "clue": "首次驯服动物",
+    "passive": "改善驯养和伙伴生存",
+    "proposalOnly": null,
+    "realms": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "specialTrial": null,
+    "trialNotes": null,
+    "coverage": "仅登记",
+    "status": "设计待实现",
+    "runtimeReady": false
+  },
+  {
+    "id": "mcc:gf_51",
+    "name": "驭兽经",
+    "grade": "良",
+    "driver": "通",
+    "chapter": 2,
+    "icon": "mcc:textures/gui/gongfa/gf_51.png",
+    "page": "心法与百艺",
+    "prerequisite": {
+      "kind": "升",
+      "required": 1,
+      "options": [
+        {
+          "id": "mcc:gf_50",
+          "minRealm": null
+        }
+      ],
+      "crossInsightAll": [],
+      "civilizationAlternative": null
+    },
+    "lineage": [
+      "mcc:gf_50",
+      "mcc:gf_51"
+    ],
+    "clue": "驯养多种生物并共同作战",
+    "passive": "兽群优先集火主人攻击的目标",
+    "proposalOnly": null,
+    "realms": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "specialTrial": null,
+    "trialNotes": null,
+    "coverage": "仅登记",
+    "status": "设计待实现",
+    "runtimeReady": false
+  },
+  {
+    "id": "mcc:gf_52",
+    "name": "统御术",
+    "grade": "上",
+    "driver": "通",
+    "chapter": 3,
+    "icon": "mcc:textures/gui/gongfa/gf_52.png",
+    "page": "心法与百艺",
+    "prerequisite": {
+      "kind": "分",
+      "required": 1,
+      "options": [
+        {
+          "id": "mcc:gf_51",
+          "minRealm": null
+        }
+      ],
+      "crossInsightAll": [],
+      "civilizationAlternative": null
+    },
+    "lineage": [
+      "mcc:gf_52"
+    ],
+    "clue": "十人议事、建立守卫体系并护卫同伴",
+    "passive": "鼓舞附近友军，集火强敌时协同",
+    "proposalOnly": null,
+    "realms": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "specialTrial": null,
+    "trialNotes": null,
+    "coverage": "仅登记",
+    "status": "设计待实现",
+    "runtimeReady": false
+  },
+  {
+    "id": "mcc:gf_53",
+    "name": "巧手篇",
+    "grade": "凡",
+    "driver": "通",
+    "chapter": 1,
+    "icon": "mcc:textures/gui/gongfa/gf_53.png",
+    "page": "心法与百艺",
+    "prerequisite": {
+      "kind": "起点",
+      "required": 0,
+      "options": [],
+      "crossInsightAll": [],
+      "civilizationAlternative": null
+    },
+    "lineage": [
+      "mcc:gf_53"
+    ],
+    "clue": "造基础工具及红石器件",
+    "passive": "改善手工工具效率与耐久利用",
+    "proposalOnly": null,
+    "realms": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "specialTrial": null,
+    "trialNotes": null,
+    "coverage": "仅登记",
+    "status": "设计待实现",
+    "runtimeReady": false
+  },
+  {
+    "id": "mcc:gf_54",
+    "name": "机括术",
+    "grade": "良",
+    "driver": "通",
+    "chapter": 2,
+    "icon": "mcc:textures/gui/gongfa/gf_54.png",
+    "page": "心法与百艺",
+    "prerequisite": {
+      "kind": "升",
+      "required": 1,
+      "options": [
+        {
+          "id": "mcc:gf_53",
+          "minRealm": null
+        }
+      ],
+      "crossInsightAll": [],
+      "civilizationAlternative": null
+    },
+    "lineage": [
+      "mcc:gf_53",
+      "mcc:gf_54"
+    ],
+    "clue": "制作活塞、发射器或基础机械",
+    "passive": "强化弩、机关、机械工具",
+    "proposalOnly": null,
+    "realms": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "specialTrial": null,
+    "trialNotes": null,
+    "coverage": "仅登记",
+    "status": "设计待实现",
+    "runtimeReady": false
+  },
+  {
+    "id": "mcc:gf_55",
+    "name": "百机诀",
+    "grade": "上",
+    "driver": "通",
+    "chapter": 3,
+    "icon": "mcc:textures/gui/gongfa/gf_55.png",
+    "page": "心法与百艺",
+    "prerequisite": {
+      "kind": "升",
+      "required": 1,
+      "options": [
+        {
+          "id": "mcc:gf_54",
+          "minRealm": null
+        }
+      ],
+      "crossInsightAll": [],
+      "civilizationAlternative": null
+    },
+    "lineage": [
+      "mcc:gf_53",
+      "mcc:gf_54",
+      "mcc:gf_55"
+    ],
+    "clue": "完成机械加工与送料，操作机械武器",
+    "passive": "持续运转提高效率，降低弹药损耗",
+    "proposalOnly": null,
+    "realms": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "specialTrial": null,
+    "trialNotes": null,
+    "coverage": "仅登记",
+    "status": "设计待实现",
+    "runtimeReady": false
+  },
+  {
+    "id": "mcc:gf_56",
+    "name": "百机经",
+    "grade": "绝",
+    "driver": "通",
+    "chapter": 4,
+    "icon": "mcc:textures/gui/gongfa/gf_56.png",
+    "page": "心法与百艺",
+    "prerequisite": {
+      "kind": "升",
+      "required": 1,
+      "options": [
+        {
+          "id": "mcc:gf_55",
+          "minRealm": null
+        }
+      ],
+      "crossInsightAll": [
+        "mcc:gf_55",
+        "mcc:gf_42"
+      ],
+      "civilizationAlternative": null
+    },
+    "lineage": [
+      "mcc:gf_53",
+      "mcc:gf_54",
+      "mcc:gf_55",
+      "mcc:gf_56"
+    ],
+    "clue": "部署远程机关，完成机械阵地试炼",
+    "passive": "联动预先布置的机关和远程火力",
+    "proposalOnly": null,
+    "realms": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "specialTrial": null,
+    "trialNotes": null,
+    "coverage": "仅登记",
+    "status": "设计待实现",
+    "runtimeReady": false
+  },
+  {
+    "id": "mcc:gf_57",
+    "name": "神机百炼",
+    "grade": "仙",
+    "driver": "通",
+    "chapter": 6,
+    "icon": "mcc:textures/gui/gongfa/gf_57.png",
+    "page": "心法与百艺",
+    "prerequisite": {
+      "kind": "升",
+      "required": 1,
+      "options": [
+        {
+          "id": "mcc:gf_56",
+          "minRealm": null
+        }
+      ],
+      "crossInsightAll": [],
+      "civilizationAlternative": null
+    },
+    "lineage": [
+      "mcc:gf_53",
+      "mcc:gf_54",
+      "mcc:gf_55",
+      "mcc:gf_56",
+      "mcc:gf_57"
+    ],
+    "clue": "建成有实际弹药供给的工业体系",
+    "passive": "自造机械和武器协同，必须扣真实库存",
+    "proposalOnly": null,
+    "realms": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "specialTrial": null,
+    "trialNotes": null,
+    "coverage": "仅登记",
+    "status": "设计待实现",
+    "runtimeReady": false
+  },
+  {
+    "id": "mcc:gf_58",
+    "name": "养气诀",
+    "grade": "凡",
+    "driver": "法",
+    "chapter": 1,
+    "icon": "mcc:textures/gui/gongfa/gf_58.png",
+    "page": "元素与术法",
+    "prerequisite": {
+      "kind": "起点",
+      "required": 0,
+      "options": [],
+      "crossInsightAll": [],
+      "civilizationAlternative": null
+    },
+    "lineage": [
+      "mcc:gf_58"
+    ],
+    "clue": "获得首本法术书并施法",
+    "passive": "改善魔力运转和恢复",
+    "proposalOnly": null,
+    "realms": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "specialTrial": null,
+    "trialNotes": null,
+    "coverage": "仅登记",
+    "status": "设计待实现",
+    "runtimeReady": false
+  },
+  {
+    "id": "mcc:gf_59",
+    "name": "百转心经",
+    "grade": "良",
+    "driver": "法",
+    "chapter": 2,
+    "icon": "mcc:textures/gui/gongfa/gf_59.png",
+    "page": "元素与术法",
+    "prerequisite": {
+      "kind": "分",
+      "required": 1,
+      "options": [
+        {
+          "id": "mcc:gf_58",
+          "minRealm": null
+        }
+      ],
+      "crossInsightAll": [],
+      "civilizationAlternative": null
+    },
+    "lineage": [
+      "mcc:gf_59"
+    ],
+    "clue": "学会 3 种不同小术并轮换",
+    "passive": "换小术返部分法力，减少上一小术冷却",
+    "proposalOnly": null,
+    "realms": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "specialTrial": null,
+    "trialNotes": null,
+    "coverage": "仅登记",
+    "status": "设计待实现",
+    "runtimeReady": false
+  },
+  {
+    "id": "mcc:gf_60",
+    "name": "百转行气诀",
+    "grade": "上",
+    "driver": "法",
+    "chapter": 3,
+    "icon": "mcc:textures/gui/gongfa/gf_60.png",
+    "page": "元素与术法",
+    "prerequisite": {
+      "kind": "升",
+      "required": 1,
+      "options": [
+        {
+          "id": "mcc:gf_59",
+          "minRealm": null
+        }
+      ],
+      "crossInsightAll": [],
+      "civilizationAlternative": null
+    },
+    "lineage": [
+      "mcc:gf_59",
+      "mcc:gf_60"
+    ],
+    "clue": "连续施放多种不同小术",
+    "passive": "交替施放缩短间隔",
+    "proposalOnly": null,
+    "realms": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "specialTrial": null,
+    "trialNotes": null,
+    "coverage": "仅登记",
+    "status": "设计待实现",
+    "runtimeReady": false
+  },
+  {
+    "id": "mcc:gf_61",
+    "name": "千转心经",
+    "grade": "绝",
+    "driver": "法",
+    "chapter": 5,
+    "icon": "mcc:textures/gui/gongfa/gf_61.png",
+    "page": "元素与术法",
+    "prerequisite": {
+      "kind": "升",
+      "required": 1,
+      "options": [
+        {
+          "id": "mcc:gf_60",
+          "minRealm": null
+        }
+      ],
+      "crossInsightAll": [],
+      "civilizationAlternative": null
+    },
+    "lineage": [
+      "mcc:gf_59",
+      "mcc:gf_60",
+      "mcc:gf_61"
+    ],
+    "clue": "跨学派完成不重复轮转",
+    "passive": "完整轮转后获得一次额外小术机会",
+    "proposalOnly": null,
+    "realms": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "specialTrial": null,
+    "trialNotes": null,
+    "coverage": "仅登记",
+    "status": "设计待实现",
+    "runtimeReady": false
+  },
+  {
+    "id": "mcc:gf_62",
+    "name": "万法归元经",
+    "grade": "仙",
+    "driver": "法",
+    "chapter": 6,
+    "icon": "mcc:textures/gui/gongfa/gf_62.png",
+    "page": "元素与术法",
+    "prerequisite": {
+      "kind": "升",
+      "required": 1,
+      "options": [
+        {
+          "id": "mcc:gf_61",
+          "minRealm": null
+        }
+      ],
+      "crossInsightAll": [],
+      "civilizationAlternative": null
+    },
+    "lineage": [
+      "mcc:gf_59",
+      "mcc:gf_60",
+      "mcc:gf_61",
+      "mcc:gf_62"
+    ],
+    "clue": "用小术完成高难首领挑战",
+    "passive": "上一轮余力汇聚，协同强化下一轮小术",
+    "proposalOnly": null,
+    "realms": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "specialTrial": null,
+    "trialNotes": null,
+    "coverage": "仅登记",
+    "status": "设计待实现",
+    "runtimeReady": false
+  },
+  {
+    "id": "mcc:gf_63",
+    "name": "沧海经",
+    "grade": "上",
+    "driver": "法",
+    "chapter": 3,
+    "icon": "mcc:textures/gui/gongfa/gf_63.png",
+    "page": "元素与术法",
+    "prerequisite": {
+      "kind": "分",
+      "required": 1,
+      "options": [
+        {
+          "id": "mcc:gf_58",
+          "minRealm": null
+        }
+      ],
+      "crossInsightAll": [],
+      "civilizationAlternative": null
+    },
+    "lineage": [
+      "mcc:gf_63"
+    ],
+    "clue": "海洋之心与魔源储存试炼",
+    "passive": "按施法前法力储量强化威力",
+    "proposalOnly": null,
+    "realms": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "specialTrial": null,
+    "trialNotes": null,
+    "coverage": "仅登记",
+    "status": "设计待实现",
+    "runtimeReady": false
+  },
+  {
+    "id": "mcc:gf_64",
+    "name": "无量沧海经",
+    "grade": "绝",
+    "driver": "法",
+    "chapter": 5,
+    "icon": "mcc:textures/gui/gongfa/gf_64.png",
+    "page": "元素与术法",
+    "prerequisite": {
+      "kind": "升",
+      "required": 1,
+      "options": [
+        {
+          "id": "mcc:gf_63",
+          "minRealm": null
+        }
+      ],
+      "crossInsightAll": [],
+      "civilizationAlternative": null
+    },
+    "lineage": [
+      "mcc:gf_63",
+      "mcc:gf_64"
+    ],
+    "clue": "储能与高耗术调度",
+    "passive": "脱战暂存超出常规上限的法力",
+    "proposalOnly": null,
+    "realms": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "specialTrial": null,
+    "trialNotes": null,
+    "coverage": "仅登记",
+    "status": "设计待实现",
+    "runtimeReady": false
+  },
+  {
+    "id": "mcc:gf_65",
+    "name": "北冥真经",
+    "grade": "仙",
+    "driver": "法",
+    "chapter": 6,
+    "icon": "mcc:textures/gui/gongfa/gf_65.png",
+    "page": "元素与术法",
+    "prerequisite": {
+      "kind": "升",
+      "required": 1,
+      "options": [
+        {
+          "id": "mcc:gf_64",
+          "minRealm": null
+        }
+      ],
+      "crossInsightAll": [],
+      "civilizationAlternative": null
+    },
+    "lineage": [
+      "mcc:gf_63",
+      "mcc:gf_64",
+      "mcc:gf_65"
+    ],
+    "clue": "取得古代浊气研究资料并完成吸收试炼",
+    "passive": "吸收环境与敌方逸散魔力，部分抵消敌术",
+    "proposalOnly": null,
+    "realms": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "specialTrial": null,
+    "trialNotes": null,
+    "coverage": "仅登记",
+    "status": "设计待实现",
+    "runtimeReady": false
+  },
+  {
+    "id": "mcc:gf_66",
+    "name": "星阵经",
+    "grade": "绝",
+    "driver": "法",
+    "chapter": 5,
+    "icon": "mcc:textures/gui/gongfa/gf_66.png",
+    "page": "元素与术法",
+    "prerequisite": {
+      "kind": "分",
+      "required": 1,
+      "options": [
+        {
+          "id": "mcc:gf_59",
+          "minRealm": "大成"
+        },
+        {
+          "id": "mcc:gf_63",
+          "minRealm": "大成"
+        }
+      ],
+      "crossInsightAll": [],
+      "civilizationAlternative": null
+    },
+    "lineage": [
+      "mcc:gf_66"
+    ],
+    "clue": "任一大成，大学及观星试炼",
+    "passive": "定点持续施法形成阵地，降低阵内消耗",
+    "proposalOnly": null,
+    "realms": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "specialTrial": null,
+    "trialNotes": null,
+    "coverage": "仅登记",
+    "status": "设计待实现",
+    "runtimeReady": false
+  },
+  {
+    "id": "mcc:gf_67",
+    "name": "焚心诀",
+    "grade": "良",
+    "driver": "法",
+    "chapter": 2,
+    "icon": "mcc:textures/gui/gongfa/gf_67.png",
+    "page": "元素与术法",
+    "prerequisite": {
+      "kind": "分",
+      "required": 1,
+      "options": [
+        {
+          "id": "mcc:gf_58",
+          "minRealm": null
+        }
+      ],
+      "crossInsightAll": [],
+      "civilizationAlternative": null
+    },
+    "lineage": [
+      "mcc:gf_67"
+    ],
+    "clue": "下界要塞探索、获得烈焰棒",
+    "passive": "攻击燃烧目标积余烬，满时爆燃",
+    "proposalOnly": "主世界有效点燃",
+    "realms": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "specialTrial": null,
+    "trialNotes": null,
+    "coverage": "仅登记",
+    "status": "设计待实现",
+    "runtimeReady": false
+  },
+  {
+    "id": "mcc:gf_68",
+    "name": "聚烬诀",
+    "grade": "上",
+    "driver": "法",
+    "chapter": 3,
+    "icon": "mcc:textures/gui/gongfa/gf_68.png",
+    "page": "元素与术法",
+    "prerequisite": {
+      "kind": "升",
+      "required": 1,
+      "options": [
+        {
+          "id": "mcc:gf_67",
+          "minRealm": null
+        }
+      ],
+      "crossInsightAll": [],
+      "civilizationAlternative": null
+    },
+    "lineage": [
+      "mcc:gf_67",
+      "mcc:gf_68"
+    ],
+    "clue": "烈焰粉、熔岩材料及燃烧试炼",
+    "passive": "燃烧目标死后转移余烬",
+    "proposalOnly": "熔岩边控火试炼",
+    "realms": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "specialTrial": null,
+    "trialNotes": null,
+    "coverage": "仅登记",
+    "status": "设计待实现",
+    "runtimeReady": false
+  },
+  {
+    "id": "mcc:gf_69",
+    "name": "焚心真经",
+    "grade": "绝",
+    "driver": "法",
+    "chapter": 4,
+    "icon": "mcc:textures/gui/gongfa/gf_69.png",
+    "page": "元素与术法",
+    "prerequisite": {
+      "kind": "升",
+      "required": 1,
+      "options": [
+        {
+          "id": "mcc:gf_68",
+          "minRealm": null
+        }
+      ],
+      "crossInsightAll": [],
+      "civilizationAlternative": null
+    },
+    "lineage": [
+      "mcc:gf_67",
+      "mcc:gf_68",
+      "mcc:gf_69"
+    ],
+    "clue": "暮色九头蛇或高阶火焰感悟",
+    "passive": "引爆余烬后留下限时燃烧区域",
+    "proposalOnly": null,
+    "realms": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "specialTrial": null,
+    "trialNotes": null,
+    "coverage": "仅登记",
+    "status": "设计待实现",
+    "runtimeReady": false
+  },
+  {
+    "id": "mcc:gf_70",
+    "name": "大日焚天经",
+    "grade": "仙",
+    "driver": "法",
+    "chapter": 7,
+    "icon": "mcc:textures/gui/gongfa/gf_70.png",
+    "page": "元素与术法",
+    "prerequisite": {
+      "kind": "升",
+      "required": 1,
+      "options": [
+        {
+          "id": "mcc:gf_69",
+          "minRealm": null
+        }
+      ],
+      "crossInsightAll": [],
+      "civilizationAlternative": null
+    },
+    "lineage": [
+      "mcc:gf_67",
+      "mcc:gf_68",
+      "mcc:gf_69",
+      "mcc:gf_70"
+    ],
+    "clue": "击败焰魔，取得上古火法传承",
+    "passive": "持续火术升温，满时区域焚烧，不烧建筑",
+    "proposalOnly": null,
+    "realms": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "specialTrial": null,
+    "trialNotes": null,
+    "coverage": "仅登记",
+    "status": "设计待实现",
+    "runtimeReady": false
+  },
+  {
+    "id": "mcc:gf_71",
+    "name": "寒心诀",
+    "grade": "良",
+    "driver": "法",
+    "chapter": 2,
+    "icon": "mcc:textures/gui/gongfa/gf_71.png",
+    "page": "元素与术法",
+    "prerequisite": {
+      "kind": "分",
+      "required": 1,
+      "options": [
+        {
+          "id": "mcc:gf_58",
+          "minRealm": null
+        }
+      ],
+      "crossInsightAll": [],
+      "civilizationAlternative": null
+    },
+    "lineage": [
+      "mcc:gf_71"
+    ],
+    "clue": "雪地遗迹，冻结敌人",
+    "passive": "重击冻敌碎冰，向周围扩散寒气",
+    "proposalOnly": null,
+    "realms": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "specialTrial": null,
+    "trialNotes": null,
+    "coverage": "仅登记",
+    "status": "设计待实现",
+    "runtimeReady": false
+  },
+  {
+    "id": "mcc:gf_72",
+    "name": "凝霜诀",
+    "grade": "上",
+    "driver": "法",
+    "chapter": 3,
+    "icon": "mcc:textures/gui/gongfa/gf_72.png",
+    "page": "元素与术法",
+    "prerequisite": {
+      "kind": "升",
+      "required": 1,
+      "options": [
+        {
+          "id": "mcc:gf_71",
+          "minRealm": null
+        }
+      ],
+      "crossInsightAll": [],
+      "civilizationAlternative": null
+    },
+    "lineage": [
+      "mcc:gf_71",
+      "mcc:gf_72"
+    ],
+    "clue": "收集冰雪材料，连续冻敌",
+    "passive": "寒气使敌人逐渐减速",
+    "proposalOnly": null,
+    "realms": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "specialTrial": null,
+    "trialNotes": null,
+    "coverage": "仅登记",
+    "status": "设计待实现",
+    "runtimeReady": false
+  },
+  {
+    "id": "mcc:gf_73",
+    "name": "寒心真经",
+    "grade": "绝",
+    "driver": "法",
+    "chapter": 4,
+    "icon": "mcc:textures/gui/gongfa/gf_73.png",
+    "page": "元素与术法",
+    "prerequisite": {
+      "kind": "升",
+      "required": 1,
+      "options": [
+        {
+          "id": "mcc:gf_72",
+          "minRealm": null
+        }
+      ],
+      "crossInsightAll": [],
+      "civilizationAlternative": null
+    },
+    "lineage": [
+      "mcc:gf_71",
+      "mcc:gf_72",
+      "mcc:gf_73"
+    ],
+    "clue": "暮色冰雪女王与碎冰试炼",
+    "passive": "碎冰留下可再冻敌人的冰晶",
+    "proposalOnly": null,
+    "realms": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "specialTrial": null,
+    "trialNotes": null,
+    "coverage": "仅登记",
+    "status": "设计待实现",
+    "runtimeReady": false
+  },
+  {
+    "id": "mcc:gf_74",
+    "name": "广寒冰魄经",
+    "grade": "仙",
+    "driver": "法",
+    "chapter": 7,
+    "icon": "mcc:textures/gui/gongfa/gf_74.png",
+    "page": "元素与术法",
+    "prerequisite": {
+      "kind": "升",
+      "required": 1,
+      "options": [
+        {
+          "id": "mcc:gf_73",
+          "minRealm": null
+        }
+      ],
+      "crossInsightAll": [],
+      "civilizationAlternative": null
+    },
+    "lineage": [
+      "mcc:gf_71",
+      "mcc:gf_72",
+      "mcc:gf_73",
+      "mcc:gf_74"
+    ],
+    "clue": "极寒环境圆满感悟",
+    "passive": "生成霜域，临时冻结水面，冰晶反射部分自身法术",
+    "proposalOnly": null,
+    "realms": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "specialTrial": null,
+    "trialNotes": null,
+    "coverage": "仅登记",
+    "status": "设计待实现",
+    "runtimeReady": false
+  },
+  {
+    "id": "mcc:gf_75",
+    "name": "奔雷诀",
+    "grade": "上",
+    "driver": "法",
+    "chapter": 3,
+    "icon": "mcc:textures/gui/gongfa/gf_75.png",
+    "page": "元素与术法",
+    "prerequisite": {
+      "kind": "分",
+      "required": 1,
+      "options": [
+        {
+          "id": "mcc:gf_58",
+          "minRealm": null
+        }
+      ],
+      "crossInsightAll": [],
+      "civilizationAlternative": null
+    },
+    "lineage": [
+      "mcc:gf_75"
+    ],
+    "clue": "雷暴感悟或探索风暴卫城",
+    "passive": "移动蓄电，攻击在潮湿目标间传导",
+    "proposalOnly": null,
+    "realms": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "specialTrial": null,
+    "trialNotes": null,
+    "coverage": "仅登记",
+    "status": "设计待实现",
+    "runtimeReady": false
+  },
+  {
+    "id": "mcc:gf_76",
+    "name": "奔雷正法",
+    "grade": "绝",
+    "driver": "法",
+    "chapter": 4,
+    "icon": "mcc:textures/gui/gongfa/gf_76.png",
+    "page": "元素与术法",
+    "prerequisite": {
+      "kind": "升",
+      "required": 1,
+      "options": [
+        {
+          "id": "mcc:gf_75",
+          "minRealm": null
+        }
+      ],
+      "crossInsightAll": [
+        "mcc:gf_42",
+        "mcc:gf_75"
+      ],
+      "civilizationAlternative": null
+    },
+    "lineage": [
+      "mcc:gf_75",
+      "mcc:gf_76"
+    ],
+    "clue": "引导落点，利用水体、金属或避雷针",
+    "passive": "导体间传电，限制重复命中",
+    "proposalOnly": null,
+    "realms": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "specialTrial": null,
+    "trialNotes": null,
+    "coverage": "仅登记",
+    "status": "设计待实现",
+    "runtimeReady": false
+  },
+  {
+    "id": "mcc:gf_77",
+    "name": "九霄奔雷经",
+    "grade": "仙",
+    "driver": "法",
+    "chapter": 6,
+    "icon": "mcc:textures/gui/gongfa/gf_77.png",
+    "page": "元素与术法",
+    "prerequisite": {
+      "kind": "升",
+      "required": 1,
+      "options": [
+        {
+          "id": "mcc:gf_76",
+          "minRealm": null
+        }
+      ],
+      "crossInsightAll": [],
+      "civilizationAlternative": null
+    },
+    "lineage": [
+      "mcc:gf_75",
+      "mcc:gf_76",
+      "mcc:gf_77"
+    ],
+    "clue": "自然雷暴储能与战场引雷",
+    "passive": "储雷强化后续攻击，并周期落雷",
+    "proposalOnly": null,
+    "realms": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "specialTrial": null,
+    "trialNotes": null,
+    "coverage": "仅登记",
+    "status": "设计待实现",
+    "runtimeReady": false
+  },
+  {
+    "id": "mcc:gf_78",
+    "name": "连环诀",
+    "grade": "绝",
+    "driver": "法",
+    "chapter": 5,
+    "icon": "mcc:textures/gui/gongfa/gf_78.png",
+    "page": "元素与术法",
+    "prerequisite": {
+      "kind": "分",
+      "required": 2,
+      "options": [
+        {
+          "id": "mcc:gf_67",
+          "minRealm": "登堂"
+        },
+        {
+          "id": "mcc:gf_71",
+          "minRealm": "登堂"
+        },
+        {
+          "id": "mcc:gf_75",
+          "minRealm": "登堂"
+        }
+      ],
+      "crossInsightAll": [],
+      "civilizationAlternative": null
+    },
+    "lineage": [
+      "mcc:gf_78"
+    ],
+    "clue": "两门登堂，同一目标连续使用异种元素",
+    "passive": "触发热冲击、冰晶导电或超载",
+    "proposalOnly": null,
+    "realms": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "specialTrial": null,
+    "trialNotes": null,
+    "coverage": "仅登记",
+    "status": "设计待实现",
+    "runtimeReady": false
+  },
+  {
+    "id": "mcc:gf_79",
+    "name": "驭物篇",
+    "grade": "凡",
+    "driver": "法",
+    "chapter": 1,
+    "icon": "mcc:textures/gui/gongfa/gf_79.png",
+    "page": "御物与生灵",
+    "prerequisite": {
+      "kind": "起点",
+      "required": 0,
+      "options": [],
+      "crossInsightAll": [],
+      "civilizationAlternative": null
+    },
+    "lineage": [
+      "mcc:gf_79"
+    ],
+    "clue": "完成控物、移动、准确放下教学",
+    "passive": "提高稳定性和操控距离",
+    "proposalOnly": null,
+    "realms": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "specialTrial": null,
+    "trialNotes": null,
+    "coverage": "仅登记",
+    "status": "设计待实现",
+    "runtimeReady": false
+  },
+  {
+    "id": "mcc:gf_80",
+    "name": "移形诀",
+    "grade": "良",
+    "driver": "法",
+    "chapter": 2,
+    "icon": "mcc:textures/gui/gongfa/gf_80.png",
+    "page": "御物与生灵",
+    "prerequisite": {
+      "kind": "分",
+      "required": 1,
+      "options": [
+        {
+          "id": "mcc:gf_79",
+          "minRealm": null
+        }
+      ],
+      "crossInsightAll": [],
+      "civilizationAlternative": null
+    },
+    "lineage": [
+      "mcc:gf_80"
+    ],
+    "clue": "使用末影珍珠，掌握基础位移",
+    "passive": "位移后短时加速",
+    "proposalOnly": null,
+    "realms": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "specialTrial": null,
+    "trialNotes": null,
+    "coverage": "仅登记",
+    "status": "设计待实现",
+    "runtimeReady": false
+  },
+  {
+    "id": "mcc:gf_81",
+    "name": "留影经",
+    "grade": "上",
+    "driver": "法",
+    "chapter": 3,
+    "icon": "mcc:textures/gui/gongfa/gf_81.png",
+    "page": "御物与生灵",
+    "prerequisite": {
+      "kind": "升",
+      "required": 1,
+      "options": [
+        {
+          "id": "mcc:gf_80",
+          "minRealm": null
+        }
+      ],
+      "crossInsightAll": [],
+      "civilizationAlternative": null
+    },
+    "lineage": [
+      "mcc:gf_80",
+      "mcc:gf_81"
+    ],
+    "clue": "完成位移挑战或探索空间遗迹",
+    "passive": "位移留下能吸引敌人的残影",
+    "proposalOnly": null,
+    "realms": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "specialTrial": null,
+    "trialNotes": null,
+    "coverage": "仅登记",
+    "status": "设计待实现",
+    "runtimeReady": false
+  },
+  {
+    "id": "mcc:gf_82",
+    "name": "移形换影经",
+    "grade": "绝",
+    "driver": "法",
+    "chapter": 5,
+    "icon": "mcc:textures/gui/gongfa/gf_82.png",
+    "page": "御物与生灵",
+    "prerequisite": {
+      "kind": "升",
+      "required": 1,
+      "options": [
+        {
+          "id": "mcc:gf_81",
+          "minRealm": null
+        }
+      ],
+      "crossInsightAll": [],
+      "civilizationAlternative": null
+    },
+    "lineage": [
+      "mcc:gf_80",
+      "mcc:gf_81",
+      "mcc:gf_82"
+    ],
+    "clue": "探索末地城，完成位移规避试炼",
+    "passive": "与本人残影交换位置，先验落脚点",
+    "proposalOnly": "主世界的位移避险试炼",
+    "realms": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "specialTrial": null,
+    "trialNotes": null,
+    "coverage": "仅登记",
+    "status": "设计待实现",
+    "runtimeReady": false
+  },
+  {
+    "id": "mcc:gf_83",
+    "name": "咫尺天涯",
+    "grade": "仙",
+    "driver": "法",
+    "chapter": 6,
+    "icon": "mcc:textures/gui/gongfa/gf_83.png",
+    "page": "御物与生灵",
+    "prerequisite": {
+      "kind": "升",
+      "required": 1,
+      "options": [
+        {
+          "id": "mcc:gf_82",
+          "minRealm": null
+        }
+      ],
+      "crossInsightAll": [],
+      "civilizationAlternative": null
+    },
+    "lineage": [
+      "mcc:gf_80",
+      "mcc:gf_81",
+      "mcc:gf_82",
+      "mcc:gf_83"
+    ],
+    "clue": "完成末地空间感悟",
+    "passive": "以残影为临时通道，改变本人箭矢和指定法术的出口",
+    "proposalOnly": null,
+    "realms": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "specialTrial": null,
+    "trialNotes": null,
+    "coverage": "仅登记",
+    "status": "设计待实现",
+    "runtimeReady": false
+  },
+  {
+    "id": "mcc:gf_84",
+    "name": "御剑真解",
+    "grade": "绝",
+    "driver": "法",
+    "chapter": 4,
+    "icon": "mcc:textures/gui/gongfa/gf_84.png",
+    "page": "御物与生灵",
+    "prerequisite": {
+      "kind": "分",
+      "required": 1,
+      "options": [
+        {
+          "id": "mcc:gf_79",
+          "minRealm": "大成"
+        }
+      ],
+      "crossInsightAll": [
+        "mcc:gf_38",
+        "mcc:gf_79"
+      ],
+      "civilizationAlternative": null
+    },
+    "lineage": [
+      "mcc:gf_84"
+    ],
+    "clue": "驭物大成，完成飞剑投射和复返试炼",
+    "passive": "回程可命中，进阶可控双剑与合击",
+    "proposalOnly": null,
+    "realms": [
+      {
+        "realm": "入门",
+        "trigger": null,
+        "condition": null,
+        "resource": null,
+        "effect": "回程伤害",
+        "durationSeconds": null,
+        "internalCooldownSeconds": null,
+        "maxStacks": null
+      },
+      {
+        "realm": "小成",
+        "trigger": null,
+        "condition": null,
+        "resource": null,
+        "effect": "提高剑速与距离",
+        "durationSeconds": null,
+        "internalCooldownSeconds": null,
+        "maxStacks": null
+      },
+      {
+        "realm": "登堂",
+        "trigger": null,
+        "condition": null,
+        "resource": null,
+        "effect": "穿透",
+        "durationSeconds": null,
+        "internalCooldownSeconds": null,
+        "maxStacks": null
+      },
+      {
+        "realm": "大成",
+        "trigger": null,
+        "condition": null,
+        "resource": null,
+        "effect": "双剑",
+        "durationSeconds": null,
+        "internalCooldownSeconds": null,
+        "maxStacks": null
+      },
+      {
+        "realm": "圆满",
+        "trigger": null,
+        "condition": null,
+        "resource": null,
+        "effect": "收剑多路合击",
+        "durationSeconds": null,
+        "internalCooldownSeconds": null,
+        "maxStacks": null
+      }
+    ],
+    "specialTrial": "只靠御剑击败一名首领",
+    "trialNotes": "只靠御剑击败一名首领。不会自动学会万剑归宗",
+    "coverage": "五境样例",
+    "status": "设计待实现",
+    "runtimeReady": false
+  },
+  {
+    "id": "mcc:gf_85",
+    "name": "太虚御剑真经",
+    "grade": "仙",
+    "driver": "法",
+    "chapter": 6,
+    "icon": "mcc:textures/gui/gongfa/gf_85.png",
+    "page": "御物与生灵",
+    "prerequisite": {
+      "kind": "升",
+      "required": 1,
+      "options": [
+        {
+          "id": "mcc:gf_84",
+          "minRealm": null
+        }
+      ],
+      "crossInsightAll": [],
+      "civilizationAlternative": null
+    },
+    "lineage": [
+      "mcc:gf_84",
+      "mcc:gf_85"
+    ],
+    "clue": "御剑专精试炼，培养本命飞剑",
+    "passive": "多剑护身、追击与御剑飞行，可培养自制匠魂剑为本命飞剑",
+    "proposalOnly": null,
+    "realms": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "specialTrial": null,
+    "trialNotes": null,
+    "coverage": "仅登记",
+    "status": "设计待实现",
+    "runtimeReady": false
+  },
+  {
+    "id": "mcc:gf_86",
+    "name": "唤灵诀",
+    "grade": "良",
+    "driver": "法",
+    "chapter": 2,
+    "icon": "mcc:textures/gui/gongfa/gf_86.png",
+    "page": "御物与生灵",
+    "prerequisite": {
+      "kind": "起点",
+      "required": 0,
+      "options": [],
+      "crossInsightAll": [],
+      "civilizationAlternative": null
+    },
+    "lineage": [
+      "mcc:gf_86"
+    ],
+    "clue": "首次有效召唤",
+    "passive": "延长召唤并提高稳定性",
+    "proposalOnly": null,
+    "realms": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "specialTrial": null,
+    "trialNotes": null,
+    "coverage": "仅登记",
+    "status": "设计待实现",
+    "runtimeReady": false
+  },
+  {
+    "id": "mcc:gf_87",
+    "name": "养灵诀",
+    "grade": "上",
+    "driver": "法",
+    "chapter": 3,
+    "icon": "mcc:textures/gui/gongfa/gf_87.png",
+    "page": "御物与生灵",
+    "prerequisite": {
+      "kind": "分",
+      "required": 1,
+      "options": [
+        {
+          "id": "mcc:gf_86",
+          "minRealm": null
+        }
+      ],
+      "crossInsightAll": [],
+      "civilizationAlternative": null
+    },
+    "lineage": [
+      "mcc:gf_87"
+    ],
+    "clue": "与单只召唤物共同战胜强敌",
+    "passive": "空余召唤容量用于强化唯一随从",
+    "proposalOnly": null,
+    "realms": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "specialTrial": null,
+    "trialNotes": null,
+    "coverage": "仅登记",
+    "status": "设计待实现",
+    "runtimeReady": false
+  },
+  {
+    "id": "mcc:gf_88",
+    "name": "御灵同心诀",
+    "grade": "绝",
+    "driver": "通",
+    "chapter": 5,
+    "icon": "mcc:textures/gui/gongfa/gf_88.png",
+    "page": "御物与生灵",
+    "prerequisite": {
+      "kind": "分",
+      "required": 1,
+      "options": [
+        {
+          "id": "mcc:gf_87",
+          "minRealm": "大成"
+        },
+        {
+          "id": "mcc:gf_51",
+          "minRealm": "大成"
+        }
+      ],
+      "crossInsightAll": [],
+      "civilizationAlternative": null
+    },
+    "lineage": [
+      "mcc:gf_88"
+    ],
+    "clue": "任一大成，与同一伙伴长期冒险",
+    "passive": "指定本命伙伴，共享部分属性和增益",
+    "proposalOnly": null,
+    "realms": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "specialTrial": null,
+    "trialNotes": null,
+    "coverage": "仅登记",
+    "status": "设计待实现",
+    "runtimeReady": false
+  },
+  {
+    "id": "mcc:gf_89",
+    "name": "天灵同契经",
+    "grade": "仙",
+    "driver": "通",
+    "chapter": 7,
+    "icon": "mcc:textures/gui/gongfa/gf_89.png",
+    "page": "御物与生灵",
+    "prerequisite": {
+      "kind": "升",
+      "required": 1,
+      "options": [
+        {
+          "id": "mcc:gf_88",
+          "minRealm": null
+        }
+      ],
+      "crossInsightAll": [],
+      "civilizationAlternative": null
+    },
+    "lineage": [
+      "mcc:gf_88",
+      "mcc:gf_89"
+    ],
+    "clue": "与本命伙伴完成传奇试炼",
+    "passive": "伙伴按经历获得能力，触发协同强化攻击",
+    "proposalOnly": null,
+    "realms": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "specialTrial": null,
+    "trialNotes": null,
+    "coverage": "仅登记",
+    "status": "设计待实现",
+    "runtimeReady": false
+  },
+  {
+    "id": "mcc:gf_90",
+    "name": "万灵谱",
+    "grade": "上",
+    "driver": "法",
+    "chapter": 3,
+    "icon": "mcc:textures/gui/gongfa/gf_90.png",
+    "page": "御物与生灵",
+    "prerequisite": {
+      "kind": "分",
+      "required": 1,
+      "options": [
+        {
+          "id": "mcc:gf_86",
+          "minRealm": null
+        }
+      ],
+      "crossInsightAll": [
+        "mcc:gf_51",
+        "mcc:gf_86"
+      ],
+      "civilizationAlternative": null
+    },
+    "lineage": [
+      "mcc:gf_90"
+    ],
+    "clue": "掌握多种召唤，探索暮色或完成驯兽与唤灵感悟",
+    "passive": "不同生灵相互增益",
+    "proposalOnly": null,
+    "realms": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "specialTrial": null,
+    "trialNotes": null,
+    "coverage": "仅登记",
+    "status": "设计待实现",
+    "runtimeReady": false
+  },
+  {
+    "id": "mcc:gf_91",
+    "name": "祭魂经",
+    "grade": "绝",
+    "driver": "法",
+    "chapter": 4,
+    "icon": "mcc:textures/gui/gongfa/gf_91.png",
+    "page": "御物与生灵",
+    "prerequisite": {
+      "kind": "分",
+      "required": 1,
+      "options": [
+        {
+          "id": "mcc:gf_90",
+          "minRealm": null
+        }
+      ],
+      "crossInsightAll": [],
+      "civilizationAlternative": null
+    },
+    "lineage": [
+      "mcc:gf_91"
+    ],
+    "clue": "墓穴祭司典籍，献祭自有兼容召唤物",
+    "passive": "积魂强化下一次召唤或法术",
+    "proposalOnly": null,
+    "realms": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "specialTrial": null,
+    "trialNotes": null,
+    "coverage": "仅登记",
+    "status": "设计待实现",
+    "runtimeReady": false
+  },
+  {
+    "id": "mcc:gf_92",
+    "name": "万灵真经",
+    "grade": "绝",
+    "driver": "法",
+    "chapter": 5,
+    "icon": "mcc:textures/gui/gongfa/gf_92.png",
+    "page": "御物与生灵",
+    "prerequisite": {
+      "kind": "升",
+      "required": 1,
+      "options": [
+        {
+          "id": "mcc:gf_90",
+          "minRealm": null
+        }
+      ],
+      "crossInsightAll": [],
+      "civilizationAlternative": null
+    },
+    "lineage": [
+      "mcc:gf_90",
+      "mcc:gf_92"
+    ],
+    "clue": "让不同生灵共同战斗与生存",
+    "passive": "连接本人、召唤物、驯养动物，共享部分增益",
+    "proposalOnly": null,
+    "realms": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "specialTrial": null,
+    "trialNotes": null,
+    "coverage": "仅登记",
+    "status": "设计待实现",
+    "runtimeReady": false
+  },
+  {
+    "id": "mcc:gf_93",
+    "name": "众生经",
+    "grade": "仙",
+    "driver": "法",
+    "chapter": 7,
+    "icon": "mcc:textures/gui/gongfa/gf_93.png",
+    "page": "御物与生灵",
+    "prerequisite": {
+      "kind": "升",
+      "required": 1,
+      "options": [
+        {
+          "id": "mcc:gf_92",
+          "minRealm": "圆满"
+        }
+      ],
+      "crossInsightAll": [
+        "mcc:gf_52",
+        "mcc:gf_92"
+      ],
+      "civilizationAlternative": "繁荣王城的庇护经历"
+    },
+    "lineage": [
+      "mcc:gf_90",
+      "mcc:gf_92",
+      "mcc:gf_93"
+    ],
+    "clue": "万灵真经圆满或繁荣王城的庇护经历",
+    "passive": "关联领地繁荣和受保护的生灵",
+    "proposalOnly": null,
+    "realms": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "specialTrial": null,
+    "trialNotes": null,
+    "coverage": "仅登记",
+    "status": "设计待实现",
+    "runtimeReady": false
+  },
+  {
+    "id": "mcc:gf_94",
+    "name": "济世经",
+    "grade": "良",
+    "driver": "法",
+    "chapter": 2,
+    "icon": "mcc:textures/gui/gongfa/gf_94.png",
+    "page": "御物与生灵",
+    "prerequisite": {
+      "kind": "起点",
+      "required": 0,
+      "options": [],
+      "crossInsightAll": [],
+      "civilizationAlternative": null
+    },
+    "lineage": [
+      "mcc:gf_94"
+    ],
+    "clue": "神圣治疗试炼或建医院",
+    "passive": "过量治疗部分转为有上限的护盾",
+    "proposalOnly": null,
+    "realms": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "specialTrial": null,
+    "trialNotes": null,
+    "coverage": "仅登记",
+    "status": "设计待实现",
+    "runtimeReady": false
+  },
+  {
+    "id": "mcc:gf_95",
+    "name": "青囊经",
+    "grade": "上",
+    "driver": "通",
+    "chapter": 3,
+    "icon": "mcc:textures/gui/gongfa/gf_95.png",
+    "page": "御物与生灵",
+    "prerequisite": {
+      "kind": "分",
+      "required": 1,
+      "options": [
+        {
+          "id": "mcc:gf_94",
+          "minRealm": null
+        },
+        {
+          "id": "mcc:gf_47",
+          "minRealm": null
+        }
+      ],
+      "crossInsightAll": [],
+      "civilizationAlternative": null
+    },
+    "lineage": [
+      "mcc:gf_95"
+    ],
+    "clue": "治疗术或百草研究，完成居民救治",
+    "passive": "识别伤势和异常，提高有效治疗",
+    "proposalOnly": null,
+    "realms": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "specialTrial": null,
+    "trialNotes": null,
+    "coverage": "仅登记",
+    "status": "设计待实现",
+    "runtimeReady": false
+  },
+  {
+    "id": "mcc:gf_96",
+    "name": "回春医经",
+    "grade": "绝",
+    "driver": "通",
+    "chapter": 4,
+    "icon": "mcc:textures/gui/gongfa/gf_96.png",
+    "page": "御物与生灵",
+    "prerequisite": {
+      "kind": "升",
+      "required": 1,
+      "options": [
+        {
+          "id": "mcc:gf_95",
+          "minRealm": null
+        }
+      ],
+      "crossInsightAll": [],
+      "civilizationAlternative": null
+    },
+    "lineage": [
+      "mcc:gf_95",
+      "mcc:gf_96"
+    ],
+    "clue": "建医院，治疗多种疾病和异常",
+    "passive": "持续恢复并传递部分疗效",
+    "proposalOnly": null,
+    "realms": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "specialTrial": null,
+    "trialNotes": null,
+    "coverage": "仅登记",
+    "status": "设计待实现",
+    "runtimeReady": false
+  },
+  {
+    "id": "mcc:gf_97",
+    "name": "太素医经",
+    "grade": "仙",
+    "driver": "通",
+    "chapter": 7,
+    "icon": "mcc:textures/gui/gongfa/gf_97.png",
+    "page": "御物与生灵",
+    "prerequisite": {
+      "kind": "升",
+      "required": 1,
+      "options": [
+        {
+          "id": "mcc:gf_96",
+          "minRealm": null
+        }
+      ],
+      "crossInsightAll": [],
+      "civilizationAlternative": null
+    },
+    "lineage": [
+      "mcc:gf_95",
+      "mcc:gf_96",
+      "mcc:gf_97"
+    ],
+    "clue": "完成大规模救治与医道感悟",
+    "passive": "强化药物和治疗，救治危重伤者并扩展到多名友方",
+    "proposalOnly": null,
+    "realms": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "specialTrial": null,
+    "trialNotes": null,
+    "coverage": "仅登记",
+    "status": "设计待实现",
+    "runtimeReady": false
+  },
+  {
+    "id": "mcc:gf_98",
+    "name": "血河经",
+    "grade": "绝",
+    "driver": "法",
+    "chapter": 5,
+    "icon": "mcc:textures/gui/gongfa/gf_98.png",
+    "page": "御物与生灵",
+    "prerequisite": {
+      "kind": "分",
+      "required": 1,
+      "options": [
+        {
+          "id": "mcc:gf_94",
+          "minRealm": null
+        }
+      ],
+      "crossInsightAll": [
+        "mcc:gf_30",
+        "mcc:gf_94"
+      ],
+      "civilizationAlternative": null
+    },
+    "lineage": [
+      "mcc:gf_98"
+    ],
+    "clue": "猩红教徒禁术或逆转生机试炼",
+    "passive": "缺蓝时以部分生命支付，保留最低生命",
+    "proposalOnly": null,
+    "realms": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "specialTrial": null,
+    "trialNotes": null,
+    "coverage": "仅登记",
+    "status": "设计待实现",
+    "runtimeReady": false
+  },
+  {
+    "id": "mcc:gf_99",
+    "name": "幽冥血河经",
+    "grade": "仙",
+    "driver": "法",
+    "chapter": 7,
+    "icon": "mcc:textures/gui/gongfa/gf_99.png",
+    "page": "御物与生灵",
+    "prerequisite": {
+      "kind": "升",
+      "required": 1,
+      "options": [
+        {
+          "id": "mcc:gf_98",
+          "minRealm": null
+        }
+      ],
+      "crossInsightAll": [],
+      "civilizationAlternative": null
+    },
+    "lineage": [
+      "mcc:gf_98",
+      "mcc:gf_99"
+    ],
+    "clue": "以血施法、汲取和循环，完成高阶试炼",
+    "passive": "伤敌蓄血气，击败强敌加储备，血气支付部分后续施法，不自循环",
+    "proposalOnly": null,
+    "realms": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "specialTrial": null,
+    "trialNotes": null,
+    "coverage": "仅登记",
+    "status": "设计待实现",
+    "runtimeReady": false
+  }
+]

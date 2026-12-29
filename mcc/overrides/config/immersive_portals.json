@@ -1,0 +1,17 @@
+{
+  "portalWandUsableOnSurvivalMode": true,
+  "easeCreativePermission": false,
+  "easeCommandStickPermission": false,
+  "netherPortalMode": "normal",
+  "lightVanillaNetherPortalWhenCrouching": true,
+  "endPortalMode": "toObsidianPlatform",
+  "portalPerformancePreset": "custom",
+  "maxPortalLayer": 1,
+  "portalDrawDistance": 6,
+  "portalViewDistance": 6,
+  "portalFrameRateTarget": 45,
+  "simpleNestedPortalViews": true,
+  "portalViewShadows": "terrainOnly",
+  "enableServerPerformanceAdjustment": true,
+  "indirectLoadingRadiusCap": 6
+}

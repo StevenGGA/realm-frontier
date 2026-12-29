@@ -1,0 +1,21 @@
+{
+  "parent": "bettercombat:scythe",
+  "attributes": {
+    "two_handed": false,
+    "pose": "",
+    "attacks": [
+      {
+        "hitbox": "FORWARD_BOX",
+        "angle": 80,
+        "animation": "bettercombat:one_handed_slash_horizontal_right",
+        "upswing": 0.44
+      },
+      {
+        "hitbox": "FORWARD_BOX",
+        "angle": 80,
+        "animation": "bettercombat:one_handed_slash_horizontal_left",
+        "upswing": 0.44
+      }
+    ]
+  }
+}

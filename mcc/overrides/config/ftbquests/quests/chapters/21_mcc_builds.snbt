@@ -1,0 +1,2388 @@
+{
+  "id": "5100000000000007",
+  "filename": "21_mcc_builds",
+  "order_index": 20,
+  "group": "5400000000000003",
+  "icon": {
+    "id": "minecraft:compass"
+  },
+  "default_quest_shape": "circle",
+  "default_quest_size": 1.0,
+  "consume_items": false,
+  "disable_toast": true,
+  "progression_mode": "linear",
+  "quests": [
+    {
+      "id": "5200000000030001",
+      "x": -3.02,
+      "y": 1.01,
+      "icon": {
+        "id": "minecraft:mace"
+      },
+      "shape": "diamond",
+      "size": 1.04,
+      "optional": true,
+      "disable_toast": true,
+      "tasks": [],
+      "rewards": []
+    },
+    {
+      "id": "5200000000030002",
+      "x": -7.02,
+      "y": -6.95,
+      "icon": {
+        "id": "minecraft:iron_sword"
+      },
+      "shape": "circle",
+      "size": 1.04,
+      "optional": true,
+      "disable_toast": true,
+      "tasks": [],
+      "rewards": []
+    },
+    {
+      "id": "5200000000030003",
+      "x": -3.02,
+      "y": -5.05,
+      "icon": {
+        "id": "minecraft:diamond_sword"
+      },
+      "shape": "diamond",
+      "size": 1.04,
+      "optional": true,
+      "disable_toast": true,
+      "tasks": [],
+      "rewards": []
+    },
+    {
+      "id": "5200000000030004",
+      "x": -7.02,
+      "y": 1.01,
+      "icon": {
+        "id": "artifacts:crystal_heart"
+      },
+      "shape": "circle",
+      "size": 1.04,
+      "optional": true,
+      "disable_toast": true,
+      "tasks": [],
+      "rewards": []
+    },
+    {
+      "id": "5200000000030005",
+      "x": -3.02,
+      "y": -0.89,
+      "icon": {
+        "id": "minecraft:netherite_chestplate"
+      },
+      "shape": "diamond",
+      "size": 1.04,
+      "optional": true,
+      "disable_toast": true,
+      "tasks": [],
+      "rewards": []
+    },
+    {
+      "id": "5200000000030006",
+      "x": 5.42,
+      "y": -3.15,
+      "icon": {
+        "id": "irons_spellbooks:electromancer_leggings"
+      },
+      "shape": "circle",
+      "size": 1.04,
+      "optional": true,
+      "disable_toast": true,
+      "tasks": [],
+      "rewards": []
+    },
+    {
+      "id": "5200000000030007",
+      "x": 9.42,
+      "y": 1.01,
+      "icon": {
+        "id": "irons_spellbooks:dragonskin_spell_book"
+      },
+      "shape": "diamond",
+      "size": 1.04,
+      "optional": true,
+      "disable_toast": true,
+      "tasks": [],
+      "rewards": []
+    },
+    {
+      "id": "5200000000030008",
+      "x": 5.42,
+      "y": -0.89,
+      "icon": {
+        "id": "artifacts:running_shoes"
+      },
+      "shape": "circle",
+      "size": 1.04,
+      "optional": true,
+      "disable_toast": true,
+      "tasks": [],
+      "rewards": []
+    },
+    {
+      "id": "5200000000030009",
+      "x": -7.02,
+      "y": -5.05,
+      "icon": {
+        "id": "minecraft:stone_sword"
+      },
+      "shape": "circle",
+      "size": 1.04,
+      "optional": true,
+      "disable_toast": true,
+      "tasks": [],
+      "rewards": []
+    },
+    {
+      "id": "520000000003000A",
+      "x": -3.02,
+      "y": -6.95,
+      "icon": {
+        "id": "irons_spellbooks:amethyst_rapier"
+      },
+      "shape": "diamond",
+      "size": 1.04,
+      "optional": true,
+      "disable_toast": true,
+      "tasks": [],
+      "rewards": []
+    },
+    {
+      "id": "520000000003000B",
+      "x": -7.02,
+      "y": 2.91,
+      "icon": {
+        "id": "cataclysm:berserker_soul_amulet"
+      },
+      "shape": "circle",
+      "size": 1.04,
+      "optional": true,
+      "disable_toast": true,
+      "tasks": [],
+      "rewards": []
+    },
+    {
+      "id": "520000000003000C",
+      "x": -3.02,
+      "y": 2.91,
+      "icon": {
+        "id": "artifacts:vampiric_glove"
+      },
+      "shape": "diamond",
+      "size": 1.04,
+      "optional": true,
+      "disable_toast": true,
+      "tasks": [],
+      "rewards": []
+    },
+    {
+      "id": "520000000003000D",
+      "x": -7.02,
+      "y": -3.15,
+      "icon": {
+        "id": "minecraft:golden_sword"
+      },
+      "shape": "circle",
+      "size": 1.04,
+      "optional": true,
+      "disable_toast": true,
+      "tasks": [],
+      "rewards": []
+    },
+    {
+      "id": "520000000003000E",
+      "x": -3.02,
+      "y": -3.15,
+      "icon": {
+        "id": "ars_nouveau:battlemage_hood"
+      },
+      "shape": "diamond",
+      "size": 1.04,
+      "optional": true,
+      "disable_toast": true,
+      "tasks": [],
+      "rewards": []
+    },
+    {
+      "id": "520000000003000F",
+      "x": -7.02,
+      "y": 5.17,
+      "icon": {
+        "id": "artifacts:cowboy_hat"
+      },
+      "shape": "circle",
+      "size": 1.04,
+      "optional": true,
+      "disable_toast": true,
+      "tasks": [],
+      "rewards": []
+    },
+    {
+      "id": "5200000000030010",
+      "x": 5.42,
+      "y": 2.91,
+      "icon": {
+        "id": "ars_nouveau:splash_flask_cannon"
+      },
+      "shape": "circle",
+      "size": 1.04,
+      "optional": true,
+      "disable_toast": true,
+      "tasks": [],
+      "rewards": []
+    },
+    {
+      "id": "5200000000030011",
+      "x": -3.02,
+      "y": 7.07,
+      "icon": {
+        "id": "create:potato_cannon"
+      },
+      "shape": "diamond",
+      "size": 1.04,
+      "optional": true,
+      "disable_toast": true,
+      "tasks": [],
+      "rewards": []
+    },
+    {
+      "id": "5200000000030012",
+      "x": 5.42,
+      "y": -6.95,
+      "icon": {
+        "id": "irons_spellbooks:pyromancer_helmet"
+      },
+      "shape": "circle",
+      "size": 1.04,
+      "optional": true,
+      "disable_toast": true,
+      "tasks": [],
+      "rewards": []
+    },
+    {
+      "id": "5200000000030013",
+      "x": 5.42,
+      "y": -5.05,
+      "icon": {
+        "id": "irons_spellbooks:cryomancer_leggings"
+      },
+      "shape": "circle",
+      "size": 1.04,
+      "optional": true,
+      "disable_toast": true,
+      "tasks": [],
+      "rewards": []
+    },
+    {
+      "id": "5200000000030014",
+      "x": 9.42,
+      "y": -3.15,
+      "icon": {
+        "id": "irons_spellbooks:lightning_rod"
+      },
+      "shape": "diamond",
+      "size": 1.04,
+      "optional": true,
+      "disable_toast": true,
+      "tasks": [],
+      "rewards": []
+    },
+    {
+      "id": "5200000000030015",
+      "x": 9.42,
+      "y": -5.05,
+      "icon": {
+        "id": "twilightforest:ice_sword"
+      },
+      "shape": "diamond",
+      "size": 1.04,
+      "optional": true,
+      "disable_toast": true,
+      "tasks": [],
+      "rewards": []
+    },
+    {
+      "id": "5200000000030016",
+      "x": 5.42,
+      "y": 1.01,
+      "icon": {
+        "id": "irons_spellbooks:iron_spell_book"
+      },
+      "shape": "circle",
+      "size": 1.04,
+      "optional": true,
+      "disable_toast": true,
+      "tasks": [],
+      "rewards": []
+    },
+    {
+      "id": "5200000000030017",
+      "x": 9.42,
+      "y": -0.89,
+      "icon": {
+        "id": "cataclysm:gauntlet_of_maelstrom"
+      },
+      "shape": "diamond",
+      "size": 1.04,
+      "optional": true,
+      "disable_toast": true,
+      "tasks": [],
+      "rewards": []
+    },
+    {
+      "id": "5200000000030018",
+      "x": 9.42,
+      "y": 7.07,
+      "icon": {
+        "id": "irons_spellbooks:greater_conjurers_talisman"
+      },
+      "shape": "diamond",
+      "size": 1.04,
+      "optional": true,
+      "disable_toast": true,
+      "tasks": [],
+      "rewards": []
+    },
+    {
+      "id": "5200000000030019",
+      "x": 5.42,
+      "y": 5.17,
+      "icon": {
+        "id": "artifacts:cross_necklace"
+      },
+      "shape": "circle",
+      "size": 1.04,
+      "optional": true,
+      "disable_toast": true,
+      "tasks": [],
+      "rewards": []
+    },
+    {
+      "id": "520000000003001A",
+      "x": 9.42,
+      "y": 2.91,
+      "icon": {
+        "id": "irons_spellbooks:villager_spell_book"
+      },
+      "shape": "diamond",
+      "size": 1.04,
+      "optional": true,
+      "disable_toast": true,
+      "tasks": [],
+      "rewards": []
+    },
+    {
+      "id": "520000000003001B",
+      "x": 9.42,
+      "y": 5.17,
+      "icon": {
+        "id": "irons_spellbooks:druidic_spell_book"
+      },
+      "shape": "diamond",
+      "size": 1.04,
+      "optional": true,
+      "disable_toast": true,
+      "tasks": [],
+      "rewards": []
+    },
+    {
+      "id": "5600000000000065",
+      "optional": true,
+      "disable_toast": true,
+      "tasks": [],
+      "rewards": [],
+      "x": -11.02,
+      "y": -5.05,
+      "size": 1.04,
+      "icon": {
+        "id": "minecraft:wooden_sword"
+      },
+      "shape": "hexagon"
+    },
+    {
+      "id": "5600000000000066",
+      "optional": true,
+      "disable_toast": true,
+      "tasks": [],
+      "rewards": [],
+      "x": -11.02,
+      "y": 1.01,
+      "size": 1.04,
+      "icon": {
+        "id": "minecraft:shield"
+      },
+      "shape": "hexagon"
+    },
+    {
+      "id": "5600000000000067",
+      "optional": true,
+      "disable_toast": true,
+      "tasks": [],
+      "rewards": [],
+      "x": -11.02,
+      "y": 6.12,
+      "size": 1.04,
+      "icon": {
+        "id": "minecraft:bow"
+      },
+      "shape": "hexagon"
+    },
+    {
+      "id": "5600000000000068",
+      "optional": true,
+      "disable_toast": true,
+      "tasks": [],
+      "rewards": [],
+      "x": -7.02,
+      "y": -0.89,
+      "size": 1.04,
+      "icon": {
+        "id": "minecraft:iron_chestplate"
+      },
+      "shape": "circle"
+    },
+    {
+      "id": "5600000000000069",
+      "optional": true,
+      "disable_toast": true,
+      "tasks": [],
+      "rewards": [],
+      "x": -3.02,
+      "y": 5.17,
+      "size": 1.04,
+      "icon": {
+        "id": "twilightforest:seeker_bow"
+      },
+      "shape": "diamond"
+    },
+    {
+      "id": "560000000000006A",
+      "optional": true,
+      "disable_toast": true,
+      "tasks": [],
+      "rewards": [],
+      "x": -7.02,
+      "y": 7.07,
+      "size": 1.04,
+      "icon": {
+        "id": "minecraft:crossbow"
+      },
+      "shape": "circle"
+    },
+    {
+      "id": "560000000000006B",
+      "optional": true,
+      "disable_toast": true,
+      "tasks": [],
+      "rewards": [],
+      "x": 1.42,
+      "y": -5.05,
+      "size": 1.04,
+      "icon": {
+        "id": "irons_spellbooks:copper_spell_book"
+      },
+      "shape": "hexagon"
+    },
+    {
+      "id": "560000000000006C",
+      "optional": true,
+      "disable_toast": true,
+      "tasks": [],
+      "rewards": [],
+      "x": 9.42,
+      "y": -6.95,
+      "size": 1.04,
+      "icon": {
+        "id": "irons_spellbooks:blaze_spell_book"
+      },
+      "shape": "diamond"
+    },
+    {
+      "id": "560000000000006D",
+      "optional": true,
+      "disable_toast": true,
+      "tasks": [],
+      "rewards": [],
+      "x": 1.42,
+      "y": 1.01,
+      "size": 1.04,
+      "icon": {
+        "id": "minecraft:leather_boots"
+      },
+      "shape": "hexagon"
+    },
+    {
+      "id": "560000000000006E",
+      "optional": true,
+      "disable_toast": true,
+      "tasks": [],
+      "rewards": [],
+      "x": 1.42,
+      "y": 6.12,
+      "size": 1.04,
+      "icon": {
+        "id": "minecraft:leather_chestplate"
+      },
+      "shape": "hexagon"
+    },
+    {
+      "id": "560000000000006F",
+      "optional": true,
+      "disable_toast": true,
+      "tasks": [],
+      "rewards": [],
+      "x": 5.42,
+      "y": 7.07,
+      "size": 1.04,
+      "icon": {
+        "id": "irons_spellbooks:archevoker_helmet"
+      },
+      "shape": "circle"
+    }
+  ],
+  "images": [
+    {
+      "id": "5700000000000001",
+      "image": "#233B42",
+      "x": -6.22,
+      "y": -8.99,
+      "width": 10.68,
+      "height": 0.67,
+      "position_locked": true,
+      "text_on_image": true,
+      "text_shadow": true,
+      "text_inset": 7,
+      "text_h_align": "middle",
+      "text_v_align": "middle"
+    },
+    {
+      "id": "5700000000000002",
+      "image": "#275E55",
+      "x": -10.22,
+      "y": -8.15,
+      "width": 2.68,
+      "height": 0.54,
+      "position_locked": true,
+      "text_on_image": true,
+      "text_shadow": true,
+      "text_inset": 7,
+      "text_h_align": "middle",
+      "text_v_align": "middle"
+    },
+    {
+      "id": "5700000000000003",
+      "image": "#345675",
+      "x": -6.22,
+      "y": -8.15,
+      "width": 2.68,
+      "height": 0.54,
+      "position_locked": true,
+      "text_on_image": true,
+      "text_shadow": true,
+      "text_inset": 7,
+      "text_h_align": "middle",
+      "text_v_align": "middle"
+    },
+    {
+      "id": "5700000000000004",
+      "image": "#86542A",
+      "x": -2.22,
+      "y": -8.15,
+      "width": 2.68,
+      "height": 0.54,
+      "position_locked": true,
+      "text_on_image": true,
+      "text_shadow": true,
+      "text_inset": 7,
+      "text_h_align": "middle",
+      "text_v_align": "middle"
+    },
+    {
+      "id": "5700000000000005",
+      "image": "mcc:textures/gui/gongfa/gf_00.png",
+      "x": -10.07,
+      "y": -5.05,
+      "width": 0.72,
+      "height": 0.72,
+      "position_locked": true,
+      "click_action": "open_quest:5200000000010000"
+    },
+    {
+      "id": "5700000000000006",
+      "image": "mcc:textures/gui/ultimate/ult_01.png",
+      "x": -9.24,
+      "y": -5.05,
+      "width": 0.72,
+      "height": 0.72,
+      "position_locked": true,
+      "click_action": "open_quest:5200000000020001"
+    },
+    {
+      "id": "5700000000000007",
+      "image": "#275E55",
+      "x": -10.22,
+      "y": -4.22,
+      "width": 2.68,
+      "height": 0.5,
+      "position_locked": true,
+      "click_action": "open_quest:5600000000000065",
+      "text_on_image": true,
+      "text_shadow": true,
+      "text_inset": 7,
+      "text_h_align": "middle",
+      "text_v_align": "middle"
+    },
+    {
+      "id": "5700000000000008",
+      "image": "#63BFA5",
+      "x": -8.54,
+      "y": -5.05,
+      "width": 0.44,
+      "height": 0.13,
+      "position_locked": true
+    },
+    {
+      "id": "5700000000000009",
+      "image": "#63BFA5",
+      "x": -8.22,
+      "y": -5.05,
+      "width": 0.13,
+      "height": 3.93,
+      "position_locked": true
+    },
+    {
+      "id": "570000000000000A",
+      "image": "#63BFA5",
+      "x": -7.9,
+      "y": -6.95,
+      "width": 0.44,
+      "height": 0.13,
+      "position_locked": true
+    },
+    {
+      "id": "570000000000000B",
+      "image": "mcc:textures/gui/gongfa/gf_01.png",
+      "x": -6.07,
+      "y": -6.95,
+      "width": 0.72,
+      "height": 0.72,
+      "position_locked": true,
+      "click_action": "open_quest:5200000000010001"
+    },
+    {
+      "id": "570000000000000C",
+      "image": "mcc:textures/gui/ultimate/ult_03.png",
+      "x": -5.24,
+      "y": -6.95,
+      "width": 0.72,
+      "height": 0.72,
+      "position_locked": true,
+      "click_action": "open_quest:5200000000020003"
+    },
+    {
+      "id": "570000000000000D",
+      "image": "#345675",
+      "x": -6.22,
+      "y": -6.12,
+      "width": 2.68,
+      "height": 0.5,
+      "position_locked": true,
+      "click_action": "open_quest:5200000000030002",
+      "text_on_image": true,
+      "text_shadow": true,
+      "text_inset": 7,
+      "text_h_align": "middle",
+      "text_v_align": "middle"
+    },
+    {
+      "id": "570000000000000E",
+      "image": "#63BFA5",
+      "x": -4.22,
+      "y": -6.95,
+      "width": 1.08,
+      "height": 0.13,
+      "position_locked": true
+    },
+    {
+      "id": "570000000000000F",
+      "image": "mcc:textures/gui/gongfa/gf_02.png",
+      "x": -2.07,
+      "y": -6.95,
+      "width": 0.72,
+      "height": 0.72,
+      "position_locked": true,
+      "click_action": "open_quest:5200000000010002"
+    },
+    {
+      "id": "5700000000000010",
+      "image": "mcc:textures/gui/ultimate/ult_03.png",
+      "x": -1.24,
+      "y": -6.95,
+      "width": 0.72,
+      "height": 0.72,
+      "position_locked": true,
+      "click_action": "open_quest:5200000000020003"
+    },
+    {
+      "id": "5700000000000011",
+      "image": "#86542A",
+      "x": -2.22,
+      "y": -6.12,
+      "width": 2.68,
+      "height": 0.5,
+      "position_locked": true,
+      "click_action": "open_quest:520000000003000A",
+      "text_on_image": true,
+      "text_shadow": true,
+      "text_inset": 7,
+      "text_h_align": "middle",
+      "text_v_align": "middle"
+    },
+    {
+      "id": "5700000000000012",
+      "image": "#63BFA5",
+      "x": -7.9,
+      "y": -5.05,
+      "width": 0.44,
+      "height": 0.13,
+      "position_locked": true
+    },
+    {
+      "id": "5700000000000013",
+      "image": "mcc:textures/gui/gongfa/gf_09.png",
+      "x": -6.07,
+      "y": -5.05,
+      "width": 0.72,
+      "height": 0.72,
+      "position_locked": true,
+      "click_action": "open_quest:5200000000010009"
+    },
+    {
+      "id": "5700000000000014",
+      "image": "mcc:textures/gui/ultimate/ult_01.png",
+      "x": -5.24,
+      "y": -5.05,
+      "width": 0.72,
+      "height": 0.72,
+      "position_locked": true,
+      "click_action": "open_quest:5200000000020001"
+    },
+    {
+      "id": "5700000000000015",
+      "image": "#345675",
+      "x": -6.22,
+      "y": -4.22,
+      "width": 2.68,
+      "height": 0.5,
+      "position_locked": true,
+      "click_action": "open_quest:5200000000030009",
+      "text_on_image": true,
+      "text_shadow": true,
+      "text_inset": 7,
+      "text_h_align": "middle",
+      "text_v_align": "middle"
+    },
+    {
+      "id": "5700000000000016",
+      "image": "#63BFA5",
+      "x": -4.22,
+      "y": -5.05,
+      "width": 1.08,
+      "height": 0.13,
+      "position_locked": true
+    },
+    {
+      "id": "5700000000000017",
+      "image": "mcc:textures/gui/gongfa/gf_09.png",
+      "x": -2.07,
+      "y": -5.05,
+      "width": 0.72,
+      "height": 0.72,
+      "position_locked": true,
+      "click_action": "open_quest:5200000000010009"
+    },
+    {
+      "id": "5700000000000018",
+      "image": "mcc:textures/gui/ultimate/ult_01.png",
+      "x": -1.24,
+      "y": -5.05,
+      "width": 0.72,
+      "height": 0.72,
+      "position_locked": true,
+      "click_action": "open_quest:5200000000020001"
+    },
+    {
+      "id": "5700000000000019",
+      "image": "#86542A",
+      "x": -2.22,
+      "y": -4.22,
+      "width": 2.68,
+      "height": 0.5,
+      "position_locked": true,
+      "click_action": "open_quest:5200000000030003",
+      "text_on_image": true,
+      "text_shadow": true,
+      "text_inset": 7,
+      "text_h_align": "middle",
+      "text_v_align": "middle"
+    },
+    {
+      "id": "570000000000001A",
+      "image": "#63BFA5",
+      "x": -7.9,
+      "y": -3.15,
+      "width": 0.44,
+      "height": 0.13,
+      "position_locked": true
+    },
+    {
+      "id": "570000000000001B",
+      "image": "mcc:textures/gui/gongfa/gf_38.png",
+      "x": -6.07,
+      "y": -3.15,
+      "width": 0.72,
+      "height": 0.72,
+      "position_locked": true,
+      "click_action": "open_quest:5200000000010026"
+    },
+    {
+      "id": "570000000000001C",
+      "image": "mcc:textures/gui/ultimate/ult_06.png",
+      "x": -5.24,
+      "y": -3.15,
+      "width": 0.72,
+      "height": 0.72,
+      "position_locked": true,
+      "click_action": "open_quest:5200000000020006"
+    },
+    {
+      "id": "570000000000001D",
+      "image": "#345675",
+      "x": -6.22,
+      "y": -2.32,
+      "width": 2.68,
+      "height": 0.5,
+      "position_locked": true,
+      "click_action": "open_quest:520000000003000D",
+      "text_on_image": true,
+      "text_shadow": true,
+      "text_inset": 7,
+      "text_h_align": "middle",
+      "text_v_align": "middle"
+    },
+    {
+      "id": "570000000000001E",
+      "image": "#63BFA5",
+      "x": -4.22,
+      "y": -3.15,
+      "width": 1.08,
+      "height": 0.13,
+      "position_locked": true
+    },
+    {
+      "id": "570000000000001F",
+      "image": "mcc:textures/gui/gongfa/gf_84.png",
+      "x": -2.07,
+      "y": -3.15,
+      "width": 0.72,
+      "height": 0.72,
+      "position_locked": true,
+      "click_action": "open_quest:5200000000010054"
+    },
+    {
+      "id": "5700000000000020",
+      "image": "mcc:textures/gui/ultimate/ult_06.png",
+      "x": -1.24,
+      "y": -3.15,
+      "width": 0.72,
+      "height": 0.72,
+      "position_locked": true,
+      "click_action": "open_quest:5200000000020006"
+    },
+    {
+      "id": "5700000000000021",
+      "image": "#86542A",
+      "x": -2.22,
+      "y": -2.32,
+      "width": 2.68,
+      "height": 0.5,
+      "position_locked": true,
+      "click_action": "open_quest:520000000003000E",
+      "text_on_image": true,
+      "text_shadow": true,
+      "text_inset": 7,
+      "text_h_align": "middle",
+      "text_v_align": "middle"
+    },
+    {
+      "id": "5700000000000022",
+      "image": "mcc:textures/gui/gongfa/gf_19.png",
+      "x": -10.07,
+      "y": 1.01,
+      "width": 0.72,
+      "height": 0.72,
+      "position_locked": true,
+      "click_action": "open_quest:5200000000010013"
+    },
+    {
+      "id": "5700000000000023",
+      "image": "mcc:textures/gui/ultimate/ult_01.png",
+      "x": -9.24,
+      "y": 1.01,
+      "width": 0.72,
+      "height": 0.72,
+      "position_locked": true,
+      "click_action": "open_quest:5200000000020001"
+    },
+    {
+      "id": "5700000000000024",
+      "image": "#275E55",
+      "x": -10.22,
+      "y": 1.84,
+      "width": 2.68,
+      "height": 0.5,
+      "position_locked": true,
+      "click_action": "open_quest:5600000000000066",
+      "text_on_image": true,
+      "text_shadow": true,
+      "text_inset": 7,
+      "text_h_align": "middle",
+      "text_v_align": "middle"
+    },
+    {
+      "id": "5700000000000025",
+      "image": "#63BFA5",
+      "x": -8.54,
+      "y": 1.01,
+      "width": 0.44,
+      "height": 0.13,
+      "position_locked": true
+    },
+    {
+      "id": "5700000000000026",
+      "image": "#63BFA5",
+      "x": -8.22,
+      "y": 1.01,
+      "width": 0.13,
+      "height": 3.93,
+      "position_locked": true
+    },
+    {
+      "id": "5700000000000027",
+      "image": "#63BFA5",
+      "x": -7.9,
+      "y": -0.89,
+      "width": 0.44,
+      "height": 0.13,
+      "position_locked": true
+    },
+    {
+      "id": "5700000000000028",
+      "image": "mcc:textures/gui/gongfa/gf_26.png",
+      "x": -6.07,
+      "y": -0.89,
+      "width": 0.72,
+      "height": 0.72,
+      "position_locked": true,
+      "click_action": "open_quest:520000000001001A"
+    },
+    {
+      "id": "5700000000000029",
+      "image": "mcc:textures/gui/ultimate/ult_01.png",
+      "x": -5.24,
+      "y": -0.89,
+      "width": 0.72,
+      "height": 0.72,
+      "position_locked": true,
+      "click_action": "open_quest:5200000000020001"
+    },
+    {
+      "id": "570000000000002A",
+      "image": "#345675",
+      "x": -6.22,
+      "y": -0.06,
+      "width": 2.68,
+      "height": 0.5,
+      "position_locked": true,
+      "click_action": "open_quest:5600000000000068",
+      "text_on_image": true,
+      "text_shadow": true,
+      "text_inset": 7,
+      "text_h_align": "middle",
+      "text_v_align": "middle"
+    },
+    {
+      "id": "570000000000002B",
+      "image": "#63BFA5",
+      "x": -4.22,
+      "y": -0.89,
+      "width": 1.08,
+      "height": 0.13,
+      "position_locked": true
+    },
+    {
+      "id": "570000000000002C",
+      "image": "mcc:textures/gui/gongfa/gf_28.png",
+      "x": -2.07,
+      "y": -0.89,
+      "width": 0.72,
+      "height": 0.72,
+      "position_locked": true,
+      "click_action": "open_quest:520000000001001C"
+    },
+    {
+      "id": "570000000000002D",
+      "image": "mcc:textures/gui/ultimate/ult_05.png",
+      "x": -1.24,
+      "y": -0.89,
+      "width": 0.72,
+      "height": 0.72,
+      "position_locked": true,
+      "click_action": "open_quest:5200000000020005"
+    },
+    {
+      "id": "570000000000002E",
+      "image": "#86542A",
+      "x": -2.22,
+      "y": -0.06,
+      "width": 2.68,
+      "height": 0.5,
+      "position_locked": true,
+      "click_action": "open_quest:5200000000030005",
+      "text_on_image": true,
+      "text_shadow": true,
+      "text_inset": 7,
+      "text_h_align": "middle",
+      "text_v_align": "middle"
+    },
+    {
+      "id": "570000000000002F",
+      "image": "#63BFA5",
+      "x": -7.9,
+      "y": 1.01,
+      "width": 0.44,
+      "height": 0.13,
+      "position_locked": true
+    },
+    {
+      "id": "5700000000000030",
+      "image": "mcc:textures/gui/gongfa/gf_23.png",
+      "x": -6.07,
+      "y": 1.01,
+      "width": 0.72,
+      "height": 0.72,
+      "position_locked": true,
+      "click_action": "open_quest:5200000000010017"
+    },
+    {
+      "id": "5700000000000031",
+      "image": "mcc:textures/gui/ultimate/ult_02.png",
+      "x": -5.24,
+      "y": 1.01,
+      "width": 0.72,
+      "height": 0.72,
+      "position_locked": true,
+      "click_action": "open_quest:5200000000020002"
+    },
+    {
+      "id": "5700000000000032",
+      "image": "#345675",
+      "x": -6.22,
+      "y": 1.84,
+      "width": 2.68,
+      "height": 0.5,
+      "position_locked": true,
+      "click_action": "open_quest:5200000000030004",
+      "text_on_image": true,
+      "text_shadow": true,
+      "text_inset": 7,
+      "text_h_align": "middle",
+      "text_v_align": "middle"
+    },
+    {
+      "id": "5700000000000033",
+      "image": "#63BFA5",
+      "x": -4.22,
+      "y": 1.01,
+      "width": 1.08,
+      "height": 0.13,
+      "position_locked": true
+    },
+    {
+      "id": "5700000000000034",
+      "image": "mcc:textures/gui/gongfa/gf_36.png",
+      "x": -2.07,
+      "y": 1.01,
+      "width": 0.72,
+      "height": 0.72,
+      "position_locked": true,
+      "click_action": "open_quest:5200000000010024"
+    },
+    {
+      "id": "5700000000000035",
+      "image": "mcc:textures/gui/ultimate/ult_02.png",
+      "x": -1.24,
+      "y": 1.01,
+      "width": 0.72,
+      "height": 0.72,
+      "position_locked": true,
+      "click_action": "open_quest:5200000000020002"
+    },
+    {
+      "id": "5700000000000036",
+      "image": "#86542A",
+      "x": -2.22,
+      "y": 1.84,
+      "width": 2.68,
+      "height": 0.5,
+      "position_locked": true,
+      "click_action": "open_quest:5200000000030001",
+      "text_on_image": true,
+      "text_shadow": true,
+      "text_inset": 7,
+      "text_h_align": "middle",
+      "text_v_align": "middle"
+    },
+    {
+      "id": "5700000000000037",
+      "image": "#63BFA5",
+      "x": -7.9,
+      "y": 2.91,
+      "width": 0.44,
+      "height": 0.13,
+      "position_locked": true
+    },
+    {
+      "id": "5700000000000038",
+      "image": "mcc:textures/gui/gongfa/gf_30.png",
+      "x": -6.07,
+      "y": 2.91,
+      "width": 0.72,
+      "height": 0.72,
+      "position_locked": true,
+      "click_action": "open_quest:520000000001001E"
+    },
+    {
+      "id": "5700000000000039",
+      "image": "mcc:textures/gui/ultimate/ult_02.png",
+      "x": -5.24,
+      "y": 2.91,
+      "width": 0.72,
+      "height": 0.72,
+      "position_locked": true,
+      "click_action": "open_quest:5200000000020002"
+    },
+    {
+      "id": "570000000000003A",
+      "image": "#345675",
+      "x": -6.22,
+      "y": 3.74,
+      "width": 2.68,
+      "height": 0.5,
+      "position_locked": true,
+      "click_action": "open_quest:520000000003000B",
+      "text_on_image": true,
+      "text_shadow": true,
+      "text_inset": 7,
+      "text_h_align": "middle",
+      "text_v_align": "middle"
+    },
+    {
+      "id": "570000000000003B",
+      "image": "#63BFA5",
+      "x": -4.22,
+      "y": 2.91,
+      "width": 1.08,
+      "height": 0.13,
+      "position_locked": true
+    },
+    {
+      "id": "570000000000003C",
+      "image": "mcc:textures/gui/gongfa/gf_31.png",
+      "x": -2.07,
+      "y": 2.91,
+      "width": 0.72,
+      "height": 0.72,
+      "position_locked": true,
+      "click_action": "open_quest:520000000001001F"
+    },
+    {
+      "id": "570000000000003D",
+      "image": "mcc:textures/gui/ultimate/ult_03.png",
+      "x": -1.24,
+      "y": 2.91,
+      "width": 0.72,
+      "height": 0.72,
+      "position_locked": true,
+      "click_action": "open_quest:5200000000020003"
+    },
+    {
+      "id": "570000000000003E",
+      "image": "#86542A",
+      "x": -2.22,
+      "y": 3.74,
+      "width": 2.68,
+      "height": 0.5,
+      "position_locked": true,
+      "click_action": "open_quest:520000000003000C",
+      "text_on_image": true,
+      "text_shadow": true,
+      "text_inset": 7,
+      "text_h_align": "middle",
+      "text_v_align": "middle"
+    },
+    {
+      "id": "570000000000003F",
+      "image": "mcc:textures/gui/gongfa/gf_41.png",
+      "x": -10.07,
+      "y": 6.12,
+      "width": 0.72,
+      "height": 0.72,
+      "position_locked": true,
+      "click_action": "open_quest:5200000000010029"
+    },
+    {
+      "id": "5700000000000040",
+      "image": "mcc:textures/gui/ultimate/ult_04.png",
+      "x": -9.24,
+      "y": 6.12,
+      "width": 0.72,
+      "height": 0.72,
+      "position_locked": true,
+      "click_action": "open_quest:5200000000020004"
+    },
+    {
+      "id": "5700000000000041",
+      "image": "#275E55",
+      "x": -10.22,
+      "y": 6.95,
+      "width": 2.68,
+      "height": 0.5,
+      "position_locked": true,
+      "click_action": "open_quest:5600000000000067",
+      "text_on_image": true,
+      "text_shadow": true,
+      "text_inset": 7,
+      "text_h_align": "middle",
+      "text_v_align": "middle"
+    },
+    {
+      "id": "5700000000000042",
+      "image": "#63BFA5",
+      "x": -8.54,
+      "y": 6.12,
+      "width": 0.44,
+      "height": 0.13,
+      "position_locked": true
+    },
+    {
+      "id": "5700000000000043",
+      "image": "#63BFA5",
+      "x": -8.22,
+      "y": 6.12,
+      "width": 0.13,
+      "height": 2.03,
+      "position_locked": true
+    },
+    {
+      "id": "5700000000000044",
+      "image": "#63BFA5",
+      "x": -7.9,
+      "y": 5.17,
+      "width": 0.44,
+      "height": 0.13,
+      "position_locked": true
+    },
+    {
+      "id": "5700000000000045",
+      "image": "mcc:textures/gui/gongfa/gf_42.png",
+      "x": -6.07,
+      "y": 5.17,
+      "width": 0.72,
+      "height": 0.72,
+      "position_locked": true,
+      "click_action": "open_quest:520000000001002A"
+    },
+    {
+      "id": "5700000000000046",
+      "image": "mcc:textures/gui/ultimate/ult_04.png",
+      "x": -5.24,
+      "y": 5.17,
+      "width": 0.72,
+      "height": 0.72,
+      "position_locked": true,
+      "click_action": "open_quest:5200000000020004"
+    },
+    {
+      "id": "5700000000000047",
+      "image": "#345675",
+      "x": -6.22,
+      "y": 6.0,
+      "width": 2.68,
+      "height": 0.5,
+      "position_locked": true,
+      "click_action": "open_quest:520000000003000F",
+      "text_on_image": true,
+      "text_shadow": true,
+      "text_inset": 7,
+      "text_h_align": "middle",
+      "text_v_align": "middle"
+    },
+    {
+      "id": "5700000000000048",
+      "image": "#63BFA5",
+      "x": -4.22,
+      "y": 5.17,
+      "width": 1.08,
+      "height": 0.13,
+      "position_locked": true
+    },
+    {
+      "id": "5700000000000049",
+      "image": "mcc:textures/gui/gongfa/gf_44.png",
+      "x": -2.07,
+      "y": 5.17,
+      "width": 0.72,
+      "height": 0.72,
+      "position_locked": true,
+      "click_action": "open_quest:520000000001002C"
+    },
+    {
+      "id": "570000000000004A",
+      "image": "mcc:textures/gui/ultimate/ult_04.png",
+      "x": -1.24,
+      "y": 5.17,
+      "width": 0.72,
+      "height": 0.72,
+      "position_locked": true,
+      "click_action": "open_quest:5200000000020004"
+    },
+    {
+      "id": "570000000000004B",
+      "image": "#86542A",
+      "x": -2.22,
+      "y": 6.0,
+      "width": 2.68,
+      "height": 0.5,
+      "position_locked": true,
+      "click_action": "open_quest:5600000000000069",
+      "text_on_image": true,
+      "text_shadow": true,
+      "text_inset": 7,
+      "text_h_align": "middle",
+      "text_v_align": "middle"
+    },
+    {
+      "id": "570000000000004C",
+      "image": "#63BFA5",
+      "x": -7.9,
+      "y": 7.07,
+      "width": 0.44,
+      "height": 0.13,
+      "position_locked": true
+    },
+    {
+      "id": "570000000000004D",
+      "image": "mcc:textures/gui/gongfa/gf_54.png",
+      "x": -6.07,
+      "y": 7.07,
+      "width": 0.72,
+      "height": 0.72,
+      "position_locked": true,
+      "click_action": "open_quest:5200000000010036"
+    },
+    {
+      "id": "570000000000004E",
+      "image": "mcc:textures/gui/ultimate/ult_04.png",
+      "x": -5.24,
+      "y": 7.07,
+      "width": 0.72,
+      "height": 0.72,
+      "position_locked": true,
+      "click_action": "open_quest:5200000000020004"
+    },
+    {
+      "id": "570000000000004F",
+      "image": "#345675",
+      "x": -6.22,
+      "y": 7.9,
+      "width": 2.68,
+      "height": 0.5,
+      "position_locked": true,
+      "click_action": "open_quest:560000000000006A",
+      "text_on_image": true,
+      "text_shadow": true,
+      "text_inset": 7,
+      "text_h_align": "middle",
+      "text_v_align": "middle"
+    },
+    {
+      "id": "5700000000000050",
+      "image": "#63BFA5",
+      "x": -4.22,
+      "y": 7.07,
+      "width": 1.08,
+      "height": 0.13,
+      "position_locked": true
+    },
+    {
+      "id": "5700000000000051",
+      "image": "mcc:textures/gui/gongfa/gf_55.png",
+      "x": -2.07,
+      "y": 7.07,
+      "width": 0.72,
+      "height": 0.72,
+      "position_locked": true,
+      "click_action": "open_quest:5200000000010037"
+    },
+    {
+      "id": "5700000000000052",
+      "image": "mcc:textures/gui/ultimate/ult_05.png",
+      "x": -1.24,
+      "y": 7.07,
+      "width": 0.72,
+      "height": 0.72,
+      "position_locked": true,
+      "click_action": "open_quest:5200000000020005"
+    },
+    {
+      "id": "5700000000000053",
+      "image": "#86542A",
+      "x": -2.22,
+      "y": 7.9,
+      "width": 2.68,
+      "height": 0.5,
+      "position_locked": true,
+      "click_action": "open_quest:5200000000030011",
+      "text_on_image": true,
+      "text_shadow": true,
+      "text_inset": 7,
+      "text_h_align": "middle",
+      "text_v_align": "middle"
+    },
+    {
+      "id": "5700000000000054",
+      "image": "#233B42",
+      "x": 6.22,
+      "y": -8.99,
+      "width": 10.68,
+      "height": 0.67,
+      "position_locked": true,
+      "text_on_image": true,
+      "text_shadow": true,
+      "text_inset": 7,
+      "text_h_align": "middle",
+      "text_v_align": "middle"
+    },
+    {
+      "id": "5700000000000055",
+      "image": "#275E55",
+      "x": 2.22,
+      "y": -8.15,
+      "width": 2.68,
+      "height": 0.54,
+      "position_locked": true,
+      "text_on_image": true,
+      "text_shadow": true,
+      "text_inset": 7,
+      "text_h_align": "middle",
+      "text_v_align": "middle"
+    },
+    {
+      "id": "5700000000000056",
+      "image": "#345675",
+      "x": 6.22,
+      "y": -8.15,
+      "width": 2.68,
+      "height": 0.54,
+      "position_locked": true,
+      "text_on_image": true,
+      "text_shadow": true,
+      "text_inset": 7,
+      "text_h_align": "middle",
+      "text_v_align": "middle"
+    },
+    {
+      "id": "5700000000000057",
+      "image": "#86542A",
+      "x": 10.22,
+      "y": -8.15,
+      "width": 2.68,
+      "height": 0.54,
+      "position_locked": true,
+      "text_on_image": true,
+      "text_shadow": true,
+      "text_inset": 7,
+      "text_h_align": "middle",
+      "text_v_align": "middle"
+    },
+    {
+      "id": "5700000000000058",
+      "image": "mcc:textures/gui/gongfa/gf_58.png",
+      "x": 2.37,
+      "y": -5.05,
+      "width": 0.72,
+      "height": 0.72,
+      "position_locked": true,
+      "click_action": "open_quest:520000000001003A"
+    },
+    {
+      "id": "5700000000000059",
+      "image": "mcc:textures/gui/ultimate/ult_08.png",
+      "x": 3.2,
+      "y": -5.05,
+      "width": 0.72,
+      "height": 0.72,
+      "position_locked": true,
+      "click_action": "open_quest:5200000000020008"
+    },
+    {
+      "id": "570000000000005A",
+      "image": "#275E55",
+      "x": 2.22,
+      "y": -4.22,
+      "width": 2.68,
+      "height": 0.5,
+      "position_locked": true,
+      "click_action": "open_quest:560000000000006B",
+      "text_on_image": true,
+      "text_shadow": true,
+      "text_inset": 7,
+      "text_h_align": "middle",
+      "text_v_align": "middle"
+    },
+    {
+      "id": "570000000000005B",
+      "image": "#B09CDB",
+      "x": 3.9,
+      "y": -5.05,
+      "width": 0.44,
+      "height": 0.13,
+      "position_locked": true
+    },
+    {
+      "id": "570000000000005C",
+      "image": "#B09CDB",
+      "x": 4.22,
+      "y": -5.05,
+      "width": 0.13,
+      "height": 3.93,
+      "position_locked": true
+    },
+    {
+      "id": "570000000000005D",
+      "image": "#B09CDB",
+      "x": 4.54,
+      "y": -6.95,
+      "width": 0.44,
+      "height": 0.13,
+      "position_locked": true
+    },
+    {
+      "id": "570000000000005E",
+      "image": "mcc:textures/gui/gongfa/gf_67.png",
+      "x": 6.37,
+      "y": -6.95,
+      "width": 0.72,
+      "height": 0.72,
+      "position_locked": true,
+      "click_action": "open_quest:5200000000010043"
+    },
+    {
+      "id": "570000000000005F",
+      "image": "mcc:textures/gui/ultimate/ult_10.png",
+      "x": 7.2,
+      "y": -6.95,
+      "width": 0.72,
+      "height": 0.72,
+      "position_locked": true,
+      "click_action": "open_quest:520000000002000A"
+    },
+    {
+      "id": "5700000000000060",
+      "image": "#345675",
+      "x": 6.22,
+      "y": -6.12,
+      "width": 2.68,
+      "height": 0.5,
+      "position_locked": true,
+      "click_action": "open_quest:5200000000030012",
+      "text_on_image": true,
+      "text_shadow": true,
+      "text_inset": 7,
+      "text_h_align": "middle",
+      "text_v_align": "middle"
+    },
+    {
+      "id": "5700000000000061",
+      "image": "#B09CDB",
+      "x": 8.22,
+      "y": -6.95,
+      "width": 1.08,
+      "height": 0.13,
+      "position_locked": true
+    },
+    {
+      "id": "5700000000000062",
+      "image": "mcc:textures/gui/gongfa/gf_69.png",
+      "x": 10.37,
+      "y": -6.95,
+      "width": 0.72,
+      "height": 0.72,
+      "position_locked": true,
+      "click_action": "open_quest:5200000000010045"
+    },
+    {
+      "id": "5700000000000063",
+      "image": "mcc:textures/gui/ultimate/ult_10.png",
+      "x": 11.2,
+      "y": -6.95,
+      "width": 0.72,
+      "height": 0.72,
+      "position_locked": true,
+      "click_action": "open_quest:520000000002000A"
+    },
+    {
+      "id": "5700000000000064",
+      "image": "#86542A",
+      "x": 10.22,
+      "y": -6.12,
+      "width": 2.68,
+      "height": 0.5,
+      "position_locked": true,
+      "click_action": "open_quest:560000000000006C",
+      "text_on_image": true,
+      "text_shadow": true,
+      "text_inset": 7,
+      "text_h_align": "middle",
+      "text_v_align": "middle"
+    },
+    {
+      "id": "5700000000000065",
+      "image": "#B09CDB",
+      "x": 4.54,
+      "y": -5.05,
+      "width": 0.44,
+      "height": 0.13,
+      "position_locked": true
+    },
+    {
+      "id": "5700000000000066",
+      "image": "mcc:textures/gui/gongfa/gf_71.png",
+      "x": 6.37,
+      "y": -5.05,
+      "width": 0.72,
+      "height": 0.72,
+      "position_locked": true,
+      "click_action": "open_quest:5200000000010047"
+    },
+    {
+      "id": "5700000000000067",
+      "image": "mcc:textures/gui/ultimate/ult_08.png",
+      "x": 7.2,
+      "y": -5.05,
+      "width": 0.72,
+      "height": 0.72,
+      "position_locked": true,
+      "click_action": "open_quest:5200000000020008"
+    },
+    {
+      "id": "5700000000000068",
+      "image": "#345675",
+      "x": 6.22,
+      "y": -4.22,
+      "width": 2.68,
+      "height": 0.5,
+      "position_locked": true,
+      "click_action": "open_quest:5200000000030013",
+      "text_on_image": true,
+      "text_shadow": true,
+      "text_inset": 7,
+      "text_h_align": "middle",
+      "text_v_align": "middle"
+    },
+    {
+      "id": "5700000000000069",
+      "image": "#B09CDB",
+      "x": 8.22,
+      "y": -5.05,
+      "width": 1.08,
+      "height": 0.13,
+      "position_locked": true
+    },
+    {
+      "id": "570000000000006A",
+      "image": "mcc:textures/gui/gongfa/gf_78.png",
+      "x": 10.37,
+      "y": -5.05,
+      "width": 0.72,
+      "height": 0.72,
+      "position_locked": true,
+      "click_action": "open_quest:520000000001004E"
+    },
+    {
+      "id": "570000000000006B",
+      "image": "mcc:textures/gui/ultimate/ult_08.png",
+      "x": 11.2,
+      "y": -5.05,
+      "width": 0.72,
+      "height": 0.72,
+      "position_locked": true,
+      "click_action": "open_quest:5200000000020008"
+    },
+    {
+      "id": "570000000000006C",
+      "image": "#86542A",
+      "x": 10.22,
+      "y": -4.22,
+      "width": 2.68,
+      "height": 0.5,
+      "position_locked": true,
+      "click_action": "open_quest:5200000000030015",
+      "text_on_image": true,
+      "text_shadow": true,
+      "text_inset": 7,
+      "text_h_align": "middle",
+      "text_v_align": "middle"
+    },
+    {
+      "id": "570000000000006D",
+      "image": "#B09CDB",
+      "x": 4.54,
+      "y": -3.15,
+      "width": 0.44,
+      "height": 0.13,
+      "position_locked": true
+    },
+    {
+      "id": "570000000000006E",
+      "image": "mcc:textures/gui/gongfa/gf_75.png",
+      "x": 6.37,
+      "y": -3.15,
+      "width": 0.72,
+      "height": 0.72,
+      "position_locked": true,
+      "click_action": "open_quest:520000000001004B"
+    },
+    {
+      "id": "570000000000006F",
+      "image": "mcc:textures/gui/ultimate/ult_07.png",
+      "x": 7.2,
+      "y": -3.15,
+      "width": 0.72,
+      "height": 0.72,
+      "position_locked": true,
+      "click_action": "open_quest:5200000000020007"
+    },
+    {
+      "id": "5700000000000070",
+      "image": "#345675",
+      "x": 6.22,
+      "y": -2.32,
+      "width": 2.68,
+      "height": 0.5,
+      "position_locked": true,
+      "click_action": "open_quest:5200000000030006",
+      "text_on_image": true,
+      "text_shadow": true,
+      "text_inset": 7,
+      "text_h_align": "middle",
+      "text_v_align": "middle"
+    },
+    {
+      "id": "5700000000000071",
+      "image": "#B09CDB",
+      "x": 8.22,
+      "y": -3.15,
+      "width": 1.08,
+      "height": 0.13,
+      "position_locked": true
+    },
+    {
+      "id": "5700000000000072",
+      "image": "mcc:textures/gui/gongfa/gf_76.png",
+      "x": 10.37,
+      "y": -3.15,
+      "width": 0.72,
+      "height": 0.72,
+      "position_locked": true,
+      "click_action": "open_quest:520000000001004C"
+    },
+    {
+      "id": "5700000000000073",
+      "image": "mcc:textures/gui/ultimate/ult_07.png",
+      "x": 11.2,
+      "y": -3.15,
+      "width": 0.72,
+      "height": 0.72,
+      "position_locked": true,
+      "click_action": "open_quest:5200000000020007"
+    },
+    {
+      "id": "5700000000000074",
+      "image": "#86542A",
+      "x": 10.22,
+      "y": -2.32,
+      "width": 2.68,
+      "height": 0.5,
+      "position_locked": true,
+      "click_action": "open_quest:5200000000030014",
+      "text_on_image": true,
+      "text_shadow": true,
+      "text_inset": 7,
+      "text_h_align": "middle",
+      "text_v_align": "middle"
+    },
+    {
+      "id": "5700000000000075",
+      "image": "mcc:textures/gui/gongfa/gf_15.png",
+      "x": 2.37,
+      "y": 1.01,
+      "width": 0.72,
+      "height": 0.72,
+      "position_locked": true,
+      "click_action": "open_quest:520000000001000F"
+    },
+    {
+      "id": "5700000000000076",
+      "image": "mcc:textures/gui/ultimate/ult_03.png",
+      "x": 3.2,
+      "y": 1.01,
+      "width": 0.72,
+      "height": 0.72,
+      "position_locked": true,
+      "click_action": "open_quest:5200000000020003"
+    },
+    {
+      "id": "5700000000000077",
+      "image": "#275E55",
+      "x": 2.22,
+      "y": 1.84,
+      "width": 2.68,
+      "height": 0.5,
+      "position_locked": true,
+      "click_action": "open_quest:560000000000006D",
+      "text_on_image": true,
+      "text_shadow": true,
+      "text_inset": 7,
+      "text_h_align": "middle",
+      "text_v_align": "middle"
+    },
+    {
+      "id": "5700000000000078",
+      "image": "#B09CDB",
+      "x": 3.9,
+      "y": 1.01,
+      "width": 0.44,
+      "height": 0.13,
+      "position_locked": true
+    },
+    {
+      "id": "5700000000000079",
+      "image": "#B09CDB",
+      "x": 4.22,
+      "y": 1.01,
+      "width": 0.13,
+      "height": 3.93,
+      "position_locked": true
+    },
+    {
+      "id": "570000000000007A",
+      "image": "#B09CDB",
+      "x": 4.54,
+      "y": -0.89,
+      "width": 0.44,
+      "height": 0.13,
+      "position_locked": true
+    },
+    {
+      "id": "570000000000007B",
+      "image": "mcc:textures/gui/gongfa/gf_16.png",
+      "x": 6.37,
+      "y": -0.89,
+      "width": 0.72,
+      "height": 0.72,
+      "position_locked": true,
+      "click_action": "open_quest:5200000000010010"
+    },
+    {
+      "id": "570000000000007C",
+      "image": "mcc:textures/gui/ultimate/ult_03.png",
+      "x": 7.2,
+      "y": -0.89,
+      "width": 0.72,
+      "height": 0.72,
+      "position_locked": true,
+      "click_action": "open_quest:5200000000020003"
+    },
+    {
+      "id": "570000000000007D",
+      "image": "#345675",
+      "x": 6.22,
+      "y": -0.06,
+      "width": 2.68,
+      "height": 0.5,
+      "position_locked": true,
+      "click_action": "open_quest:5200000000030008",
+      "text_on_image": true,
+      "text_shadow": true,
+      "text_inset": 7,
+      "text_h_align": "middle",
+      "text_v_align": "middle"
+    },
+    {
+      "id": "570000000000007E",
+      "image": "#B09CDB",
+      "x": 8.22,
+      "y": -0.89,
+      "width": 1.08,
+      "height": 0.13,
+      "position_locked": true
+    },
+    {
+      "id": "570000000000007F",
+      "image": "mcc:textures/gui/gongfa/gf_81.png",
+      "x": 10.37,
+      "y": -0.89,
+      "width": 0.72,
+      "height": 0.72,
+      "position_locked": true,
+      "click_action": "open_quest:5200000000010051"
+    },
+    {
+      "id": "5700000000000080",
+      "image": "mcc:textures/gui/ultimate/ult_10.png",
+      "x": 11.2,
+      "y": -0.89,
+      "width": 0.72,
+      "height": 0.72,
+      "position_locked": true,
+      "click_action": "open_quest:520000000002000A"
+    },
+    {
+      "id": "5700000000000081",
+      "image": "#86542A",
+      "x": 10.22,
+      "y": -0.06,
+      "width": 2.68,
+      "height": 0.5,
+      "position_locked": true,
+      "click_action": "open_quest:5200000000030017",
+      "text_on_image": true,
+      "text_shadow": true,
+      "text_inset": 7,
+      "text_h_align": "middle",
+      "text_v_align": "middle"
+    },
+    {
+      "id": "5700000000000082",
+      "image": "#B09CDB",
+      "x": 4.54,
+      "y": 1.01,
+      "width": 0.44,
+      "height": 0.13,
+      "position_locked": true
+    },
+    {
+      "id": "5700000000000083",
+      "image": "mcc:textures/gui/gongfa/gf_59.png",
+      "x": 6.37,
+      "y": 1.01,
+      "width": 0.72,
+      "height": 0.72,
+      "position_locked": true,
+      "click_action": "open_quest:520000000001003B"
+    },
+    {
+      "id": "5700000000000084",
+      "image": "mcc:textures/gui/ultimate/ult_11.png",
+      "x": 7.2,
+      "y": 1.01,
+      "width": 0.72,
+      "height": 0.72,
+      "position_locked": true,
+      "click_action": "open_quest:520000000002000B"
+    },
+    {
+      "id": "5700000000000085",
+      "image": "#345675",
+      "x": 6.22,
+      "y": 1.84,
+      "width": 2.68,
+      "height": 0.5,
+      "position_locked": true,
+      "click_action": "open_quest:5200000000030016",
+      "text_on_image": true,
+      "text_shadow": true,
+      "text_inset": 7,
+      "text_h_align": "middle",
+      "text_v_align": "middle"
+    },
+    {
+      "id": "5700000000000086",
+      "image": "#B09CDB",
+      "x": 8.22,
+      "y": 1.01,
+      "width": 1.08,
+      "height": 0.13,
+      "position_locked": true
+    },
+    {
+      "id": "5700000000000087",
+      "image": "mcc:textures/gui/gongfa/gf_64.png",
+      "x": 10.37,
+      "y": 1.01,
+      "width": 0.72,
+      "height": 0.72,
+      "position_locked": true,
+      "click_action": "open_quest:5200000000010040"
+    },
+    {
+      "id": "5700000000000088",
+      "image": "mcc:textures/gui/ultimate/ult_10.png",
+      "x": 11.2,
+      "y": 1.01,
+      "width": 0.72,
+      "height": 0.72,
+      "position_locked": true,
+      "click_action": "open_quest:520000000002000A"
+    },
+    {
+      "id": "5700000000000089",
+      "image": "#86542A",
+      "x": 10.22,
+      "y": 1.84,
+      "width": 2.68,
+      "height": 0.5,
+      "position_locked": true,
+      "click_action": "open_quest:5200000000030007",
+      "text_on_image": true,
+      "text_shadow": true,
+      "text_inset": 7,
+      "text_h_align": "middle",
+      "text_v_align": "middle"
+    },
+    {
+      "id": "570000000000008A",
+      "image": "#B09CDB",
+      "x": 4.54,
+      "y": 2.91,
+      "width": 0.44,
+      "height": 0.13,
+      "position_locked": true
+    },
+    {
+      "id": "570000000000008B",
+      "image": "mcc:textures/gui/gongfa/gf_47.png",
+      "x": 6.37,
+      "y": 2.91,
+      "width": 0.72,
+      "height": 0.72,
+      "position_locked": true,
+      "click_action": "open_quest:520000000001002F"
+    },
+    {
+      "id": "570000000000008C",
+      "image": "mcc:textures/gui/ultimate/ult_10.png",
+      "x": 7.2,
+      "y": 2.91,
+      "width": 0.72,
+      "height": 0.72,
+      "position_locked": true,
+      "click_action": "open_quest:520000000002000A"
+    },
+    {
+      "id": "570000000000008D",
+      "image": "#345675",
+      "x": 6.22,
+      "y": 3.74,
+      "width": 2.68,
+      "height": 0.5,
+      "position_locked": true,
+      "click_action": "open_quest:5200000000030010",
+      "text_on_image": true,
+      "text_shadow": true,
+      "text_inset": 7,
+      "text_h_align": "middle",
+      "text_v_align": "middle"
+    },
+    {
+      "id": "570000000000008E",
+      "image": "#B09CDB",
+      "x": 8.22,
+      "y": 2.91,
+      "width": 1.08,
+      "height": 0.13,
+      "position_locked": true
+    },
+    {
+      "id": "570000000000008F",
+      "image": "mcc:textures/gui/gongfa/gf_95.png",
+      "x": 10.37,
+      "y": 2.91,
+      "width": 0.72,
+      "height": 0.72,
+      "position_locked": true,
+      "click_action": "open_quest:520000000001005F"
+    },
+    {
+      "id": "5700000000000090",
+      "image": "mcc:textures/gui/ultimate/ult_12.png",
+      "x": 11.2,
+      "y": 2.91,
+      "width": 0.72,
+      "height": 0.72,
+      "position_locked": true,
+      "click_action": "open_quest:520000000002000C"
+    },
+    {
+      "id": "5700000000000091",
+      "image": "#86542A",
+      "x": 10.22,
+      "y": 3.74,
+      "width": 2.68,
+      "height": 0.5,
+      "position_locked": true,
+      "click_action": "open_quest:520000000003001A",
+      "text_on_image": true,
+      "text_shadow": true,
+      "text_inset": 7,
+      "text_h_align": "middle",
+      "text_v_align": "middle"
+    },
+    {
+      "id": "5700000000000092",
+      "image": "mcc:textures/gui/gongfa/gf_50.png",
+      "x": 2.37,
+      "y": 6.12,
+      "width": 0.72,
+      "height": 0.72,
+      "position_locked": true,
+      "click_action": "open_quest:5200000000010032"
+    },
+    {
+      "id": "5700000000000093",
+      "image": "mcc:textures/gui/ultimate/ult_12.png",
+      "x": 3.2,
+      "y": 6.12,
+      "width": 0.72,
+      "height": 0.72,
+      "position_locked": true,
+      "click_action": "open_quest:520000000002000C"
+    },
+    {
+      "id": "5700000000000094",
+      "image": "#275E55",
+      "x": 2.22,
+      "y": 6.95,
+      "width": 2.68,
+      "height": 0.5,
+      "position_locked": true,
+      "click_action": "open_quest:560000000000006E",
+      "text_on_image": true,
+      "text_shadow": true,
+      "text_inset": 7,
+      "text_h_align": "middle",
+      "text_v_align": "middle"
+    },
+    {
+      "id": "5700000000000095",
+      "image": "#B09CDB",
+      "x": 3.9,
+      "y": 6.12,
+      "width": 0.44,
+      "height": 0.13,
+      "position_locked": true
+    },
+    {
+      "id": "5700000000000096",
+      "image": "#B09CDB",
+      "x": 4.22,
+      "y": 6.12,
+      "width": 0.13,
+      "height": 2.03,
+      "position_locked": true
+    },
+    {
+      "id": "5700000000000097",
+      "image": "#B09CDB",
+      "x": 4.54,
+      "y": 5.17,
+      "width": 0.44,
+      "height": 0.13,
+      "position_locked": true
+    },
+    {
+      "id": "5700000000000098",
+      "image": "mcc:textures/gui/gongfa/gf_51.png",
+      "x": 6.37,
+      "y": 5.17,
+      "width": 0.72,
+      "height": 0.72,
+      "position_locked": true,
+      "click_action": "open_quest:5200000000010033"
+    },
+    {
+      "id": "5700000000000099",
+      "image": "mcc:textures/gui/ultimate/ult_12.png",
+      "x": 7.2,
+      "y": 5.17,
+      "width": 0.72,
+      "height": 0.72,
+      "position_locked": true,
+      "click_action": "open_quest:520000000002000C"
+    },
+    {
+      "id": "570000000000009A",
+      "image": "#345675",
+      "x": 6.22,
+      "y": 6.0,
+      "width": 2.68,
+      "height": 0.5,
+      "position_locked": true,
+      "click_action": "open_quest:5200000000030019",
+      "text_on_image": true,
+      "text_shadow": true,
+      "text_inset": 7,
+      "text_h_align": "middle",
+      "text_v_align": "middle"
+    },
+    {
+      "id": "570000000000009B",
+      "image": "#B09CDB",
+      "x": 8.22,
+      "y": 5.17,
+      "width": 1.08,
+      "height": 0.13,
+      "position_locked": true
+    },
+    {
+      "id": "570000000000009C",
+      "image": "mcc:textures/gui/gongfa/gf_52.png",
+      "x": 10.37,
+      "y": 5.17,
+      "width": 0.72,
+      "height": 0.72,
+      "position_locked": true,
+      "click_action": "open_quest:5200000000010034"
+    },
+    {
+      "id": "570000000000009D",
+      "image": "mcc:textures/gui/ultimate/ult_12.png",
+      "x": 11.2,
+      "y": 5.17,
+      "width": 0.72,
+      "height": 0.72,
+      "position_locked": true,
+      "click_action": "open_quest:520000000002000C"
+    },
+    {
+      "id": "570000000000009E",
+      "image": "#86542A",
+      "x": 10.22,
+      "y": 6.0,
+      "width": 2.68,
+      "height": 0.5,
+      "position_locked": true,
+      "click_action": "open_quest:520000000003001B",
+      "text_on_image": true,
+      "text_shadow": true,
+      "text_inset": 7,
+      "text_h_align": "middle",
+      "text_v_align": "middle"
+    },
+    {
+      "id": "570000000000009F",
+      "image": "#B09CDB",
+      "x": 4.54,
+      "y": 7.07,
+      "width": 0.44,
+      "height": 0.13,
+      "position_locked": true
+    },
+    {
+      "id": "57000000000000A0",
+      "image": "mcc:textures/gui/gongfa/gf_86.png",
+      "x": 6.37,
+      "y": 7.07,
+      "width": 0.72,
+      "height": 0.72,
+      "position_locked": true,
+      "click_action": "open_quest:5200000000010056"
+    },
+    {
+      "id": "57000000000000A1",
+      "image": "mcc:textures/gui/ultimate/ult_09.png",
+      "x": 7.2,
+      "y": 7.07,
+      "width": 0.72,
+      "height": 0.72,
+      "position_locked": true,
+      "click_action": "open_quest:5200000000020009"
+    },
+    {
+      "id": "57000000000000A2",
+      "image": "#345675",
+      "x": 6.22,
+      "y": 7.9,
+      "width": 2.68,
+      "height": 0.5,
+      "position_locked": true,
+      "click_action": "open_quest:560000000000006F",
+      "text_on_image": true,
+      "text_shadow": true,
+      "text_inset": 7,
+      "text_h_align": "middle",
+      "text_v_align": "middle"
+    },
+    {
+      "id": "57000000000000A3",
+      "image": "#B09CDB",
+      "x": 8.22,
+      "y": 7.07,
+      "width": 1.08,
+      "height": 0.13,
+      "position_locked": true
+    },
+    {
+      "id": "57000000000000A4",
+      "image": "mcc:textures/gui/gongfa/gf_90.png",
+      "x": 10.37,
+      "y": 7.07,
+      "width": 0.72,
+      "height": 0.72,
+      "position_locked": true,
+      "click_action": "open_quest:520000000001005A"
+    },
+    {
+      "id": "57000000000000A5",
+      "image": "mcc:textures/gui/ultimate/ult_09.png",
+      "x": 11.2,
+      "y": 7.07,
+      "width": 0.72,
+      "height": 0.72,
+      "position_locked": true,
+      "click_action": "open_quest:5200000000020009"
+    },
+    {
+      "id": "57000000000000A6",
+      "image": "#86542A",
+      "x": 10.22,
+      "y": 7.9,
+      "width": 2.68,
+      "height": 0.5,
+      "position_locked": true,
+      "click_action": "open_quest:5200000000030018",
+      "text_on_image": true,
+      "text_shadow": true,
+      "text_inset": 7,
+      "text_h_align": "middle",
+      "text_v_align": "middle"
+    }
+  ]
+}

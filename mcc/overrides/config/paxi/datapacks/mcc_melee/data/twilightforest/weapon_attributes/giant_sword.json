@@ -1,0 +1,25 @@
+{
+  "parent": "bettercombat:sword",
+  "attributes": {
+    "range_bonus": 0,
+    "attacks": [
+      {
+        "angle": 100,
+        "upswing": 0.5,
+        "swing_sound": {
+          "id": "bettercombat:claymore_swing"
+        }
+      },
+      {
+        "hitbox": "VERTICAL_PLANE",
+        "angle": 70,
+        "upswing": 0.54,
+        "damage_multiplier": 1,
+        "animation": "bettercombat:one_handed_slam",
+        "swing_sound": {
+          "id": "bettercombat:claymore_slam"
+        }
+      }
+    ]
+  }
+}

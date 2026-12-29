@@ -1,0 +1,747 @@
+{
+  "id": "4100000000000006",
+  "filename": "06_network",
+  "order_index": 5,
+  "group": "4400000000000001",
+  "icon": {
+    "id": "ae2:controller"
+  },
+  "default_quest_shape": "circle",
+  "default_quest_size": 1.0,
+  "consume_items": false,
+  "progression_mode": "linear",
+  "quests": [
+    {
+      "id": "4200000000060001",
+      "x": -5.0,
+      "y": -4.0,
+      "icon": {
+        "id": "ae2:charger"
+      },
+      "shape": "hexagon",
+      "size": 1.12,
+      "optional": false,
+      "tasks": [
+        {
+          "id": "4300000600010001",
+          "type": "advancement",
+          "advancement": "ae2:main/charger",
+          "criterion": "",
+          "icon": {
+            "id": "ae2:charger"
+          }
+        },
+        {
+          "id": "4300000600010002",
+          "type": "advancement",
+          "advancement": "ae2:main/compass",
+          "criterion": "",
+          "icon": {
+            "id": "ae2:charger"
+          }
+        }
+      ],
+      "rewards": [
+        {
+          "id": "5B00000006000101",
+          "type": "item",
+          "item": {
+            "id": "minecraft:ladder",
+            "count": 1
+          },
+          "team_reward": true,
+          "auto": "disabled",
+          "exclude_from_claim_all": true,
+          "count": 12
+        }
+      ]
+    },
+    {
+      "id": "4200000000060002",
+      "x": -3.0,
+      "y": -4.0,
+      "icon": {
+        "id": "ae2:engineering_processor_press"
+      },
+      "shape": "hexagon",
+      "size": 1.12,
+      "optional": false,
+      "dependencies": [
+        "4200000000060001"
+      ],
+      "tasks": [
+        {
+          "id": "4300000600020001",
+          "type": "advancement",
+          "advancement": "ae2:main/presses",
+          "criterion": "",
+          "icon": {
+            "id": "ae2:engineering_processor_press"
+          }
+        }
+      ],
+      "rewards": [
+        {
+          "id": "5B00000006000201",
+          "type": "item",
+          "item": {
+            "id": "minecraft:glass",
+            "count": 1
+          },
+          "team_reward": true,
+          "auto": "disabled",
+          "exclude_from_claim_all": true,
+          "count": 8
+        }
+      ]
+    },
+    {
+      "id": "4200000000060003",
+      "x": -1.0,
+      "y": -4.0,
+      "icon": {
+        "id": "ae2:fluix_crystal"
+      },
+      "shape": "hexagon",
+      "size": 1.12,
+      "optional": false,
+      "dependencies": [
+        "4200000000060002"
+      ],
+      "tasks": [
+        {
+          "id": "4300000600030001",
+          "type": "advancement",
+          "advancement": "ae2:main/fluix",
+          "criterion": "",
+          "icon": {
+            "id": "ae2:fluix_crystal"
+          }
+        }
+      ],
+      "rewards": [
+        {
+          "id": "5B00000006000301",
+          "type": "item",
+          "item": {
+            "id": "minecraft:carved_pumpkin",
+            "count": 1
+          },
+          "team_reward": true,
+          "auto": "disabled",
+          "exclude_from_claim_all": true
+        }
+      ]
+    },
+    {
+      "id": "4200000000060004",
+      "x": -5.0,
+      "y": -1.0,
+      "icon": {
+        "id": "minecraft:ender_eye"
+      },
+      "shape": "hexagon",
+      "size": 1.12,
+      "optional": false,
+      "dependencies": [
+        "4200000000040003"
+      ],
+      "tasks": [
+        {
+          "id": "4300000600040001",
+          "type": "advancement",
+          "advancement": "minecraft:story/follow_ender_eye",
+          "criterion": "",
+          "icon": {
+            "id": "minecraft:ender_eye"
+          }
+        },
+        {
+          "id": "4300000600040002",
+          "type": "advancement",
+          "advancement": "minecraft:story/enter_the_end",
+          "criterion": "",
+          "icon": {
+            "id": "minecraft:ender_eye"
+          }
+        }
+      ],
+      "rewards": [
+        {
+          "id": "5B00000006000401",
+          "type": "item",
+          "item": {
+            "id": "minecraft:cobblestone",
+            "count": 1
+          },
+          "team_reward": true,
+          "auto": "disabled",
+          "exclude_from_claim_all": true,
+          "count": 32
+        }
+      ]
+    },
+    {
+      "id": "4200000000060005",
+      "x": -3.0,
+      "y": -1.0,
+      "icon": {
+        "id": "minecraft:dragon_breath"
+      },
+      "shape": "hexagon",
+      "size": 1.12,
+      "optional": false,
+      "dependencies": [
+        "4200000000060004"
+      ],
+      "tasks": [
+        {
+          "id": "4300000600050001",
+          "type": "advancement",
+          "advancement": "harbor_chronicle:dragon_or_gateway",
+          "criterion": "",
+          "icon": {
+            "id": "minecraft:dragon_breath"
+          }
+        }
+      ],
+      "rewards": [
+        {
+          "id": "5B00000006000501",
+          "type": "item",
+          "item": {
+            "id": "minecraft:cooked_beef",
+            "count": 1
+          },
+          "team_reward": true,
+          "auto": "disabled",
+          "exclude_from_claim_all": true,
+          "count": 6
+        }
+      ]
+    },
+    {
+      "id": "4200000000060006",
+      "x": -1.0,
+      "y": -1.0,
+      "icon": {
+        "id": "minecraft:end_stone"
+      },
+      "shape": "hexagon",
+      "size": 1.12,
+      "optional": false,
+      "dependencies": [
+        "4200000000060005"
+      ],
+      "tasks": [
+        {
+          "id": "4300000600060001",
+          "type": "item",
+          "item": {
+            "id": "minecraft:end_stone",
+            "count": 1
+          },
+          "count": 2,
+          "consume_items": false
+        }
+      ],
+      "rewards": [
+        {
+          "id": "5B00000006000601",
+          "type": "item",
+          "item": {
+            "id": "minecraft:charcoal",
+            "count": 1
+          },
+          "team_reward": true,
+          "auto": "disabled",
+          "exclude_from_claim_all": true,
+          "count": 8
+        }
+      ]
+    },
+    {
+      "id": "4200000000060007",
+      "x": 1.0,
+      "y": -2.5,
+      "icon": {
+        "id": "ae2:controller"
+      },
+      "shape": "gear",
+      "size": 1.18,
+      "optional": false,
+      "dependencies": [
+        "4200000000060006",
+        "4200000000060003"
+      ],
+      "tasks": [
+        {
+          "id": "4300000600070001",
+          "type": "advancement",
+          "advancement": "ae2:main/controller",
+          "criterion": "",
+          "icon": {
+            "id": "ae2:controller"
+          }
+        }
+      ],
+      "rewards": [
+        {
+          "id": "5B00000006000701",
+          "type": "item",
+          "item": {
+            "id": "ae2:fluix_glass_cable",
+            "count": 1
+          },
+          "team_reward": true,
+          "auto": "disabled",
+          "exclude_from_claim_all": true,
+          "count": 4
+        }
+      ]
+    },
+    {
+      "id": "4200000000060008",
+      "x": 3.0,
+      "y": -2.5,
+      "icon": {
+        "id": "ae2:crafting_terminal"
+      },
+      "shape": "hexagon",
+      "size": 1.12,
+      "optional": false,
+      "dependencies": [
+        "4200000000060007"
+      ],
+      "tasks": [
+        {
+          "id": "4300000600080001",
+          "type": "advancement",
+          "advancement": "ae2:main/storage_cell",
+          "criterion": "",
+          "icon": {
+            "id": "ae2:crafting_terminal"
+          }
+        },
+        {
+          "id": "4300000600080002",
+          "type": "advancement",
+          "advancement": "ae2:main/crafting_terminal",
+          "criterion": "",
+          "icon": {
+            "id": "ae2:crafting_terminal"
+          }
+        }
+      ],
+      "rewards": [
+        {
+          "id": "5B00000006000801",
+          "type": "item",
+          "item": {
+            "id": "ae2:fluix_smart_cable",
+            "count": 1
+          },
+          "team_reward": true,
+          "auto": "disabled",
+          "exclude_from_claim_all": true,
+          "count": 2
+        }
+      ]
+    },
+    {
+      "id": "4200000000060009",
+      "x": 5.0,
+      "y": -2.5,
+      "icon": {
+        "id": "ae2:pattern_encoding_terminal"
+      },
+      "shape": "diamond",
+      "size": 1.36,
+      "optional": false,
+      "dependencies": [
+        "4200000000060008"
+      ],
+      "tasks": [
+        {
+          "id": "4300000600090001",
+          "type": "advancement",
+          "advancement": "ae2:main/pattern_encoding_terminal",
+          "criterion": "",
+          "icon": {
+            "id": "ae2:pattern_encoding_terminal"
+          }
+        },
+        {
+          "id": "4300000600090002",
+          "type": "advancement",
+          "advancement": "ae2:main/crafting_cpu",
+          "criterion": "",
+          "icon": {
+            "id": "ae2:pattern_encoding_terminal"
+          }
+        }
+      ],
+      "rewards": [
+        {
+          "id": "5B00000006000901",
+          "type": "item",
+          "item": {
+            "id": "ae2:blank_pattern",
+            "count": 1
+          },
+          "team_reward": true,
+          "auto": "disabled",
+          "exclude_from_claim_all": true,
+          "count": 2
+        }
+      ]
+    },
+    {
+      "id": "420000000006000A",
+      "x": 1.0,
+      "y": -0.5,
+      "icon": {
+        "id": "ae2:quantum_ring"
+      },
+      "shape": "circle",
+      "size": 0.93,
+      "optional": true,
+      "dependencies": [
+        "4200000000060007"
+      ],
+      "tasks": [
+        {
+          "id": "43000006000A0001",
+          "type": "advancement",
+          "advancement": "harbor_space_log:ring",
+          "criterion": "",
+          "icon": {
+            "id": "ae2:quantum_ring"
+          }
+        }
+      ]
+    },
+    {
+      "id": "420000000006000B",
+      "x": 3.0,
+      "y": -0.5,
+      "icon": {
+        "id": "ae2:quantum_link"
+      },
+      "shape": "circle",
+      "size": 0.93,
+      "optional": true,
+      "dependencies": [
+        "420000000006000A"
+      ],
+      "tasks": [
+        {
+          "id": "43000006000B0001",
+          "type": "advancement",
+          "advancement": "ae2:main/qnb",
+          "criterion": "",
+          "icon": {
+            "id": "ae2:quantum_link"
+          }
+        },
+        {
+          "id": "43000006000B0002",
+          "type": "item",
+          "item": {
+            "id": "ae2:quantum_entangled_singularity",
+            "count": 1
+          },
+          "count": 1,
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "420000000006000C",
+      "x": 3.0,
+      "y": -4.5,
+      "icon": {
+        "id": "ae2:fluix_smart_cable"
+      },
+      "shape": "circle",
+      "size": 0.93,
+      "optional": true,
+      "dependencies": [
+        "4200000000060008"
+      ],
+      "tasks": [
+        {
+          "id": "43000006000C0001",
+          "type": "advancement",
+          "advancement": "ae2:main/network1",
+          "criterion": "",
+          "icon": {
+            "id": "ae2:fluix_smart_cable"
+          }
+        }
+      ]
+    },
+    {
+      "id": "420000000006000D",
+      "x": 5.0,
+      "y": -4.5,
+      "icon": {
+        "id": "ae2:molecular_assembler"
+      },
+      "shape": "circle",
+      "size": 0.93,
+      "optional": true,
+      "dependencies": [
+        "4200000000060009"
+      ],
+      "tasks": [
+        {
+          "id": "43000006000D0001",
+          "type": "checkmark",
+          "icon": {
+            "id": "ae2:molecular_assembler"
+          }
+        }
+      ]
+    },
+    {
+      "id": "420000000006000E",
+      "x": -5.0,
+      "y": 1.0,
+      "icon": {
+        "id": "minecraft:purpur_block"
+      },
+      "shape": "circle",
+      "size": 0.93,
+      "optional": true,
+      "dependencies": [
+        "4200000000060005"
+      ],
+      "tasks": [
+        {
+          "id": "43000006000E0001",
+          "type": "advancement",
+          "advancement": "minecraft:end/find_end_city",
+          "criterion": "",
+          "icon": {
+            "id": "minecraft:purpur_block"
+          }
+        }
+      ]
+    },
+    {
+      "id": "420000000006000F",
+      "x": -5.0,
+      "y": 3.0,
+      "icon": {
+        "id": "minecraft:elytra"
+      },
+      "shape": "circle",
+      "size": 0.93,
+      "optional": true,
+      "dependencies": [
+        "420000000006000E"
+      ],
+      "tasks": [
+        {
+          "id": "43000006000F0001",
+          "type": "advancement",
+          "advancement": "minecraft:end/elytra",
+          "criterion": "",
+          "icon": {
+            "id": "minecraft:elytra"
+          }
+        }
+      ]
+    },
+    {
+      "id": "4200000000060010",
+      "x": -3.0,
+      "y": 3.0,
+      "icon": {
+        "id": "minecraft:shulker_shell"
+      },
+      "shape": "circle",
+      "size": 0.93,
+      "optional": true,
+      "dependencies": [
+        "420000000006000E"
+      ],
+      "tasks": [
+        {
+          "id": "4300000600100001",
+          "type": "advancement",
+          "advancement": "harbor_space_log:shells",
+          "criterion": "",
+          "icon": {
+            "id": "minecraft:shulker_shell"
+          }
+        },
+        {
+          "id": "4300000600100002",
+          "type": "advancement",
+          "advancement": "harbor_space_log:rod",
+          "criterion": "",
+          "icon": {
+            "id": "minecraft:end_rod"
+          }
+        }
+      ]
+    },
+    {
+      "id": "4200000000060011",
+      "x": -3.0,
+      "y": 5.0,
+      "icon": {
+        "id": "minecraft:shulker_box"
+      },
+      "shape": "circle",
+      "size": 0.93,
+      "optional": true,
+      "dependencies": [
+        "4200000000060010"
+      ],
+      "tasks": [
+        {
+          "id": "4300000600110001",
+          "type": "advancement",
+          "advancement": "harbor_space_log:box",
+          "criterion": "",
+          "icon": {
+            "id": "minecraft:shulker_box"
+          }
+        }
+      ]
+    },
+    {
+      "id": "4200000000060012",
+      "x": -1.0,
+      "y": 1.0,
+      "icon": {
+        "id": "ae2:spatial_pylon"
+      },
+      "shape": "circle",
+      "size": 0.93,
+      "optional": true,
+      "dependencies": [
+        "4200000000060006"
+      ],
+      "tasks": [
+        {
+          "id": "4300000600120001",
+          "type": "advancement",
+          "advancement": "harbor_space_log:pylons",
+          "criterion": "",
+          "icon": {
+            "id": "ae2:spatial_pylon"
+          }
+        },
+        {
+          "id": "4300000600120002",
+          "type": "advancement",
+          "advancement": "harbor_space_log:precision",
+          "criterion": "",
+          "icon": {
+            "id": "create:precision_mechanism"
+          }
+        }
+      ]
+    },
+    {
+      "id": "4200000000060013",
+      "x": 1.0,
+      "y": 3.0,
+      "icon": {
+        "id": "immersive_portals:portal_wand"
+      },
+      "shape": "circle",
+      "size": 0.93,
+      "optional": true,
+      "dependencies": [
+        "420000000006000A",
+        "4200000000060010",
+        "4200000000060012"
+      ],
+      "tasks": [
+        {
+          "id": "4300000600130001",
+          "type": "advancement",
+          "advancement": "harbor_space_log:wand",
+          "criterion": "",
+          "icon": {
+            "id": "immersive_portals:portal_wand"
+          }
+        }
+      ]
+    },
+    {
+      "id": "4200000000060014",
+      "x": 3.0,
+      "y": 3.0,
+      "icon": {
+        "id": "minecraft:compass"
+      },
+      "shape": "circle",
+      "size": 0.93,
+      "optional": true,
+      "dependencies": [
+        "4200000000060013"
+      ],
+      "tasks": [
+        {
+          "id": "4300000600140001",
+          "type": "checkmark",
+          "icon": {
+            "id": "minecraft:compass"
+          }
+        }
+      ]
+    },
+    {
+      "id": "4200000000060015",
+      "x": 5.0,
+      "y": 1.0,
+      "icon": {
+        "id": "minecraft:ender_eye"
+      },
+      "shape": "circle",
+      "size": 0.93,
+      "optional": true,
+      "dependencies": [
+        "4200000000060014"
+      ],
+      "tasks": [
+        {
+          "id": "4300000600150001",
+          "type": "checkmark",
+          "icon": {
+            "id": "minecraft:ender_eye"
+          }
+        }
+      ]
+    },
+    {
+      "id": "4200000000060016",
+      "x": 5.0,
+      "y": 5.0,
+      "icon": {
+        "id": "minecraft:ender_chest"
+      },
+      "shape": "circle",
+      "size": 0.93,
+      "optional": true,
+      "dependencies": [
+        "4200000000060014"
+      ],
+      "tasks": [
+        {
+          "id": "4300000600160001",
+          "type": "checkmark",
+          "icon": {
+            "id": "minecraft:ender_chest"
+          }
+        }
+      ]
+    }
+  ]
+}

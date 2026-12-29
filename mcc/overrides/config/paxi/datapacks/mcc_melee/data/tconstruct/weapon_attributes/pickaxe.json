@@ -1,0 +1,12 @@
+{
+  "parent": "bettercombat:pickaxe",
+  "attributes": {
+    "attacks": [
+      {
+        "hitbox": "FORWARD_BOX",
+        "angle": 60,
+        "upswing": 0.4
+      }
+    ]
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "criteria": {
+    "timetable": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "create:schedule"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "timetable"
+    ]
+  ]
+}

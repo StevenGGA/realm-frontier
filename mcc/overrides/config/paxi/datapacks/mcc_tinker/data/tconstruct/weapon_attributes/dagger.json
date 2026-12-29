@@ -1,0 +1,17 @@
+{
+  "parent": "bettercombat:dagger",
+  "attributes": {
+    "attacks": [
+      {
+        "angle": 80,
+        "upswing": 0.32,
+        "damage_multiplier": 1
+      },
+      {
+        "angle": 80,
+        "upswing": 0.32,
+        "damage_multiplier": 1
+      }
+    ]
+  }
+}

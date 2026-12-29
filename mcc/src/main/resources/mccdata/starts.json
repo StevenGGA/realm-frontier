@@ -1,0 +1,64 @@
+[
+  {
+    "id": "mcc:start_01",
+    "name": "林场木工",
+    "items": [
+      {"item": "minecraft:iron_axe", "count": 1, "customName": "老树的年轮", "lore": "父亲砍倒过的树，比你见过的还多。", "enchantments": {"minecraft:efficiency": 1}},
+      {"item": "minecraft:shears", "count": 1},
+      {"item": "minecraft:leather_chestplate", "count": 1, "dye": "brown"}
+    ]
+  },
+  {
+    "id": "mcc:start_02",
+    "name": "农庄子弟",
+    "items": [
+      {"item": "minecraft:iron_hoe", "count": 1, "customName": "丰收之约", "lore": "春天埋下的种子，终将在秋天得到回应。", "enchantments": {"minecraft:fortune": 1}},
+      {"item": "minecraft:water_bucket", "count": 1},
+      {"item": "minecraft:leather_helmet", "count": 1, "dye": "yellow"}
+    ]
+  },
+  {
+    "id": "mcc:start_03",
+    "name": "锻造学徒",
+    "items": [
+      {"item": "minecraft:iron_pickaxe", "count": 1, "customName": "师傅的旧镐", "lore": "「等你能亲手打造更好的，再把它还给我。」", "enchantments": {"minecraft:unbreaking": 1}},
+      {"item": "minecraft:iron_sword", "count": 1},
+      {"item": "tconstruct:travelers_chestplate", "count": 1}
+    ]
+  },
+  {
+    "id": "mcc:start_04",
+    "name": "机厂学徒",
+    "items": [
+      {"item": "create:wrench", "count": 1, "customName": "第七号扳手", "lore": "工厂倒闭了，齿轮却仍在转动。"},
+      {"item": "minecraft:spyglass", "count": 1},
+      {"item": "create:goggles", "count": 1}
+    ]
+  },
+  {
+    "id": "mcc:start_05",
+    "name": "学院抄书人",
+    "items": [
+      {"item": "irons_spellbooks:copper_spell_book", "count": 1, "customName": "未完成的毕业论文", "lore": "导师在最后一页写下了一个问号。", "preloadedSpell": {"id": "irons_spellbooks:magic_missile", "level": 1}, "verification": "预装组件及禁法需实测"},
+      {"item": "irons_spellbooks:wandering_magician_helmet", "count": 1}
+    ]
+  },
+  {
+    "id": "mcc:start_06",
+    "name": "港口渔民",
+    "items": [
+      {"item": "minecraft:fishing_rod", "count": 1, "customName": "老船长的馈赠", "lore": "海的尽头，还有另一片海。", "enchantments": {"minecraft:luck_of_the_sea": 1}},
+      {"item": "minecraft:oak_boat", "count": 1},
+      {"item": "minecolonies:pirate_cap", "count": 1, "enchantments": {"minecraft:respiration": 1}, "verification": "05.2 附魔适用清单未列海盗帽，预装与生效待实测"}
+    ]
+  },
+  {
+    "id": "mcc:start_07",
+    "name": "荒野旅人",
+    "items": [
+      {"item": "minecraft:bow", "count": 1, "customName": "归途", "lore": "你已经很久没有回家了。", "enchantments": {"minecraft:power": 1}, "verification": "力量 I 暂定"},
+      {"item": "minecraft:arrow", "count": 24},
+      {"item": "minecraft:leather_boots", "count": 1, "enchantments": {"minecraft:feather_falling": 2}}
+    ]
+  }
+]

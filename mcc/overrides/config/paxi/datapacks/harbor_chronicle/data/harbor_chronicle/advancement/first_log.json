@@ -1,0 +1,19 @@
+{
+  "criteria": {
+    "first_log": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#minecraft:logs"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "first_log"
+    ]
+  ]
+}

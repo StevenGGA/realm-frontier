@@ -1,0 +1,17 @@
+{
+  "Combat Roll": "战斗翻滚",
+  "combat_roll.mod_name": "战斗翻滚",
+  "keybinds.combat_roll.roll": "战斗翻滚",
+  "attribute.name.combat_roll.distance": "翻滚距离",
+  "attribute.name.combat_roll.count": "额外翻滚次数",
+  "attribute.name.combat_roll.recharge": "翻滚充能速度",
+  "gui.combat_roll.config_menu": "战斗翻滚设置",
+  "gui.combat_roll.hud": "调整翻滚指示箭头的位置",
+  "text.autoconfig.combat_roll.title": "战斗翻滚",
+  "text.autoconfig.combat_roll.option.client.showWhenFull": "充能已满时显示箭头",
+  "text.autoconfig.combat_roll.option.client.showKeybinding": "在界面上显示翻滚按键",
+  "text.autoconfig.combat_roll.option.client.keybindingLabelPosition": "按键提示位置",
+  "text.autoconfig.combat_roll.option.client.playCooldownSound": "充能完成时播放提示音",
+  "text.autoconfig.combat_roll.option.client.playCooldownFlash": "充能完成时闪烁箭头",
+  "text.autoconfig.combat_roll.option.client.playRollSound": "播放翻滚音效"
+}

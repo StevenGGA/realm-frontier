@@ -1,0 +1,5 @@
+Modified structure data for Create: Structures Arise 176.49.50 by SmartStreamLabs.
+Source: https://www.curseforge.com/minecraft/mc-mods/create-structures-arise/files/9232207
+License: https://github.com/SmartStreamLabs/Create--Structures-Arise/blob/main/LICENSE
+The MIT license is included in LICENSE.
+Changes in Harbor Lab 04: convert invalid legacy air stacks to empty compounds, removing one air-only optional second trade cost. No other template data is changed.

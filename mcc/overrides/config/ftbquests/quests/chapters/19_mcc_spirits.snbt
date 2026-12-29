@@ -1,0 +1,1605 @@
+{
+  "id": "5100000000000005",
+  "filename": "19_mcc_spirits",
+  "order_index": 18,
+  "group": "5400000000000001",
+  "icon": {
+    "id": "ftbquests:custom_icon",
+    "count": 1,
+    "components": {
+      "ftbquests:icon": "mcc:textures/gui/gongfa/gf_84.png"
+    }
+  },
+  "default_quest_shape": "circle",
+  "default_quest_size": 1.0,
+  "consume_items": false,
+  "disable_toast": true,
+  "progression_mode": "linear",
+  "quests": [
+    {
+      "id": "520000000001004F",
+      "x": -9.2,
+      "y": -7.56,
+      "icon": {
+        "id": "ftbquests:custom_icon",
+        "count": 1,
+        "components": {
+          "ftbquests:icon": "mcc:textures/gui/gongfa/gf_79.png"
+        }
+      },
+      "shape": "circle",
+      "size": 1.1,
+      "optional": true,
+      "disable_toast": true,
+      "tasks": [
+        {
+          "id": "580000000001004F",
+          "type": "custom",
+          "icon": {
+            "id": "ftbquests:custom_icon",
+            "count": 1,
+            "components": {
+              "ftbquests:icon": "mcc:textures/gui/gongfa/gf_79.png"
+            }
+          }
+        }
+      ],
+      "rewards": [
+        {
+          "id": "590000000001004F",
+          "type": "custom",
+          "icon": {
+            "id": "ftbquests:custom_icon",
+            "count": 1,
+            "components": {
+              "ftbquests:icon": "mcc:textures/gui/gongfa/gf_79.png"
+            }
+          },
+          "team_reward": false,
+          "auto": "disabled",
+          "exclude_from_claim_all": true
+        }
+      ],
+      "hide_until_deps_visible": false,
+      "hide_until_deps_complete": false,
+      "hide_text_until_complete": false,
+      "hide_details_until_startable": false
+    },
+    {
+      "id": "5200000000010050",
+      "x": -4.6,
+      "y": -7.56,
+      "icon": {
+        "id": "ftbquests:custom_icon",
+        "count": 1,
+        "components": {
+          "ftbquests:icon": "mcc:textures/gui/gongfa/gf_80.png"
+        }
+      },
+      "shape": "circle",
+      "size": 1.1,
+      "optional": true,
+      "disable_toast": true,
+      "tasks": [
+        {
+          "id": "5800000000010050",
+          "type": "custom",
+          "icon": {
+            "id": "ftbquests:custom_icon",
+            "count": 1,
+            "components": {
+              "ftbquests:icon": "mcc:textures/gui/gongfa/gf_80.png"
+            }
+          }
+        }
+      ],
+      "rewards": [
+        {
+          "id": "5900000000010050",
+          "type": "custom",
+          "icon": {
+            "id": "ftbquests:custom_icon",
+            "count": 1,
+            "components": {
+              "ftbquests:icon": "mcc:textures/gui/gongfa/gf_80.png"
+            }
+          },
+          "team_reward": false,
+          "auto": "disabled",
+          "exclude_from_claim_all": true
+        }
+      ],
+      "hide_until_deps_visible": false,
+      "hide_until_deps_complete": false,
+      "hide_text_until_complete": false,
+      "hide_details_until_startable": false,
+      "dependencies": [
+        "520000000001004F"
+      ]
+    },
+    {
+      "id": "5200000000010056",
+      "x": -4.6,
+      "y": -1.08,
+      "icon": {
+        "id": "ftbquests:custom_icon",
+        "count": 1,
+        "components": {
+          "ftbquests:icon": "mcc:textures/gui/gongfa/gf_86.png"
+        }
+      },
+      "shape": "circle",
+      "size": 1.1,
+      "optional": true,
+      "disable_toast": true,
+      "tasks": [
+        {
+          "id": "5800000000010056",
+          "type": "custom",
+          "icon": {
+            "id": "ftbquests:custom_icon",
+            "count": 1,
+            "components": {
+              "ftbquests:icon": "mcc:textures/gui/gongfa/gf_86.png"
+            }
+          }
+        }
+      ],
+      "rewards": [
+        {
+          "id": "5900000000010056",
+          "type": "custom",
+          "icon": {
+            "id": "ftbquests:custom_icon",
+            "count": 1,
+            "components": {
+              "ftbquests:icon": "mcc:textures/gui/gongfa/gf_86.png"
+            }
+          },
+          "team_reward": false,
+          "auto": "disabled",
+          "exclude_from_claim_all": true
+        }
+      ],
+      "hide_until_deps_visible": false,
+      "hide_until_deps_complete": false,
+      "hide_text_until_complete": false,
+      "hide_details_until_startable": false
+    },
+    {
+      "id": "520000000001005E",
+      "x": -4.6,
+      "y": 7.56,
+      "icon": {
+        "id": "ftbquests:custom_icon",
+        "count": 1,
+        "components": {
+          "ftbquests:icon": "mcc:textures/gui/gongfa/gf_94.png"
+        }
+      },
+      "shape": "circle",
+      "size": 1.1,
+      "optional": true,
+      "disable_toast": true,
+      "tasks": [
+        {
+          "id": "580000000001005E",
+          "type": "custom",
+          "icon": {
+            "id": "ftbquests:custom_icon",
+            "count": 1,
+            "components": {
+              "ftbquests:icon": "mcc:textures/gui/gongfa/gf_94.png"
+            }
+          }
+        }
+      ],
+      "rewards": [
+        {
+          "id": "590000000001005E",
+          "type": "custom",
+          "icon": {
+            "id": "ftbquests:custom_icon",
+            "count": 1,
+            "components": {
+              "ftbquests:icon": "mcc:textures/gui/gongfa/gf_94.png"
+            }
+          },
+          "team_reward": false,
+          "auto": "disabled",
+          "exclude_from_claim_all": true
+        }
+      ],
+      "hide_until_deps_visible": false,
+      "hide_until_deps_complete": false,
+      "hide_text_until_complete": false,
+      "hide_details_until_startable": false
+    },
+    {
+      "id": "5200000000010051",
+      "x": 0.0,
+      "y": -7.56,
+      "icon": {
+        "id": "ftbquests:custom_icon",
+        "count": 1,
+        "components": {
+          "ftbquests:icon": "mcc:textures/gui/gongfa/gf_81.png"
+        }
+      },
+      "shape": "circle",
+      "size": 1.1,
+      "optional": true,
+      "disable_toast": true,
+      "tasks": [
+        {
+          "id": "5800000000010051",
+          "type": "custom",
+          "icon": {
+            "id": "ftbquests:custom_icon",
+            "count": 1,
+            "components": {
+              "ftbquests:icon": "mcc:textures/gui/gongfa/gf_81.png"
+            }
+          }
+        }
+      ],
+      "rewards": [
+        {
+          "id": "5900000000010051",
+          "type": "custom",
+          "icon": {
+            "id": "ftbquests:custom_icon",
+            "count": 1,
+            "components": {
+              "ftbquests:icon": "mcc:textures/gui/gongfa/gf_81.png"
+            }
+          },
+          "team_reward": false,
+          "auto": "disabled",
+          "exclude_from_claim_all": true
+        }
+      ],
+      "hide_until_deps_visible": false,
+      "hide_until_deps_complete": false,
+      "hide_text_until_complete": false,
+      "hide_details_until_startable": false,
+      "dependencies": [
+        "5200000000010050"
+      ]
+    },
+    {
+      "id": "5200000000010057",
+      "x": 0.0,
+      "y": -1.08,
+      "icon": {
+        "id": "ftbquests:custom_icon",
+        "count": 1,
+        "components": {
+          "ftbquests:icon": "mcc:textures/gui/gongfa/gf_87.png"
+        }
+      },
+      "shape": "circle",
+      "size": 1.1,
+      "optional": true,
+      "disable_toast": true,
+      "tasks": [
+        {
+          "id": "5800000000010057",
+          "type": "custom",
+          "icon": {
+            "id": "ftbquests:custom_icon",
+            "count": 1,
+            "components": {
+              "ftbquests:icon": "mcc:textures/gui/gongfa/gf_87.png"
+            }
+          }
+        }
+      ],
+      "rewards": [
+        {
+          "id": "5900000000010057",
+          "type": "custom",
+          "icon": {
+            "id": "ftbquests:custom_icon",
+            "count": 1,
+            "components": {
+              "ftbquests:icon": "mcc:textures/gui/gongfa/gf_87.png"
+            }
+          },
+          "team_reward": false,
+          "auto": "disabled",
+          "exclude_from_claim_all": true
+        }
+      ],
+      "hide_until_deps_visible": false,
+      "hide_until_deps_complete": false,
+      "hide_text_until_complete": false,
+      "hide_details_until_startable": false,
+      "dependencies": [
+        "5200000000010056"
+      ]
+    },
+    {
+      "id": "520000000001005A",
+      "x": 0.0,
+      "y": 1.08,
+      "icon": {
+        "id": "ftbquests:custom_icon",
+        "count": 1,
+        "components": {
+          "ftbquests:icon": "mcc:textures/gui/gongfa/gf_90.png"
+        }
+      },
+      "shape": "circle",
+      "size": 1.1,
+      "optional": true,
+      "disable_toast": true,
+      "tasks": [
+        {
+          "id": "580000000001005A",
+          "type": "custom",
+          "icon": {
+            "id": "ftbquests:custom_icon",
+            "count": 1,
+            "components": {
+              "ftbquests:icon": "mcc:textures/gui/gongfa/gf_90.png"
+            }
+          }
+        }
+      ],
+      "rewards": [
+        {
+          "id": "590000000001005A",
+          "type": "custom",
+          "icon": {
+            "id": "ftbquests:custom_icon",
+            "count": 1,
+            "components": {
+              "ftbquests:icon": "mcc:textures/gui/gongfa/gf_90.png"
+            }
+          },
+          "team_reward": false,
+          "auto": "disabled",
+          "exclude_from_claim_all": true
+        }
+      ],
+      "hide_until_deps_visible": false,
+      "hide_until_deps_complete": false,
+      "hide_text_until_complete": false,
+      "hide_details_until_startable": false,
+      "dependencies": [
+        "5200000000010056"
+      ],
+      "dep_control_pts": {
+        "5200000000010056": [
+          -1.06,
+          -0.53,
+          -2.44,
+          1.63
+        ]
+      }
+    },
+    {
+      "id": "520000000001005F",
+      "x": 0.0,
+      "y": 5.4,
+      "icon": {
+        "id": "ftbquests:custom_icon",
+        "count": 1,
+        "components": {
+          "ftbquests:icon": "mcc:textures/gui/gongfa/gf_95.png"
+        }
+      },
+      "shape": "circle",
+      "size": 1.1,
+      "optional": true,
+      "disable_toast": true,
+      "tasks": [
+        {
+          "id": "580000000001005F",
+          "type": "custom",
+          "icon": {
+            "id": "ftbquests:custom_icon",
+            "count": 1,
+            "components": {
+              "ftbquests:icon": "mcc:textures/gui/gongfa/gf_95.png"
+            }
+          }
+        }
+      ],
+      "rewards": [
+        {
+          "id": "590000000001005F",
+          "type": "custom",
+          "icon": {
+            "id": "ftbquests:custom_icon",
+            "count": 1,
+            "components": {
+              "ftbquests:icon": "mcc:textures/gui/gongfa/gf_95.png"
+            }
+          },
+          "team_reward": false,
+          "auto": "disabled",
+          "exclude_from_claim_all": true
+        }
+      ],
+      "hide_until_deps_visible": false,
+      "hide_until_deps_complete": false,
+      "hide_text_until_complete": false,
+      "hide_details_until_startable": false,
+      "dependencies": [
+        "520000000001005E",
+        "520000000001002F"
+      ],
+      "dependency_requirement": "one_completed",
+      "dep_control_pts": {
+        "520000000001005E": [
+          -1.06,
+          8.11,
+          -2.44,
+          5.95
+        ]
+      }
+    },
+    {
+      "id": "5200000000010052",
+      "x": 4.6,
+      "y": -7.56,
+      "icon": {
+        "id": "ftbquests:custom_icon",
+        "count": 1,
+        "components": {
+          "ftbquests:icon": "mcc:textures/gui/gongfa/gf_82.png"
+        }
+      },
+      "shape": "circle",
+      "size": 1.1,
+      "optional": true,
+      "disable_toast": true,
+      "tasks": [
+        {
+          "id": "5800000000010052",
+          "type": "custom",
+          "icon": {
+            "id": "ftbquests:custom_icon",
+            "count": 1,
+            "components": {
+              "ftbquests:icon": "mcc:textures/gui/gongfa/gf_82.png"
+            }
+          }
+        }
+      ],
+      "rewards": [
+        {
+          "id": "5900000000010052",
+          "type": "custom",
+          "icon": {
+            "id": "ftbquests:custom_icon",
+            "count": 1,
+            "components": {
+              "ftbquests:icon": "mcc:textures/gui/gongfa/gf_82.png"
+            }
+          },
+          "team_reward": false,
+          "auto": "disabled",
+          "exclude_from_claim_all": true
+        }
+      ],
+      "hide_until_deps_visible": false,
+      "hide_until_deps_complete": false,
+      "hide_text_until_complete": false,
+      "hide_details_until_startable": false,
+      "dependencies": [
+        "5200000000010051"
+      ]
+    },
+    {
+      "id": "5200000000010054",
+      "x": 4.6,
+      "y": -5.4,
+      "icon": {
+        "id": "ftbquests:custom_icon",
+        "count": 1,
+        "components": {
+          "ftbquests:icon": "mcc:textures/gui/gongfa/gf_84.png"
+        }
+      },
+      "shape": "circle",
+      "size": 1.1,
+      "optional": true,
+      "disable_toast": true,
+      "tasks": [
+        {
+          "id": "5800000000010054",
+          "type": "custom",
+          "icon": {
+            "id": "ftbquests:custom_icon",
+            "count": 1,
+            "components": {
+              "ftbquests:icon": "mcc:textures/gui/gongfa/gf_84.png"
+            }
+          }
+        }
+      ],
+      "rewards": [
+        {
+          "id": "5900000000010054",
+          "type": "custom",
+          "icon": {
+            "id": "ftbquests:custom_icon",
+            "count": 1,
+            "components": {
+              "ftbquests:icon": "mcc:textures/gui/gongfa/gf_84.png"
+            }
+          },
+          "team_reward": false,
+          "auto": "disabled",
+          "exclude_from_claim_all": true
+        }
+      ],
+      "hide_until_deps_visible": false,
+      "hide_until_deps_complete": false,
+      "hide_text_until_complete": false,
+      "hide_details_until_startable": false,
+      "dependencies": [
+        "520000000001004F"
+      ],
+      "dep_control_pts": {
+        "520000000001004F": [
+          -5.522,
+          -7.01,
+          -10.26,
+          -4.418
+        ]
+      }
+    },
+    {
+      "id": "5200000000010058",
+      "x": 4.6,
+      "y": -3.24,
+      "icon": {
+        "id": "ftbquests:custom_icon",
+        "count": 1,
+        "components": {
+          "ftbquests:icon": "mcc:textures/gui/gongfa/gf_88.png"
+        }
+      },
+      "shape": "circle",
+      "size": 1.1,
+      "optional": true,
+      "disable_toast": true,
+      "tasks": [
+        {
+          "id": "5800000000010058",
+          "type": "custom",
+          "icon": {
+            "id": "ftbquests:custom_icon",
+            "count": 1,
+            "components": {
+              "ftbquests:icon": "mcc:textures/gui/gongfa/gf_88.png"
+            }
+          }
+        }
+      ],
+      "rewards": [
+        {
+          "id": "5900000000010058",
+          "type": "custom",
+          "icon": {
+            "id": "ftbquests:custom_icon",
+            "count": 1,
+            "components": {
+              "ftbquests:icon": "mcc:textures/gui/gongfa/gf_88.png"
+            }
+          },
+          "team_reward": false,
+          "auto": "disabled",
+          "exclude_from_claim_all": true
+        }
+      ],
+      "hide_until_deps_visible": false,
+      "hide_until_deps_complete": false,
+      "hide_text_until_complete": false,
+      "hide_details_until_startable": false,
+      "dependencies": [
+        "5200000000010057",
+        "5200000000010033"
+      ],
+      "dependency_requirement": "one_completed",
+      "dep_control_pts": {
+        "5200000000010057": [
+          3.54,
+          -0.53,
+          2.16,
+          -2.69
+        ]
+      }
+    },
+    {
+      "id": "520000000001005B",
+      "x": 4.6,
+      "y": 3.24,
+      "icon": {
+        "id": "ftbquests:custom_icon",
+        "count": 1,
+        "components": {
+          "ftbquests:icon": "mcc:textures/gui/gongfa/gf_91.png"
+        }
+      },
+      "shape": "circle",
+      "size": 1.1,
+      "optional": true,
+      "disable_toast": true,
+      "tasks": [
+        {
+          "id": "580000000001005B",
+          "type": "custom",
+          "icon": {
+            "id": "ftbquests:custom_icon",
+            "count": 1,
+            "components": {
+              "ftbquests:icon": "mcc:textures/gui/gongfa/gf_91.png"
+            }
+          }
+        }
+      ],
+      "rewards": [
+        {
+          "id": "590000000001005B",
+          "type": "custom",
+          "icon": {
+            "id": "ftbquests:custom_icon",
+            "count": 1,
+            "components": {
+              "ftbquests:icon": "mcc:textures/gui/gongfa/gf_91.png"
+            }
+          },
+          "team_reward": false,
+          "auto": "disabled",
+          "exclude_from_claim_all": true
+        }
+      ],
+      "hide_until_deps_visible": false,
+      "hide_until_deps_complete": false,
+      "hide_text_until_complete": false,
+      "hide_details_until_startable": false,
+      "dependencies": [
+        "520000000001005A"
+      ],
+      "dep_control_pts": {
+        "520000000001005A": [
+          3.54,
+          1.63,
+          2.16,
+          3.79
+        ]
+      }
+    },
+    {
+      "id": "520000000001005C",
+      "x": 4.6,
+      "y": 1.08,
+      "icon": {
+        "id": "ftbquests:custom_icon",
+        "count": 1,
+        "components": {
+          "ftbquests:icon": "mcc:textures/gui/gongfa/gf_92.png"
+        }
+      },
+      "shape": "circle",
+      "size": 1.1,
+      "optional": true,
+      "disable_toast": true,
+      "tasks": [
+        {
+          "id": "580000000001005C",
+          "type": "custom",
+          "icon": {
+            "id": "ftbquests:custom_icon",
+            "count": 1,
+            "components": {
+              "ftbquests:icon": "mcc:textures/gui/gongfa/gf_92.png"
+            }
+          }
+        }
+      ],
+      "rewards": [
+        {
+          "id": "590000000001005C",
+          "type": "custom",
+          "icon": {
+            "id": "ftbquests:custom_icon",
+            "count": 1,
+            "components": {
+              "ftbquests:icon": "mcc:textures/gui/gongfa/gf_92.png"
+            }
+          },
+          "team_reward": false,
+          "auto": "disabled",
+          "exclude_from_claim_all": true
+        }
+      ],
+      "hide_until_deps_visible": false,
+      "hide_until_deps_complete": false,
+      "hide_text_until_complete": false,
+      "hide_details_until_startable": false,
+      "dependencies": [
+        "520000000001005A"
+      ]
+    },
+    {
+      "id": "5200000000010060",
+      "x": 4.6,
+      "y": 5.4,
+      "icon": {
+        "id": "ftbquests:custom_icon",
+        "count": 1,
+        "components": {
+          "ftbquests:icon": "mcc:textures/gui/gongfa/gf_96.png"
+        }
+      },
+      "shape": "circle",
+      "size": 1.1,
+      "optional": true,
+      "disable_toast": true,
+      "tasks": [
+        {
+          "id": "5800000000010060",
+          "type": "custom",
+          "icon": {
+            "id": "ftbquests:custom_icon",
+            "count": 1,
+            "components": {
+              "ftbquests:icon": "mcc:textures/gui/gongfa/gf_96.png"
+            }
+          }
+        }
+      ],
+      "rewards": [
+        {
+          "id": "5900000000010060",
+          "type": "custom",
+          "icon": {
+            "id": "ftbquests:custom_icon",
+            "count": 1,
+            "components": {
+              "ftbquests:icon": "mcc:textures/gui/gongfa/gf_96.png"
+            }
+          },
+          "team_reward": false,
+          "auto": "disabled",
+          "exclude_from_claim_all": true
+        }
+      ],
+      "hide_until_deps_visible": false,
+      "hide_until_deps_complete": false,
+      "hide_text_until_complete": false,
+      "hide_details_until_startable": false,
+      "dependencies": [
+        "520000000001005F"
+      ]
+    },
+    {
+      "id": "5200000000010062",
+      "x": 4.6,
+      "y": 7.56,
+      "icon": {
+        "id": "ftbquests:custom_icon",
+        "count": 1,
+        "components": {
+          "ftbquests:icon": "mcc:textures/gui/gongfa/gf_98.png"
+        }
+      },
+      "shape": "circle",
+      "size": 1.1,
+      "optional": true,
+      "disable_toast": true,
+      "tasks": [
+        {
+          "id": "5800000000010062",
+          "type": "custom",
+          "icon": {
+            "id": "ftbquests:custom_icon",
+            "count": 1,
+            "components": {
+              "ftbquests:icon": "mcc:textures/gui/gongfa/gf_98.png"
+            }
+          }
+        }
+      ],
+      "rewards": [
+        {
+          "id": "5900000000010062",
+          "type": "custom",
+          "icon": {
+            "id": "ftbquests:custom_icon",
+            "count": 1,
+            "components": {
+              "ftbquests:icon": "mcc:textures/gui/gongfa/gf_98.png"
+            }
+          },
+          "team_reward": false,
+          "auto": "disabled",
+          "exclude_from_claim_all": true
+        }
+      ],
+      "hide_until_deps_visible": false,
+      "hide_until_deps_complete": false,
+      "hide_text_until_complete": false,
+      "hide_details_until_startable": false,
+      "dependencies": [
+        "520000000001005E"
+      ]
+    },
+    {
+      "id": "5200000000010053",
+      "x": 9.2,
+      "y": -7.56,
+      "icon": {
+        "id": "ftbquests:custom_icon",
+        "count": 1,
+        "components": {
+          "ftbquests:icon": "mcc:textures/gui/gongfa/gf_83.png"
+        }
+      },
+      "shape": "circle",
+      "size": 1.1,
+      "optional": true,
+      "disable_toast": true,
+      "tasks": [
+        {
+          "id": "5800000000010053",
+          "type": "custom",
+          "icon": {
+            "id": "ftbquests:custom_icon",
+            "count": 1,
+            "components": {
+              "ftbquests:icon": "mcc:textures/gui/gongfa/gf_83.png"
+            }
+          }
+        }
+      ],
+      "rewards": [
+        {
+          "id": "5900000000010053",
+          "type": "custom",
+          "icon": {
+            "id": "ftbquests:custom_icon",
+            "count": 1,
+            "components": {
+              "ftbquests:icon": "mcc:textures/gui/gongfa/gf_83.png"
+            }
+          },
+          "team_reward": false,
+          "auto": "disabled",
+          "exclude_from_claim_all": true
+        }
+      ],
+      "hide_until_deps_visible": false,
+      "hide_until_deps_complete": false,
+      "hide_text_until_complete": false,
+      "hide_details_until_startable": false,
+      "dependencies": [
+        "5200000000010052"
+      ]
+    },
+    {
+      "id": "5200000000010055",
+      "x": 9.2,
+      "y": -5.4,
+      "icon": {
+        "id": "ftbquests:custom_icon",
+        "count": 1,
+        "components": {
+          "ftbquests:icon": "mcc:textures/gui/gongfa/gf_85.png"
+        }
+      },
+      "shape": "circle",
+      "size": 1.1,
+      "optional": true,
+      "disable_toast": true,
+      "tasks": [
+        {
+          "id": "5800000000010055",
+          "type": "custom",
+          "icon": {
+            "id": "ftbquests:custom_icon",
+            "count": 1,
+            "components": {
+              "ftbquests:icon": "mcc:textures/gui/gongfa/gf_85.png"
+            }
+          }
+        }
+      ],
+      "rewards": [
+        {
+          "id": "5900000000010055",
+          "type": "custom",
+          "icon": {
+            "id": "ftbquests:custom_icon",
+            "count": 1,
+            "components": {
+              "ftbquests:icon": "mcc:textures/gui/gongfa/gf_85.png"
+            }
+          },
+          "team_reward": false,
+          "auto": "disabled",
+          "exclude_from_claim_all": true
+        }
+      ],
+      "hide_until_deps_visible": false,
+      "hide_until_deps_complete": false,
+      "hide_text_until_complete": false,
+      "hide_details_until_startable": false,
+      "dependencies": [
+        "5200000000010054"
+      ]
+    },
+    {
+      "id": "5200000000010059",
+      "x": 9.2,
+      "y": -3.24,
+      "icon": {
+        "id": "ftbquests:custom_icon",
+        "count": 1,
+        "components": {
+          "ftbquests:icon": "mcc:textures/gui/gongfa/gf_89.png"
+        }
+      },
+      "shape": "circle",
+      "size": 1.1,
+      "optional": true,
+      "disable_toast": true,
+      "tasks": [
+        {
+          "id": "5800000000010059",
+          "type": "custom",
+          "icon": {
+            "id": "ftbquests:custom_icon",
+            "count": 1,
+            "components": {
+              "ftbquests:icon": "mcc:textures/gui/gongfa/gf_89.png"
+            }
+          }
+        }
+      ],
+      "rewards": [
+        {
+          "id": "5900000000010059",
+          "type": "custom",
+          "icon": {
+            "id": "ftbquests:custom_icon",
+            "count": 1,
+            "components": {
+              "ftbquests:icon": "mcc:textures/gui/gongfa/gf_89.png"
+            }
+          },
+          "team_reward": false,
+          "auto": "disabled",
+          "exclude_from_claim_all": true
+        }
+      ],
+      "hide_until_deps_visible": false,
+      "hide_until_deps_complete": false,
+      "hide_text_until_complete": false,
+      "hide_details_until_startable": false,
+      "dependencies": [
+        "5200000000010058"
+      ]
+    },
+    {
+      "id": "520000000001005D",
+      "x": 9.2,
+      "y": 1.08,
+      "icon": {
+        "id": "ftbquests:custom_icon",
+        "count": 1,
+        "components": {
+          "ftbquests:icon": "mcc:textures/gui/gongfa/gf_93.png"
+        }
+      },
+      "shape": "circle",
+      "size": 1.1,
+      "optional": true,
+      "disable_toast": true,
+      "tasks": [
+        {
+          "id": "580000000001005D",
+          "type": "custom",
+          "icon": {
+            "id": "ftbquests:custom_icon",
+            "count": 1,
+            "components": {
+              "ftbquests:icon": "mcc:textures/gui/gongfa/gf_93.png"
+            }
+          }
+        }
+      ],
+      "rewards": [
+        {
+          "id": "590000000001005D",
+          "type": "custom",
+          "icon": {
+            "id": "ftbquests:custom_icon",
+            "count": 1,
+            "components": {
+              "ftbquests:icon": "mcc:textures/gui/gongfa/gf_93.png"
+            }
+          },
+          "team_reward": false,
+          "auto": "disabled",
+          "exclude_from_claim_all": true
+        }
+      ],
+      "hide_until_deps_visible": false,
+      "hide_until_deps_complete": false,
+      "hide_text_until_complete": false,
+      "hide_details_until_startable": false
+    },
+    {
+      "id": "5200000000010061",
+      "x": 9.2,
+      "y": 5.4,
+      "icon": {
+        "id": "ftbquests:custom_icon",
+        "count": 1,
+        "components": {
+          "ftbquests:icon": "mcc:textures/gui/gongfa/gf_97.png"
+        }
+      },
+      "shape": "circle",
+      "size": 1.1,
+      "optional": true,
+      "disable_toast": true,
+      "tasks": [
+        {
+          "id": "5800000000010061",
+          "type": "custom",
+          "icon": {
+            "id": "ftbquests:custom_icon",
+            "count": 1,
+            "components": {
+              "ftbquests:icon": "mcc:textures/gui/gongfa/gf_97.png"
+            }
+          }
+        }
+      ],
+      "rewards": [
+        {
+          "id": "5900000000010061",
+          "type": "custom",
+          "icon": {
+            "id": "ftbquests:custom_icon",
+            "count": 1,
+            "components": {
+              "ftbquests:icon": "mcc:textures/gui/gongfa/gf_97.png"
+            }
+          },
+          "team_reward": false,
+          "auto": "disabled",
+          "exclude_from_claim_all": true
+        }
+      ],
+      "hide_until_deps_visible": false,
+      "hide_until_deps_complete": false,
+      "hide_text_until_complete": false,
+      "hide_details_until_startable": false,
+      "dependencies": [
+        "5200000000010060"
+      ]
+    },
+    {
+      "id": "5200000000010063",
+      "x": 9.2,
+      "y": 7.56,
+      "icon": {
+        "id": "ftbquests:custom_icon",
+        "count": 1,
+        "components": {
+          "ftbquests:icon": "mcc:textures/gui/gongfa/gf_99.png"
+        }
+      },
+      "shape": "circle",
+      "size": 1.1,
+      "optional": true,
+      "disable_toast": true,
+      "tasks": [
+        {
+          "id": "5800000000010063",
+          "type": "custom",
+          "icon": {
+            "id": "ftbquests:custom_icon",
+            "count": 1,
+            "components": {
+              "ftbquests:icon": "mcc:textures/gui/gongfa/gf_99.png"
+            }
+          }
+        }
+      ],
+      "rewards": [
+        {
+          "id": "5900000000010063",
+          "type": "custom",
+          "icon": {
+            "id": "ftbquests:custom_icon",
+            "count": 1,
+            "components": {
+              "ftbquests:icon": "mcc:textures/gui/gongfa/gf_99.png"
+            }
+          },
+          "team_reward": false,
+          "auto": "disabled",
+          "exclude_from_claim_all": true
+        }
+      ],
+      "hide_until_deps_visible": false,
+      "hide_until_deps_complete": false,
+      "hide_text_until_complete": false,
+      "hide_details_until_startable": false,
+      "dependencies": [
+        "5200000000010062"
+      ]
+    }
+  ],
+  "images": [
+    {
+      "id": "5300000000050001",
+      "image": "#183338",
+      "x": 0.0,
+      "y": -9.57,
+      "width": 14.0,
+      "height": 0.66,
+      "text_on_image": true,
+      "text_shadow": true,
+      "text_inset": 8,
+      "text_h_align": "middle",
+      "text_v_align": "middle",
+      "position_locked": true
+    },
+    {
+      "id": "5300000000050002",
+      "image": "#445468",
+      "x": -9.2,
+      "y": -8.69,
+      "width": 3.0,
+      "height": 0.62,
+      "text_on_image": true,
+      "text_shadow": true,
+      "text_inset": 8,
+      "text_h_align": "middle",
+      "text_v_align": "middle",
+      "position_locked": true
+    },
+    {
+      "id": "5300000000050003",
+      "image": "#296751",
+      "x": -4.6,
+      "y": -8.69,
+      "width": 3.0,
+      "height": 0.62,
+      "text_on_image": true,
+      "text_shadow": true,
+      "text_inset": 8,
+      "text_h_align": "middle",
+      "text_v_align": "middle",
+      "position_locked": true
+    },
+    {
+      "id": "5300000000050004",
+      "image": "#345B86",
+      "x": 0.0,
+      "y": -8.69,
+      "width": 3.0,
+      "height": 0.62,
+      "text_on_image": true,
+      "text_shadow": true,
+      "text_inset": 8,
+      "text_h_align": "middle",
+      "text_v_align": "middle",
+      "position_locked": true
+    },
+    {
+      "id": "5300000000050005",
+      "image": "#644C82",
+      "x": 4.6,
+      "y": -8.69,
+      "width": 3.0,
+      "height": 0.62,
+      "text_on_image": true,
+      "text_shadow": true,
+      "text_inset": 8,
+      "text_h_align": "middle",
+      "text_v_align": "middle",
+      "position_locked": true
+    },
+    {
+      "id": "5300000000050006",
+      "image": "#8C5C29",
+      "x": 9.2,
+      "y": -8.69,
+      "width": 3.0,
+      "height": 0.62,
+      "text_on_image": true,
+      "text_shadow": true,
+      "text_inset": 8,
+      "text_h_align": "middle",
+      "text_v_align": "middle",
+      "position_locked": true
+    },
+    {
+      "id": "53000000000500B3",
+      "image": "#445468",
+      "x": -9.2,
+      "y": -6.545,
+      "width": 2.82,
+      "height": 0.78,
+      "text_on_image": true,
+      "text_shadow": true,
+      "text_inset": 5,
+      "text_h_align": "middle",
+      "text_v_align": "middle",
+      "position_locked": true,
+      "click_action": "open_quest:520000000001004F"
+    },
+    {
+      "id": "53000000000500B4",
+      "image": "#296751",
+      "x": -4.6,
+      "y": -6.545,
+      "width": 2.82,
+      "height": 0.78,
+      "text_on_image": true,
+      "text_shadow": true,
+      "text_inset": 5,
+      "text_h_align": "middle",
+      "text_v_align": "middle",
+      "position_locked": true,
+      "click_action": "open_quest:5200000000010050"
+    },
+    {
+      "id": "53000000000500BA",
+      "image": "#296751",
+      "x": -4.6,
+      "y": -0.065,
+      "width": 2.82,
+      "height": 0.78,
+      "text_on_image": true,
+      "text_shadow": true,
+      "text_inset": 5,
+      "text_h_align": "middle",
+      "text_v_align": "middle",
+      "position_locked": true,
+      "click_action": "open_quest:5200000000010056"
+    },
+    {
+      "id": "53000000000500C2",
+      "image": "#296751",
+      "x": -4.6,
+      "y": 8.575,
+      "width": 2.82,
+      "height": 0.78,
+      "text_on_image": true,
+      "text_shadow": true,
+      "text_inset": 5,
+      "text_h_align": "middle",
+      "text_v_align": "middle",
+      "position_locked": true,
+      "click_action": "open_quest:520000000001005E"
+    },
+    {
+      "id": "53000000000500B5",
+      "image": "#345B86",
+      "x": 0.0,
+      "y": -6.545,
+      "width": 2.82,
+      "height": 0.78,
+      "text_on_image": true,
+      "text_shadow": true,
+      "text_inset": 5,
+      "text_h_align": "middle",
+      "text_v_align": "middle",
+      "position_locked": true,
+      "click_action": "open_quest:5200000000010051"
+    },
+    {
+      "id": "53000000000500BB",
+      "image": "#345B86",
+      "x": 0.0,
+      "y": -0.065,
+      "width": 2.82,
+      "height": 0.78,
+      "text_on_image": true,
+      "text_shadow": true,
+      "text_inset": 5,
+      "text_h_align": "middle",
+      "text_v_align": "middle",
+      "position_locked": true,
+      "click_action": "open_quest:5200000000010057"
+    },
+    {
+      "id": "53000000000500BE",
+      "image": "#345B86",
+      "x": 0.0,
+      "y": 2.095,
+      "width": 2.82,
+      "height": 0.78,
+      "text_on_image": true,
+      "text_shadow": true,
+      "text_inset": 5,
+      "text_h_align": "middle",
+      "text_v_align": "middle",
+      "position_locked": true,
+      "click_action": "open_quest:520000000001005A"
+    },
+    {
+      "id": "53000000000500C3",
+      "image": "#345B86",
+      "x": 0.0,
+      "y": 6.415,
+      "width": 2.82,
+      "height": 0.78,
+      "text_on_image": true,
+      "text_shadow": true,
+      "text_inset": 5,
+      "text_h_align": "middle",
+      "text_v_align": "middle",
+      "position_locked": true,
+      "click_action": "open_quest:520000000001005F"
+    },
+    {
+      "id": "53000000000500B6",
+      "image": "#644C82",
+      "x": 4.6,
+      "y": -6.545,
+      "width": 2.82,
+      "height": 0.78,
+      "text_on_image": true,
+      "text_shadow": true,
+      "text_inset": 5,
+      "text_h_align": "middle",
+      "text_v_align": "middle",
+      "position_locked": true,
+      "click_action": "open_quest:5200000000010052"
+    },
+    {
+      "id": "53000000000500B8",
+      "image": "#644C82",
+      "x": 4.6,
+      "y": -4.385,
+      "width": 2.82,
+      "height": 0.78,
+      "text_on_image": true,
+      "text_shadow": true,
+      "text_inset": 5,
+      "text_h_align": "middle",
+      "text_v_align": "middle",
+      "position_locked": true,
+      "click_action": "open_quest:5200000000010054"
+    },
+    {
+      "id": "53000000000500BC",
+      "image": "#644C82",
+      "x": 4.6,
+      "y": -2.225,
+      "width": 2.82,
+      "height": 0.78,
+      "text_on_image": true,
+      "text_shadow": true,
+      "text_inset": 5,
+      "text_h_align": "middle",
+      "text_v_align": "middle",
+      "position_locked": true,
+      "click_action": "open_quest:5200000000010058"
+    },
+    {
+      "id": "53000000000500BF",
+      "image": "#644C82",
+      "x": 4.6,
+      "y": 4.255,
+      "width": 2.82,
+      "height": 0.78,
+      "text_on_image": true,
+      "text_shadow": true,
+      "text_inset": 5,
+      "text_h_align": "middle",
+      "text_v_align": "middle",
+      "position_locked": true,
+      "click_action": "open_quest:520000000001005B"
+    },
+    {
+      "id": "53000000000500C0",
+      "image": "#644C82",
+      "x": 4.6,
+      "y": 2.095,
+      "width": 2.82,
+      "height": 0.78,
+      "text_on_image": true,
+      "text_shadow": true,
+      "text_inset": 5,
+      "text_h_align": "middle",
+      "text_v_align": "middle",
+      "position_locked": true,
+      "click_action": "open_quest:520000000001005C"
+    },
+    {
+      "id": "53000000000500C4",
+      "image": "#644C82",
+      "x": 4.6,
+      "y": 6.415,
+      "width": 2.82,
+      "height": 0.78,
+      "text_on_image": true,
+      "text_shadow": true,
+      "text_inset": 5,
+      "text_h_align": "middle",
+      "text_v_align": "middle",
+      "position_locked": true,
+      "click_action": "open_quest:5200000000010060"
+    },
+    {
+      "id": "53000000000500C6",
+      "image": "#644C82",
+      "x": 4.6,
+      "y": 8.575,
+      "width": 2.82,
+      "height": 0.78,
+      "text_on_image": true,
+      "text_shadow": true,
+      "text_inset": 5,
+      "text_h_align": "middle",
+      "text_v_align": "middle",
+      "position_locked": true,
+      "click_action": "open_quest:5200000000010062"
+    },
+    {
+      "id": "53000000000500B7",
+      "image": "#8C5C29",
+      "x": 9.2,
+      "y": -6.545,
+      "width": 2.82,
+      "height": 0.78,
+      "text_on_image": true,
+      "text_shadow": true,
+      "text_inset": 5,
+      "text_h_align": "middle",
+      "text_v_align": "middle",
+      "position_locked": true,
+      "click_action": "open_quest:5200000000010053"
+    },
+    {
+      "id": "53000000000500B9",
+      "image": "#8C5C29",
+      "x": 9.2,
+      "y": -4.385,
+      "width": 2.82,
+      "height": 0.78,
+      "text_on_image": true,
+      "text_shadow": true,
+      "text_inset": 5,
+      "text_h_align": "middle",
+      "text_v_align": "middle",
+      "position_locked": true,
+      "click_action": "open_quest:5200000000010055"
+    },
+    {
+      "id": "53000000000500BD",
+      "image": "#8C5C29",
+      "x": 9.2,
+      "y": -2.225,
+      "width": 2.82,
+      "height": 0.78,
+      "text_on_image": true,
+      "text_shadow": true,
+      "text_inset": 5,
+      "text_h_align": "middle",
+      "text_v_align": "middle",
+      "position_locked": true,
+      "click_action": "open_quest:5200000000010059"
+    },
+    {
+      "id": "53000000000500C1",
+      "image": "#8C5C29",
+      "x": 9.2,
+      "y": 2.095,
+      "width": 2.82,
+      "height": 0.78,
+      "text_on_image": true,
+      "text_shadow": true,
+      "text_inset": 5,
+      "text_h_align": "middle",
+      "text_v_align": "middle",
+      "position_locked": true,
+      "click_action": "open_quest:520000000001005D"
+    },
+    {
+      "id": "53000000000500C5",
+      "image": "#8C5C29",
+      "x": 9.2,
+      "y": 6.415,
+      "width": 2.82,
+      "height": 0.78,
+      "text_on_image": true,
+      "text_shadow": true,
+      "text_inset": 5,
+      "text_h_align": "middle",
+      "text_v_align": "middle",
+      "position_locked": true,
+      "click_action": "open_quest:5200000000010061"
+    },
+    {
+      "id": "53000000000500C7",
+      "image": "#8C5C29",
+      "x": 9.2,
+      "y": 8.575,
+      "width": 2.82,
+      "height": 0.78,
+      "text_on_image": true,
+      "text_shadow": true,
+      "text_inset": 5,
+      "text_h_align": "middle",
+      "text_v_align": "middle",
+      "position_locked": true,
+      "click_action": "open_quest:5200000000010063"
+    },
+    {
+      "id": "53000000000500FB",
+      "image": "#25545A",
+      "x": -4.6,
+      "y": -2.39,
+      "width": 2.65,
+      "height": 0.5,
+      "text_on_image": true,
+      "text_shadow": true,
+      "text_inset": 5,
+      "text_h_align": "middle",
+      "text_v_align": "middle",
+      "position_locked": true
+    },
+    {
+      "id": "53000000000500F7",
+      "image": "#25545A",
+      "x": -4.6,
+      "y": 6.25,
+      "width": 2.65,
+      "height": 0.5,
+      "text_on_image": true,
+      "text_shadow": true,
+      "text_inset": 5,
+      "text_h_align": "middle",
+      "text_v_align": "middle",
+      "position_locked": true
+    },
+    {
+      "id": "530000000005012C",
+      "image": "#79562F",
+      "x": 6.9,
+      "y": 1.08,
+      "width": 3.15,
+      "height": 0.5,
+      "text_on_image": true,
+      "text_shadow": true,
+      "text_inset": 5,
+      "text_h_align": "middle",
+      "text_v_align": "middle",
+      "position_locked": true
+    }
+  ],
+  "quest_links": [
+    {
+      "id": "5500000000050033",
+      "linked_quest": "5200000000010033",
+      "x": -4.6,
+      "y": -3.24,
+      "shape": "diamond",
+      "size": 0.92
+    },
+    {
+      "id": "550000000005002F",
+      "linked_quest": "520000000001002F",
+      "x": -4.6,
+      "y": 5.4,
+      "shape": "diamond",
+      "size": 0.92
+    }
+  ]
+}

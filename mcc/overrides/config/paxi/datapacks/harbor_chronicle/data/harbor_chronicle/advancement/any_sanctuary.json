@@ -1,0 +1,30 @@
+{
+  "criteria": {
+    "any_sanctuary": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structures": [
+                  "nova_structures:creeping_crypt",
+                  "nova_structures:illager_manor",
+                  "nova_structures:lone_citadel",
+                  "nova_structures:ruin_town"
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "any_sanctuary"
+    ]
+  ]
+}

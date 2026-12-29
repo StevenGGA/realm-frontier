@@ -1,0 +1,452 @@
+{
+  "id": "4100000000000005",
+  "filename": "05_railway",
+  "order_index": 4,
+  "group": "4400000000000001",
+  "icon": {
+    "id": "create:track_station"
+  },
+  "default_quest_shape": "circle",
+  "default_quest_size": 1.0,
+  "consume_items": false,
+  "progression_mode": "linear",
+  "quests": [
+    {
+      "id": "4200000000050001",
+      "x": -5.0,
+      "y": 0.0,
+      "icon": {
+        "id": "create:railway_casing"
+      },
+      "shape": "hexagon",
+      "size": 1.12,
+      "optional": false,
+      "dependencies": [
+        "4200000000040007"
+      ],
+      "tasks": [
+        {
+          "id": "4300000500010001",
+          "type": "advancement",
+          "advancement": "create:train_casing_00",
+          "criterion": "",
+          "icon": {
+            "id": "create:railway_casing"
+          }
+        }
+      ],
+      "rewards": [
+        {
+          "id": "5B00000005000101",
+          "type": "item",
+          "item": {
+            "id": "minecraft:stone_brick_stairs",
+            "count": 1
+          },
+          "team_reward": true,
+          "auto": "disabled",
+          "exclude_from_claim_all": true,
+          "count": 12
+        }
+      ]
+    },
+    {
+      "id": "4200000000050002",
+      "x": -3.0,
+      "y": -1.5,
+      "icon": {
+        "id": "create:track"
+      },
+      "shape": "hexagon",
+      "size": 1.12,
+      "optional": false,
+      "dependencies": [
+        "4200000000050001"
+      ],
+      "tasks": [
+        {
+          "id": "4300000500020001",
+          "type": "advancement",
+          "advancement": "create:track_0",
+          "criterion": "",
+          "icon": {
+            "id": "create:track"
+          }
+        }
+      ],
+      "rewards": [
+        {
+          "id": "5B00000005000201",
+          "type": "item",
+          "item": {
+            "id": "minecraft:yellow_concrete",
+            "count": 1
+          },
+          "team_reward": true,
+          "auto": "disabled",
+          "exclude_from_claim_all": true,
+          "count": 12
+        }
+      ]
+    },
+    {
+      "id": "4200000000050003",
+      "x": -3.0,
+      "y": 1.5,
+      "icon": {
+        "id": "create:track_station"
+      },
+      "shape": "hexagon",
+      "size": 1.12,
+      "optional": false,
+      "dependencies": [
+        "4200000000050001"
+      ],
+      "tasks": [
+        {
+          "id": "4300000500030001",
+          "type": "item",
+          "item": {
+            "id": "create:track_station",
+            "count": 1
+          },
+          "count": 2,
+          "consume_items": false
+        }
+      ],
+      "rewards": [
+        {
+          "id": "5B00000005000301",
+          "type": "item",
+          "item": {
+            "id": "minecraft:lantern",
+            "count": 1
+          },
+          "team_reward": true,
+          "auto": "disabled",
+          "exclude_from_claim_all": true,
+          "count": 6
+        }
+      ]
+    },
+    {
+      "id": "4200000000050004",
+      "x": -1.0,
+      "y": 0.0,
+      "icon": {
+        "id": "create:controls"
+      },
+      "shape": "hexagon",
+      "size": 1.12,
+      "optional": false,
+      "dependencies": [
+        "4200000000050002",
+        "4200000000050003"
+      ],
+      "tasks": [
+        {
+          "id": "4300000500040001",
+          "type": "advancement",
+          "advancement": "create:train",
+          "criterion": "",
+          "icon": {
+            "id": "create:controls"
+          }
+        }
+      ],
+      "rewards": [
+        {
+          "id": "5B00000005000401",
+          "type": "item",
+          "item": {
+            "id": "minecraft:barrel",
+            "count": 1
+          },
+          "team_reward": true,
+          "auto": "disabled",
+          "exclude_from_claim_all": true,
+          "count": 4
+        }
+      ]
+    },
+    {
+      "id": "4200000000050005",
+      "x": 1.0,
+      "y": -1.5,
+      "icon": {
+        "id": "create:schedule"
+      },
+      "shape": "hexagon",
+      "size": 1.12,
+      "optional": false,
+      "dependencies": [
+        "4200000000050004"
+      ],
+      "tasks": [
+        {
+          "id": "4300000500050001",
+          "type": "advancement",
+          "advancement": "harbor_chronicle:timetable",
+          "criterion": "",
+          "icon": {
+            "id": "create:schedule"
+          }
+        }
+      ],
+      "rewards": [
+        {
+          "id": "5B00000005000501",
+          "type": "item",
+          "item": {
+            "id": "minecraft:oak_sign",
+            "count": 1
+          },
+          "team_reward": true,
+          "auto": "disabled",
+          "exclude_from_claim_all": true,
+          "count": 4
+        }
+      ]
+    },
+    {
+      "id": "4200000000050006",
+      "x": 1.0,
+      "y": 1.5,
+      "icon": {
+        "id": "create:portable_storage_interface"
+      },
+      "shape": "hexagon",
+      "size": 1.12,
+      "optional": false,
+      "dependencies": [
+        "4200000000050004"
+      ],
+      "tasks": [
+        {
+          "id": "4300000500060001",
+          "type": "advancement",
+          "advancement": "create:portable_storage_interface",
+          "criterion": "",
+          "icon": {
+            "id": "create:portable_storage_interface"
+          }
+        }
+      ],
+      "rewards": [
+        {
+          "id": "5B00000005000601",
+          "type": "item",
+          "item": {
+            "id": "create:andesite_funnel",
+            "count": 1
+          },
+          "team_reward": true,
+          "auto": "disabled",
+          "exclude_from_claim_all": true,
+          "count": 2
+        }
+      ]
+    },
+    {
+      "id": "4200000000050007",
+      "x": 3.0,
+      "y": -1.5,
+      "icon": {
+        "id": "create:controls"
+      },
+      "shape": "hexagon",
+      "size": 1.12,
+      "optional": false,
+      "dependencies": [
+        "4200000000050005"
+      ],
+      "tasks": [
+        {
+          "id": "4300000500070001",
+          "type": "advancement",
+          "advancement": "create:conductor",
+          "criterion": "",
+          "icon": {
+            "id": "create:controls"
+          }
+        }
+      ],
+      "rewards": [
+        {
+          "id": "5B00000005000701",
+          "type": "item",
+          "item": {
+            "id": "create:filter",
+            "count": 1
+          },
+          "team_reward": true,
+          "auto": "disabled",
+          "exclude_from_claim_all": true
+        }
+      ]
+    },
+    {
+      "id": "4200000000050008",
+      "x": 3.0,
+      "y": 1.5,
+      "icon": {
+        "id": "create_power_loader:brass_chunk_loader"
+      },
+      "shape": "hexagon",
+      "size": 1.12,
+      "optional": false,
+      "dependencies": [
+        "4200000000050006"
+      ],
+      "tasks": [
+        {
+          "id": "4300000500080001",
+          "type": "advancement",
+          "advancement": "harbor_chronicle:brass_loader",
+          "criterion": "",
+          "icon": {
+            "id": "create_power_loader:brass_chunk_loader"
+          }
+        }
+      ],
+      "rewards": [
+        {
+          "id": "5B00000005000801",
+          "type": "item",
+          "item": {
+            "id": "minecraft:glass",
+            "count": 1
+          },
+          "team_reward": true,
+          "auto": "disabled",
+          "exclude_from_claim_all": true,
+          "count": 12
+        }
+      ]
+    },
+    {
+      "id": "4200000000050009",
+      "x": 5.0,
+      "y": 0.0,
+      "icon": {
+        "id": "create:track_station"
+      },
+      "shape": "hexagon",
+      "size": 1.12,
+      "optional": false,
+      "dependencies": [
+        "4200000000050007",
+        "4200000000050008"
+      ],
+      "tasks": [
+        {
+          "id": "4300000500090001",
+          "type": "dimension",
+          "dimension": "minecraft:the_nether",
+          "icon": {
+            "id": "create:track_station"
+          }
+        },
+        {
+          "id": "4300000500090002",
+          "type": "observation",
+          "observation_type": "block",
+          "observe_type": 0,
+          "timer": 20,
+          "to_observe": "create:track_station",
+          "icon": {
+            "id": "create:track_station"
+          }
+        }
+      ],
+      "rewards": [
+        {
+          "id": "5B00000005000901",
+          "type": "item",
+          "item": {
+            "id": "minecraft:item_frame",
+            "count": 1
+          },
+          "team_reward": true,
+          "auto": "disabled",
+          "exclude_from_claim_all": true,
+          "count": 4
+        }
+      ]
+    },
+    {
+      "id": "420000000005000A",
+      "x": 5.0,
+      "y": 2.5,
+      "icon": {
+        "id": "minecraft:copper_ingot"
+      },
+      "shape": "diamond",
+      "size": 1.36,
+      "optional": false,
+      "dependencies": [
+        "4200000000050009"
+      ],
+      "tasks": [
+        {
+          "id": "43000005000A0001",
+          "type": "item",
+          "item": {
+            "id": "minecraft:copper_ingot",
+            "count": 1
+          },
+          "count": 8,
+          "consume_items": false
+        },
+        {
+          "id": "43000005000A0002",
+          "type": "checkmark",
+          "icon": {
+            "id": "minecraft:copper_ingot"
+          }
+        }
+      ],
+      "rewards": [
+        {
+          "id": "5B00000005000A01",
+          "type": "item",
+          "item": {
+            "id": "create:chute",
+            "count": 1
+          },
+          "team_reward": true,
+          "auto": "disabled",
+          "exclude_from_claim_all": true,
+          "count": 4
+        }
+      ]
+    },
+    {
+      "id": "420000000005000B",
+      "x": 1.0,
+      "y": -3.5,
+      "icon": {
+        "id": "create:track_signal"
+      },
+      "shape": "circle",
+      "size": 0.93,
+      "optional": true,
+      "dependencies": [
+        "4200000000050005"
+      ],
+      "tasks": [
+        {
+          "id": "43000005000B0001",
+          "type": "observation",
+          "observation_type": "block",
+          "observe_type": 0,
+          "timer": 20,
+          "to_observe": "create:track_signal",
+          "icon": {
+            "id": "create:track_signal"
+          }
+        }
+      ]
+    }
+  ]
+}
