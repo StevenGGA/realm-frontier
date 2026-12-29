@@ -1,5 +1,5 @@
 /*
- * MCC 1.0 Alpha 1 dedicated-server setup. Run using "java Setup.java" with JDK 21.
+ * MCC 1.0 Alpha 2 dedicated-server setup. Run using "java Setup.java" with JDK 21.
  * This is an external, source-only installer. It is never loaded by Minecraft.
  */
 import java.io.*;
@@ -35,7 +35,7 @@ class Setup {
                 throw new IOException("Unsupported mod source for " + f[0]);
             assets.add(new Asset(Path.of(f[0]), f[1], uri));
         }
-        if (assets.size() != 55 || !assets.getFirst().path.equals(Path.of(NF)))
+        if (assets.size() != 56 || !assets.getFirst().path.equals(Path.of(NF)))
             throw new IOException("Incomplete downloads.tsv");
         return assets;
     }
@@ -52,13 +52,13 @@ class Setup {
 
     static void fetch(HttpClient client, Asset asset) throws Exception {
         if (valid(asset.path, asset.hash)) {
-            System.out.printf("[%d/55] Verified %s%n", progress.incrementAndGet(), asset.path);
+            System.out.printf("[%d/56] Verified %s%n", progress.incrementAndGet(), asset.path);
             return;
         }
         if (Files.exists(asset.path, LinkOption.NOFOLLOW_LINKS))
             throw new IOException("Different file already present. Move it outside the server folder and retry: " + asset.path);
         var req = HttpRequest.newBuilder(asset.source).timeout(Duration.ofMinutes(5))
-                .header("User-Agent", "MCC-ServerSetup/1.0-alpha.1").GET().build();
+                .header("User-Agent", "MCC-ServerSetup/1.0-alpha.2").GET().build();
         for (int attempt = 1; attempt <= 3; attempt++) {
             Path tmp = Files.createTempFile(asset.path.toAbsolutePath().getParent(), ".harbor-", ".part");
             try {
@@ -66,7 +66,7 @@ class Setup {
                 if (res.statusCode() != 200) throw new IOException("HTTP " + res.statusCode());
                 if (!valid(tmp, asset.hash)) throw new IOException("SHA-256 mismatch");
                 Files.move(tmp, asset.path);
-                System.out.printf("[%d/55] Downloaded + verified %s%n", progress.incrementAndGet(), asset.path);
+                System.out.printf("[%d/56] Downloaded + verified %s%n", progress.incrementAndGet(), asset.path);
                 return;
             } catch (IOException e) {
                 if (attempt == 3) throw new IOException("Failed " + asset.source + " (" + e.getMessage() + ")", e);
@@ -127,7 +127,7 @@ class Setup {
         for (String p : List.of("server.properties", "user_jvm_args.txt", "config/immersive_portals.json", "config/paxi/datapacks/mcc_melee/pack.mcmeta", "config/paxi/datapacks/mcc_tinker/pack.mcmeta", "config/ftbquests/quests/chapters/21_mcc_builds.snbt",
                 "config/ftbquests/quests/chapters/06_network.snbt", "config/paxi/datapacks/harbor_technology/pack.mcmeta"))
             if (!Files.isRegularFile(Path.of(p))) throw new IOException("Missing " + p);
-        System.out.println("Local check passed. NeoForge, 55 verified mods and required configuration found.");
+        System.out.println("Local check passed. NeoForge, 56 verified mods and required configuration found.");
     }
 
     static void checkAgreement() throws IOException {

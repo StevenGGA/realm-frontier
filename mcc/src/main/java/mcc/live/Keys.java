@@ -25,6 +25,12 @@ public final class Keys {
         NeoForge.EVENT_BUS.register(BladeBody.class);
     }
     public static void receive(CompoundTag n){
+        if(n.contains("editToken",8)){
+            Minecraft mc=Minecraft.getInstance();
+            if(mc.player!=null&&mc.player.isAlive()&&mc.getConnection()!=null)
+                mc.setScreen(new CodexScreen(n));
+            return;
+        }
         if(n.contains("openFolio",3)){
             int i=n.getInt("openFolio");
             if(i>=0&&i<100)Minecraft.getInstance().setScreen(new FolioScreen(null,i,false));

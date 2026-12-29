@@ -3,13 +3,13 @@ fullscreen:false
 guiScale:2
 renderDistance:9
 simulationDistance:6
-maxFps:60
+maxFps:260
 graphicsMode:1
 lang:zh_cn
 pauseOnLostFocus:true
 onboardAccessibility:false
 soundCategory_master:0.35
-enableVsync:true
+enableVsync:false
 resourcePacks:["vanilla","mod_resources","file/HarborZh.zip","fabric","file/mcc_controls"]
 incompatibleResourcePacks:[]
 key_iris.keybind.reload:key.keyboard.f6

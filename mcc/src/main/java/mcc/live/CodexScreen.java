@@ -72,6 +72,11 @@ public final class CodexScreen extends Screen {
     private int x,y,w,h,mx,my;
     private float scale=1;
     private boolean creating=true,held;
+    private final String editMode, editToken;
+    private boolean editing(){return !editToken.isEmpty();}
+    private boolean locked(int page){
+        return page==0&&editMode.equals("origin") || page==1&&editMode.equals("start");
+    }
     private CompoundTag sheet=new CompoundTag();
     private String note="",hover="";
     private int refresh,noteTime;
@@ -80,6 +85,13 @@ public final class CodexScreen extends Screen {
 
     public CodexScreen(CompoundTag data){
         super(Component.literal("魔法、齿轮与殖民地 · 角色志"));
+        editMode=data.getString("editMode");
+        editToken=data.getString("editToken");
+        if(editing()){
+            start=number(data.getString("start"),7);
+            origin=number(data.getString("origin"),10);
+            tab=locked(0)?1:0;
+        }
         update(data);
     }
     @Override protected void init(){
@@ -90,6 +102,8 @@ public final class CodexScreen extends Screen {
     }
     public void update(CompoundTag value){
         data=value==null?new CompoundTag():value.copy();
+        // A periodic sync describes the live character, never overwrite the unconfirmed draft.
+        if(editing())return;
         updateShelf();
         if(data.contains("sheet")){
             sheet=data.getCompound("sheet");
@@ -166,6 +180,7 @@ public final class CodexScreen extends Screen {
                 ||origin==10&&(d.equals("武")||d.equals("physical"));
     }
     private void change(int page){
+        if(locked(page))return;
         tab=page;known=false;detailed=false;preferred=1;
         if(!creating&&list()){
             String worn=equipped(tab,1);
@@ -218,10 +233,11 @@ public final class CodexScreen extends Screen {
         return "未绑定";
     }
     private void activate(int slot){
-        if(creating&&tab<2){change(tab+1);return;}
+        if(creating&&tab<2){change(locked(1)?2:tab+1);return;}
         if(minecraft==null||minecraft.getConnection()==null)return;
         if(creating){
-            minecraft.getConnection().sendCommand("mcc choose "+start+" "+origin);
+            String action=editing()?"confirmEdit "+editToken:"choose";
+            minecraft.getConnection().sendCommand("mcc "+action+" "+start+" "+origin);
             minecraft.setScreen(null);
         }else if(list()&&level(current())>0&&!forbidden(current())&&slot<=slots(tab)&&assigned(current())==0){
             minecraft.getConnection().sendCommand("mcc "+(tab==2?"ult":SLOT[tab])+" "+current()+" "+slot);
@@ -229,14 +245,20 @@ public final class CodexScreen extends Screen {
     }
 
     @Override public boolean isPauseScreen(){return false;}
-    @Override public boolean shouldCloseOnEsc(){return !creating;}
+    @Override public boolean shouldCloseOnEsc(){return !creating||editing();}
+    @Override public void onClose(){
+        if(editing())request("cancelEdit "+editToken);
+        super.onClose();
+    }
     @Override public boolean keyReleased(int k,int scan,int mods){
         if(k==GLFW_KEY_ENTER||k==GLFW_KEY_KP_ENTER)held=false;
         return super.keyReleased(k,scan,mods);
     }
     @Override public boolean keyPressed(int k,int scan,int mods){
         if(k==GLFW_KEY_ESCAPE||k==GLFW_KEY_BACKSPACE){
-            if(!creating&&tab>=5)change(tab==5?4:0);
+            if(editing()&&(k==GLFW_KEY_ESCAPE||tab==0||tab==1&&locked(0)))onClose();
+            else if(editing()&&tab==2&&locked(1))change(0);
+            else if(!creating&&tab>=5)change(tab==5?4:0);
             else if(!creating)onClose();
             else if(tab>0)change(tab-1);
             else minecraft.setScreen(new PauseScreen(true));
@@ -246,7 +268,9 @@ public final class CodexScreen extends Screen {
             if(!held){held=true;activate(preferred);}
         }else if(k==GLFW_KEY_TAB||k==GLFW_KEY_RIGHT||k==GLFW_KEY_LEFT){
             int dir=k==GLFW_KEY_LEFT||k==GLFW_KEY_TAB&&hasShiftDown()?-1:1;
-            change(creating?Math.clamp(tab+dir,0,2):Math.floorMod((tab==5?4:tab==6?0:tab)+dir,5));
+            int next=tab+dir;
+            if(locked(next))next+=dir;
+            change(creating?Math.clamp(next,0,2):Math.floorMod((tab==5?4:tab==6?0:tab)+dir,5));
         }else if(k==GLFW_KEY_UP||k==GLFW_KEY_DOWN){
             int dir=k==GLFW_KEY_UP?-1:1;
             if(!creating&&tab==5&&!hasShiftDown())shiftStat(dir);
@@ -376,11 +400,12 @@ public final class CodexScreen extends Screen {
             diamond(g,a,z,2,GOLD);
         }
         diamond(g,x+17,y+16,7,BRASS);diamond(g,x+17,y+16,6,NIGHT);diamond(g,x+17,y+16,3,GOLD);
-        say(g,creating?"启程":"角色志",x+30,y+12,GOLD);
+        say(g,editing()?"重选":creating?"启程":"角色志",x+30,y+12,GOLD);
         String[] labels=creating?ONBOARD:TABS;
         int tw=Math.min(80,(w-108)/labels.length),left=x+(w-tw*labels.length+40)/2;
         for(int i=0;i<labels.length;i++){
             int k=i,a=left+tw*i;
+            if(locked(k)){center(g,labels[i]+" · 保留",a+tw/2,y+12,MUTED);continue;}
             boolean selected=(tab==5?4:tab==6?0:tab)==i;
             if(selected||over(a,y+3,tw,27))g.fillGradient(a,y+3,a+tw,y+30,0x00FFD090,selected?0x24FFD090:0x1425CCEF);
             if(selected){
@@ -394,7 +419,7 @@ public final class CodexScreen extends Screen {
             }
             hit(a,y+3,tw,27,()->change(k));
         }
-        if(!creating){
+        if(!creating||editing()){
             int cx=r-17,cy=y+16;
             boolean hot=over(cx-9,cy-9,18,18);
             for(int i=-3;i<=3;i++)for(int d:new int[]{-1,1})g.fill(cx+i,cy+i*d,cx+i+2,cy+i*d+1,hot?WARN:DIM);
@@ -939,7 +964,7 @@ public final class CodexScreen extends Screen {
             fit(g,items.get(0).getAsJsonObject().get("lore").getAsString(),l+1,base+1,span-4,DIM);
             base+=18;
         }
-        pair(g,l+1,base+1,span-4,"随身行囊","144 格   /   7 个升级槽",GOLD);
+        pair(g,l+1,base+1,span-4,editing()?"初始装备预览":"随身行囊",editing()?"重选不补发":"144 格   /   7 个升级槽",GOLD);
         base+=14;
         String[] labels=StartGuide.gear(start,origin).split("\n");
         int row=Math.clamp((top+area-base-30)/3,17,23);
@@ -964,26 +989,31 @@ public final class CodexScreen extends Screen {
                 g,a+1,top+1,a+side-1,base*2-top-1-Math.round(size*minecraft.player.getBbHeight()),
                 size,0,mid+Math.clamp((mx-mid)*.15f,-24f,24f),top+ph*.4f,minecraft.player);
         center(g,clip(minecraft.player.getGameProfile().getName(),side-10),mid,top+ph+9,GOLD);
-        heading(g,"准备启程",l,top+2,span,PAPER);
+        heading(g,editing()?"确认重选":"准备启程",l,top+2,span,PAPER);
         int ht=Math.min(55,(area-67)/2),baseY=top+24;
         for(int i=0;i<2;i++){
             int n=i==0?start:origin,ty=baseY+i*ht,k=i,sz=ht-13;
             String type=i==0?"start":"origin";
-            boolean hot=over(l,ty,span,ht-4);
+            boolean hot=!locked(k)&&over(l,ty,span,ht-4);
             box(g,l,ty,span,ht-4,hot?GOLD:EDGE,hot?0xFF34425F:SLATE);
             icon(g,type,n,l+5,ty+4,sz);
             int tx=l+sz+11;
             say(g,ONBOARD[i]+"   "+name(type,n),tx,ty+ht/2-12,GOLD);
-            right(g,"重选  >",l+span-7,ty+ht/2-12,TEAL);
+            right(g,locked(k)?"保留":"重选  >",l+span-7,ty+ht/2-12,TEAL);
             fit(g,i==0&&n==6&&span<235?"附魔钓竿、橡木船、海盗帽":i==0?KIT[n]:INNATE[n],tx,ty+ht/2+2,span-sz-16,PAPER);
             hit(l,ty,span,ht-4,()->change(k));
         }
         body.clear();bodyWidth=span-10;
         if(origin==1)line(start==5?"天厌无法使用日志中的飞弹。可重选出身。":"天厌无法施法，只能使用武道和通用奥义。",WARN);
         if(origin==10)line("天眷以法力为命，无法修习武道。",WARN);
-        line("打开行囊，取出装备",TEAL);
-        line(StartGuide.tip(start,origin),PAPER);
-        line("按 "+binding("menu")+" 查看功法和奥义。所有出身都能建城。",DIM);
+        if(editing()){
+            line("保留物品、修为与已学内容。行囊和起装只发一次。",TEAL);
+            if(!locked(1))line("不兼容的功法、奥义和传承会自动卸下。",PAPER);
+        }else{
+            line("打开行囊，取出装备",TEAL);
+            line(StartGuide.tip(start,origin),PAPER);
+            line("按 "+binding("menu")+" 查看功法和奥义。所有出身都能建城。",DIM);
+        }
         int y0=baseY+ht*2+2;
         drawBody(g,l,y0,span,top+area-y0);
     }
@@ -1531,10 +1561,11 @@ public final class CodexScreen extends Screen {
     private void footer(GuiGraphics g){
         int a=x+13,b=y+h-26,r=x+w-13;
         if(creating){
-            if(tab>0)button(g,"上一步",a,b,55,19,false,()->change(tab-1));
+            if(editing()&&(tab==0||tab==1&&locked(0)))button(g,"取消",a,b,55,19,false,this::onClose);
+            else if(tab>0)button(g,"上一步",a,b,55,19,false,()->change(tab==2&&locked(1)?0:tab-1));
             else button(g,"菜单",a,b,55,19,false,()->minecraft.setScreen(new PauseScreen(true)));
-            center(g,tab==2?"确认后固定，仅发一次行囊":tab==0?"出身仅决定开局装备":"先天命格固定，滚轮查看详情",x+w/2-10,b+6,DIM);
-            button(g,tab==0?"下一步 · 命格":tab==1?"核对选择":"确认启程",r-88,b,88,19,true,()->activate(1));
+            center(g,editing()?"免费重选 · Esc 取消":tab==2?"行囊仅发一次":tab==0?"出身仅决定开局装备":"测试期可免费重选",x+w/2-10,b+6,DIM);
+            button(g,tab==0&&!locked(1)?"下一步 · 命格":tab<2?"核对选择":editing()?"确认重选":"确认启程",r-88,b,88,19,true,()->activate(1));
             return;
         }
         if(tab==0||tab==4){

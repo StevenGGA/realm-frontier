@@ -93,6 +93,7 @@ public final class Bridge {
                 tell(p,"§e按人物页快捷键查修习与领悟条件。§f 打开行囊，将起装取到物品栏。");
                 sync(p);return 1;
             }
+            if (Reselection.handle(p, args)) return 1;
             switch(args[0]){
                 case "sheet" -> {sheet(p,"");return 1;}
                 case "study" -> {return Folios.study(p,num(args,1,0,99))?1:0;}

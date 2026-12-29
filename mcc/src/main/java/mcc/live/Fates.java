@@ -71,6 +71,59 @@ public final class Fates {
     private static MagicData magic(ServerPlayer p) {return MagicData.getPlayerMagicData(p);}
     private static float cap(ServerPlayer p) {return (float)p.getAttributeValue(MAX_MANA);}
     private static float mana(ServerPlayer p) {return magic(p).getMana();}
+    static boolean busy(ServerPlayer p) {
+        var d=data(p);
+        var actions=Arts.states.get(p);
+        return p.isUsingItem() || magic(p).isCasting() || d.getLong("fateFight")>now(p)
+                || (actions!=null && !actions.after.isEmpty())
+                || (FIRE.equals(origin(p)) && burning(d))
+                || (SOUL.equals(origin(p)) && (d.getBoolean("soulSpent") || mana(p)<=0));
+    }
+
+    /** Change only the active fate. Learned entries, item receipts and cooldowns survive. */
+    static void reselect(ServerPlayer p,String next) {
+        var d=data(p);
+        String old=origin(p);
+        float health=Math.min(1F,p.getHealth()/Math.max(1F,p.getMaxHealth()));
+        float reserve=mana(p);
+        if (SOUL.equals(old)) {
+            health=Math.min(health,mana(p)/Math.max(1F,cap(p)));
+            // Never convert projected soul life into free conventional mana.
+            reserve=Math.min(reserve,d.getFloat("preSoulMana"));
+            d.remove("preSoulMana");
+        }
+        if (ECHO.equals(old) && d.hasUUID(BOND)) {
+            for (var level:p.serverLevel().getServer().getAllLevels()) {
+                if (level.getEntity(d.getUUID(BOND)) instanceof LivingEntity v && owner(v)==p) {
+                    mod(v,Attributes.ATTACK_DAMAGE,0,ADD_VALUE);
+                    mod(v,Attributes.MAX_HEALTH,0,ADD_VALUE);
+                    v.getPersistentData().remove(MASTER);
+                    if (v.getHealth()>v.getMaxHealth()) v.setHealth(v.getMaxHealth());
+                    break;
+                }
+            }
+        }
+        for (var type:List.of(Attributes.MAX_HEALTH,Attributes.ATTACK_SPEED,Attributes.ARMOR,
+                Attributes.KNOCKBACK_RESISTANCE,MAX_MANA,SPELL_POWER,CAST_TIME_REDUCTION))
+            mod(p,type,0,ADD_VALUE);
+        for (String key:List.of("soulBorn","soulSpent","soulWarn","soulWarnEnd","soulArmed","soulConsent","soulWard",
+                "fireUntil","firePower","fireBuff","fireStartHp","fireHp","fireTick","fireKills","lightUntil",
+                "infuse","infuseAt","infusionSpell","embersEnd","embersX","embersY","embersZ","embersLevel",
+                "stars","starlight","thoughts","lastThought","echoes",BOND,"bondSeen")) d.remove(key);
+        d.putString("origin",next);
+        Reselection.reconcileSlots(p);
+        Growth.stats(p);
+        Practice.refresh(p);
+        Mastery.refresh(p);
+        if (BODY.equals(next)) body(p);
+        if (SEA.equals(next)) mod(p,MAX_MANA,.5,ADD_MULTIPLIED_TOTAL);
+        p.setHealth(health*p.getMaxHealth());
+        if (SOUL.equals(next)) {
+            d.putFloat("preSoulMana",reserve);
+            soul(p,d);
+            d.putFloat("soulWard",0);
+        } else if (!BODY.equals(next)) mana(p,reserve);
+    }
     private static void mana(ServerPlayer p,float v) {
         MagicData m=magic(p);
         float next=Math.clamp(v,0f,cap(p));

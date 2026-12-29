@@ -8,7 +8,6 @@ parser.add_argument('--jar',type=Path,default=root/'build/libs/mcc-1.0.0-dev.jar
 parser.add_argument('--out',type=Path,default=root/'dist')
 parser.add_argument('--equipment',type=Path,help='Optional audited equipment workbook for the release')
 args=parser.parse_args()
-prefix='MCC-1.0.0-alpha.1'
 def digest(b):return hashlib.sha256(b).hexdigest()
 def source(name):
  base=root/name
@@ -34,6 +33,8 @@ def archive(d):
  return buf.getvalue()
 h=(root/'modrinth.index.json').read_bytes()
 index=json.loads(h)
+assert re.fullmatch(r'[0-9][0-9A-Za-z.-]+',index['versionId'])
+prefix='MCC-'+index['versionId']
 assert index['dependencies']=={'minecraft':'1.21.1','neoforge':'21.1.262'}
 files={x['path']:x for x in index['files']}
 assert len(files)==len(index['files'])==65
@@ -43,7 +44,7 @@ over=source('overrides')
 over['resourcepacks/HarborZh.zip']=archive(source('zh'))
 jar=args.jar.read_bytes()
 with ZipFile(io.BytesIO(jar)) as z:
- assert z.testzip() is None and 'mcc/live/Expedition.class' in z.namelist() and 'mcc/live/Gear.class' in z.namelist()
+ assert z.testzip() is None and 'mcc/live/Expedition.class' in z.namelist() and 'mcc/live/Gear.class' in z.namelist() and 'mcc/live/Reselection.class' in z.namelist()
  assert not any('FeelPractice' in f or 'MeleeProbe' in f for f in z.namelist())
  for p in (root/'src/main/resources').rglob('*'):
   if p.is_file():assert z.read(p.relative_to(root/'src/main/resources').as_posix())==p.read_bytes(),p
@@ -51,10 +52,13 @@ mod='mods/mcc-1.0.0-dev.jar'
 over[mod]=jar
 server=source('server')
 manifest=dict((k,(v,url)) for k,v,url in (l.split('\t') for l in server['downloads.tsv'].decode().splitlines()))
-assert len(manifest)==55 and {k for k,v in files.items() if v['env']['server'] in ('required','optional')}=={k for k in manifest if k.startswith('mods/')}
+server_only={'mods/Chunky-NeoForge-1.4.23.jar'}
+assert len(manifest)==len(server['downloads.tsv'].decode().splitlines())==56
+assert not server_only.intersection(files)
+assert {k for k,v in files.items() if v['env']['server'] in ('required','optional')} | server_only == {k for k in manifest if k.startswith('mods/')}
 for k,(hv,url) in manifest.items():
  assert re.fullmatch('[0-9a-f]{64}',hv)
- if k.startswith('mods/'):assert url==files[k]['downloads'][0]
+ if k.startswith('mods/') and k not in server_only:assert url==files[k]['downloads'][0]
 common={'config/'+key for key in ('beyond_y-common.toml','tectonic.json','immersive_portals.json','colonyautopilot-server.toml','colonyautopilot-growthplan.json','create-server.toml','create_power_loader-server.toml','lootr-common.toml','structurify.json','bettercombat/server.json5','combat_roll/server.json5','parcool-server.toml','heavier_weapons.properties')}
 assert common<=over.keys()
 server.update({k:b for k,b in over.items() if k in common or k.startswith(('config/ftbquests/quests/','config/paxi/datapacks/'))})

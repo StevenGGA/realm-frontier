@@ -1,8 +1,8 @@
 # 魔法、齿轮与殖民地 · Magic, Cogs & Colonies
 
-**MCC 1.0 Alpha 1** · [下载客户端、服务端和装备表](https://github.com/StevenGGA/realm-frontier/releases/tag/mcc-v1.0.0-alpha.1) · [从零开局](mcc/overrides/先读我.txt) · [战斗与双持](mcc/overrides/战斗与双持.md) · [源码与构建](mcc/) · [独立服安装](mcc/server/README.zh-CN.md)
+**MCC 1.0 Alpha 2** · [下载客户端、服务端和装备表](https://github.com/StevenGGA/realm-frontier/releases/tag/mcc-v1.0.0-alpha.2) · [从零开局](mcc/overrides/先读我.txt) · [战斗与双持](mcc/overrides/战斗与双持.md) · [源码与构建](mcc/) · [独立服安装](mcc/server/README.zh-CN.md)
 
-本分支的当前工程在 `mcc/`。PCL 玩家下载 Release 中的 **Client-PCL.zip**，整包拖入启动器。独立服已验证安装，尚未启动验证或联机压测。下方为历史项目说明。
+本分支的当前工程在 `mcc/`。PCL 玩家下载 Release 中的 **Client-PCL.zip**，整包拖入启动器。两端已验证单人联机与免费重选，多人并发待测。下方为历史项目说明。
 
 ## 列国纪元 · Realm Frontier
 
