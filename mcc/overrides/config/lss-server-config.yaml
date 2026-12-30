@@ -1,0 +1,92 @@
+# MCC Whitekeep - LSS 0.25.0 / NeoForge 1.21.1
+config_version: 1
+service:
+  enabled: true
+  require_permission: false
+lod:
+  distance:
+    default_chunks: 0
+    by_dimension:
+      "minecraft:overworld": 64
+      "minecraft:the_nether": 0
+      "minecraft:the_end": 0
+generation:
+  enabled: false
+  concurrency:
+    global: 40
+    per_player: 40
+  timeout_ticks: 1200
+network:
+  bandwidth:
+    per_player_mib_per_second: 2
+    global_mib_per_second: 6
+  send_queue_limit_per_player: 1024
+  ping_backstop: true
+  send_pacing: true
+  yield_to_vanilla: true
+updates:
+  dirty_broadcast_interval_ticks: 200
+  region_summaries: true
+storage:
+  disk:
+    reader_threads: 0
+    max_concurrent_reads: 0
+    background_priority: true
+    split_background_reads: true
+  timestamp_cache_mib_per_dimension: 0
+  miss_memo_ttl_seconds: 30
+  lod_store:
+    enabled: true
+    max_size_mib: 0
+    resweep_interval_seconds: 0
+    backfill:
+      enabled: false
+      columns_per_second: 500
+serialization:
+  selective_nbt_parse: true
+  nbt_transcode: true
+  compressed_columns: true
+compatibility:
+  protocols:
+    v16: true
+    v18: true
+    v19: true
+  via_mismatch_guard: true
+privacy:
+  xray:
+    mode: "auto"
+    max_y_blocks: 64
+    hidden_blocks:
+      - "minecraft:copper_ore"
+      - "minecraft:deepslate_copper_ore"
+      - "minecraft:raw_copper_block"
+      - "minecraft:gold_ore"
+      - "minecraft:deepslate_gold_ore"
+      - "minecraft:iron_ore"
+      - "minecraft:deepslate_iron_ore"
+      - "minecraft:raw_iron_block"
+      - "minecraft:coal_ore"
+      - "minecraft:deepslate_coal_ore"
+      - "minecraft:lapis_ore"
+      - "minecraft:deepslate_lapis_ore"
+      - "minecraft:mossy_cobblestone"
+      - "minecraft:obsidian"
+      - "minecraft:chest"
+      - "minecraft:diamond_ore"
+      - "minecraft:deepslate_diamond_ore"
+      - "minecraft:redstone_ore"
+      - "minecraft:deepslate_redstone_ore"
+      - "minecraft:clay"
+      - "minecraft:emerald_ore"
+      - "minecraft:deepslate_emerald_ore"
+      - "minecraft:ender_chest"
+  request_no_map_ingestion: false
+far_players:
+  mode: "off"
+  update_interval_ticks: 10
+  distance:
+    min_blocks: 0
+    max_blocks: 2048
+  send_spectators: false
+  excluded_players: []
+  hide_permission_holders: false

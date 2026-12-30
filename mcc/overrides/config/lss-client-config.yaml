@@ -1,0 +1,43 @@
+# MCC Whitekeep - LSS 0.25.0 / NeoForge 1.21.1
+config_version: 1
+lod:
+  receive: true
+  distance_chunks: 64
+  download:
+    max_columns_per_second: 128
+    adaptive_rate: true
+    slow_start_on_join: true
+    ingest_backpressure: true
+scan:
+  region_order: true
+  adaptive_cadence: true
+  retain_completed_prefix: true
+  quadtree: true
+  region_summaries: true
+cache:
+  split_by_world: true
+  address_aliases: []
+compatibility:
+  protocols:
+    v16: true
+    v19: true
+  v16_generation: true
+  block_fallbacks:
+    default: "minecraft:stone"
+    overrides: {}
+integrations:
+  map_ingestion:
+    enabled: false
+    backpressure: true
+far_players:
+  enabled: false
+  distance:
+    min_blocks: 0
+    max_blocks: 0
+  name_tags: true
+  full_bright: false
+  render_distance_blocks: 0
+  animation_distance_blocks: 512
+  sharing:
+    enabled: false
+    max_distance_blocks: 0

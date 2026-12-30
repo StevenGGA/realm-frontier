@@ -41,7 +41,10 @@ assert re.fullmatch(r'[0-9][0-9A-Za-z.-]+',index['versionId'])
 prefix='MCC-'+index['versionId']
 assert index['dependencies']=={'minecraft':'1.21.1','neoforge':'21.1.262'}
 files={x['path']:x for x in index['files']}
-assert len(files)==len(index['files'])==83
+assert len(files)==len(index['files'])==84
+lss='mods/lod-server-support-neoforge-0.25.0+1.21.1.jar'
+assert files[lss]['env']=={'client':'required','server':'required'}
+assert files[lss]['downloads']==['https://cdn.modrinth.com/data/lKiXKLvv/versions/qLW43SHy/'+Path(lss).name.replace('+','%2B')]
 for k,v in files.items():
  assert k.startswith(('mods/','shaderpacks/')) and '..' not in k and v['downloads'][0].startswith('https://') and len(v['hashes']['sha512'])==128
 over=source('overrides')
@@ -111,15 +114,19 @@ for k,data in source('licenses').items():
  server['licenses/'+k]=over['licenses/'+k]=data
 manifest=dict((k,(v,url)) for k,v,url in (l.split('\t') for l in server['downloads.tsv'].decode().splitlines()))
 server_only={'mods/Chunky-NeoForge-1.4.23.jar','mods/spark-1.10.124-neoforge.jar'}
-assert len(manifest)==len(server['downloads.tsv'].decode().splitlines())==65
+assert len(manifest)==len(server['downloads.tsv'].decode().splitlines())==66
+assert manifest[lss][0]=='17b3c2c27899f5857dab2d34c742f8fdccc3db42f9073e096022b7bc261f5d7e'
 assert not server_only.intersection(files)
 assert {k for k,v in files.items() if v['env']['server'] in ('required','optional')} | server_only == {k for k in manifest if k.startswith('mods/')}
 for k,(hv,url) in manifest.items():
  assert re.fullmatch('[0-9a-f]{64}',hv)
  if k.startswith('mods/') and k not in server_only:assert url==files[k]['downloads'][0]
 common={'config/'+key for key in ('ftbultimine-server.snbt','inventoryessentials-common.toml','beyond_y-common.toml','tectonic.json','immersive_portals.json','colonyautopilot-server.toml','colonyautopilot-growthplan.json','create-server.toml','create_power_loader-server.toml','lootr-common.toml','structurify.json','bettercombat/server.json5','combat_roll/server.json5','parcool-server.toml','heavier_weapons.properties')}
+common.add('config/lss-server-config.yaml')
 assert common<=over.keys()
+assert 'config/lss-client-config.yaml' in over
 server.update({k:b for k,b in over.items() if k in common or k.startswith(('config/ftbquests/quests/','config/paxi/datapacks/','blueprints/mcc_wonders/'))})
+assert 'config/lss-client-config.yaml' not in server
 assert sum('/chapters/' in k for k in server)==21 and sum('/weapon_attributes/' in k for k in server)==54
 assert json.loads(server['config/structurify.json'])['general']['prevent_structure_overlap']
 server[mod]=jar

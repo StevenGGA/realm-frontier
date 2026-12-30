@@ -5,7 +5,7 @@
 - [ColonyAutopilot](https://github.com/Back-wards/ColonyAutopilot/tree/b3d67e14161aa51b14557e0a6e4e37ca1662b0e6) 1.4.1-mcc.1，Backwards，GPL-3.0。调整自动建造、资源调配、林场和工坊逻辑。许可证见 Autopilot-LICENSE，附加资源声明见 Autopilot-NOTICE.md。
 - [MCCityBuilder](https://github.com/VolcanicMG/mccitybuilder/tree/7b5cb35a8fe0da274e557a0dbba243c83bba9702) 1.2.1-mcc.1，© 2026 VolcanicMG，MIT。调整城市规划、分区界面和联机同步。许可证见 Planner-LICENSE。
 
-同一[发布页](https://github.com/StevenGGA/realm-frontier/releases/tag/mcc-v1.0.0-alpha.2-whitekeep.2-zh.1)提供 Patch-Sources.zip，含对应 Java 源码、资源、构建脚本和奇观原稿。Whitekeep/Autopilot、Trade、Workshop、Harvest 为自动建造补丁，Whitekeep/Planner 为规划补丁。各自保留原有许可与版权。
+同一[发布页](https://github.com/StevenGGA/realm-frontier/releases/tag/mcc-v1.0.0-alpha.2-whitekeep.2-zh.2)提供 Patch-Sources.zip，含对应 Java 源码、资源、构建脚本和奇观原稿。Whitekeep/Autopilot、Trade、Workshop、Harvest 为自动建造补丁，Whitekeep/Planner 为规划补丁。各自保留原有许可与版权。
 
 ## 从源码编译补丁
 

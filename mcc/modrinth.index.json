@@ -1248,11 +1248,26 @@
         "sha512": "549abcd0ea1847757fa1572e4c3b93ee93ab99555549b5fb9f9b79c44667e368a2aada6b7462b92f698ad7e67bc1321f30bc47554a134273baab3bccf0c35abf"
       },
       "path": "mods/ImmediatelyFast-NeoForge-1.6.16+1.21.1.jar"
+    },
+    {
+      "downloads": [
+        "https://cdn.modrinth.com/data/lKiXKLvv/versions/qLW43SHy/lod-server-support-neoforge-0.25.0%2B1.21.1.jar"
+      ],
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "fileSize": 14760866,
+      "hashes": {
+        "sha1": "ee2021c43637b2159bc8f28070378b5b0dd94fb6",
+        "sha512": "fa15b30aa7e9acedccc6e96bd43cfe3cb55d05c87b9dff5a223da231275a7bd55cfbdf5b3e8eb6071eb29808794cfca8dddb922c5fa15b6074c7f09d713da52f"
+      },
+      "path": "mods/lod-server-support-neoforge-0.25.0+1.21.1.jar"
     }
   ],
   "formatVersion": 1,
   "game": "minecraft",
-  "name": "魔法、齿轮与殖民地 · 七国奇观 2",
+  "name": "魔法、齿轮与殖民地 · 七国奇观 2 · LSS",
   "summary": "七国 21 座奇观、77 阶营造、城市规划、居民协作施工与简体中文补遗。单人与同版本独立服可用。",
-  "versionId": "1.0.0-alpha.2-whitekeep.2-zh.1"
+  "versionId": "1.0.0-alpha.2-whitekeep.2-zh.2"
 }
