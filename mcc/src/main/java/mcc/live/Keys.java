@@ -22,9 +22,14 @@ public final class Keys {
         modBus.addListener((RegisterKeyMappingsEvent e)->{e.register(menu);e.register(main);e.register(second);e.register(lens);});
         NeoForge.EVENT_BUS.register(Keys.class);
         NeoForge.EVENT_BUS.register(BladeShow.class);
+        NeoForge.EVENT_BUS.register(WorkshopGuide.class);
         NeoForge.EVENT_BUS.register(BladeBody.class);
     }
     public static void receive(CompoundTag n){
+        if(n.contains("dominion",10)){
+            if(Minecraft.getInstance().screen instanceof DominionScreen page)page.update(n.getCompound("dominion"));
+            return;
+        }
         if(n.contains("editToken",8)){
             Minecraft mc=Minecraft.getInstance();
             if(mc.player!=null&&mc.player.isAlive()&&mc.getConnection()!=null)

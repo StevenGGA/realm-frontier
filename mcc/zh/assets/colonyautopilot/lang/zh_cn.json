@@ -244,5 +244,7 @@
  "colonyautopilot.gui.section.guns": "枪械",
  "colonyautopilot.gui.key.guns.enchantments": "枪械附魔",
  "colonyautopilot.gui.section.problems": "问题记录",
- "colonyautopilot.gui.key.problems.enabled": "启用问题记录"
+ "colonyautopilot.gui.key.problems.enabled": "启用问题记录",
+ "colonyautopilot.zone.news": "%s",
+ "colonyautopilot.horn": "%s"
 }

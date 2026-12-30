@@ -211,5 +211,6 @@
  "itemGroup.domum_ornamentum.slabs": "DO · 台阶",
  "itemGroup.domum_ornamentum.stairs": "DO · 楼梯",
  "itemGroup.domum_ornamentum.timber_frames": "DO · 框架方块",
- "itemGroup.domum_ornamentum.walls": "DO · 墙"
+ "itemGroup.domum_ornamentum.walls": "DO · 墙",
+ "domum_ornamentum.desc.onlyone": "%s"
 }

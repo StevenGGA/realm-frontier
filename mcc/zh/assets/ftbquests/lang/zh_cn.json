@@ -161,5 +161,6 @@
  "ftbquests.event.move_object": "移动%s「%s」%s",
  "ftbquests.event.move_movable": "移动%s「%s」",
  "ftbquests.event.update_translation": "更新译文 %s %s「%s」",
- "key.ftbquests.quests": "打开《文明编年史》"
+ "key.ftbquests.quests": "打开《文明编年史》",
+ "ftbquests.loot.entitytype.boss": "首领"
 }

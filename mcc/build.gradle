@@ -29,3 +29,4 @@ tasks.named('jar') {
     preserveFileTimestamps = false
     reproducibleFileOrder = true
 }
+apply from: 'forks.gradle'

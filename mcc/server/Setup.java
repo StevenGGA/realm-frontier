@@ -1,5 +1,5 @@
 /*
- * MCC 1.0 Alpha 2 dedicated-server setup. Run using "java Setup.java" with JDK 21.
+ * MCC 1.0 Alpha 2 Whitekeep 2 dedicated-server setup. Run using "java Setup.java" with JDK 21.
  * This is an external, source-only installer. It is never loaded by Minecraft.
  */
 import java.io.*;
@@ -35,7 +35,7 @@ class Setup {
                 throw new IOException("Unsupported mod source for " + f[0]);
             assets.add(new Asset(Path.of(f[0]), f[1], uri));
         }
-        if (assets.size() != 56 || !assets.getFirst().path.equals(Path.of(NF)))
+        if (assets.size() != 65 || !assets.getFirst().path.equals(Path.of(NF)))
             throw new IOException("Incomplete downloads.tsv");
         return assets;
     }
@@ -52,13 +52,13 @@ class Setup {
 
     static void fetch(HttpClient client, Asset asset) throws Exception {
         if (valid(asset.path, asset.hash)) {
-            System.out.printf("[%d/56] Verified %s%n", progress.incrementAndGet(), asset.path);
+            System.out.printf("[%d/65] Verified %s%n", progress.incrementAndGet(), asset.path);
             return;
         }
         if (Files.exists(asset.path, LinkOption.NOFOLLOW_LINKS))
             throw new IOException("Different file already present. Move it outside the server folder and retry: " + asset.path);
         var req = HttpRequest.newBuilder(asset.source).timeout(Duration.ofMinutes(5))
-                .header("User-Agent", "MCC-ServerSetup/1.0-alpha.2").GET().build();
+                .header("User-Agent", "MCC-ServerSetup/1.0-alpha.2-whitekeep.2").GET().build();
         for (int attempt = 1; attempt <= 3; attempt++) {
             Path tmp = Files.createTempFile(asset.path.toAbsolutePath().getParent(), ".harbor-", ".part");
             try {
@@ -66,7 +66,7 @@ class Setup {
                 if (res.statusCode() != 200) throw new IOException("HTTP " + res.statusCode());
                 if (!valid(tmp, asset.hash)) throw new IOException("SHA-256 mismatch");
                 Files.move(tmp, asset.path);
-                System.out.printf("[%d/56] Downloaded + verified %s%n", progress.incrementAndGet(), asset.path);
+                System.out.printf("[%d/65] Downloaded + verified %s%n", progress.incrementAndGet(), asset.path);
                 return;
             } catch (IOException e) {
                 if (attempt == 3) throw new IOException("Failed " + asset.source + " (" + e.getMessage() + ")", e);
@@ -85,6 +85,20 @@ class Setup {
     }
 
     static void checkMcc() throws Exception {
+        // Bundled forks use upstream filenames. Never fetch the incompatible originals.
+        if (!valid(Path.of("mods/colonyautopilot-1.4.1.jar"), "a69be5edec5b2db293593eb1004ba2a7ceb92d6e29bd53d7bae17c78bb57a086")
+                || !valid(Path.of("mods/mccitybuilder-1.2.1.jar"), "1cc6497b48cb714fed5d29955e0d6c65708c1d371459d76c437851d8100df4a9"))
+            throw new IOException("Missing or mismatched Whitekeep forks. Restore both bundled jars from Server.zip.");
+        Path bp = Path.of("blueprints/mcc_wonders");
+        if (!Files.isRegularFile(bp.resolve("pack.json"))) throw new IOException("Missing Whitekeep blueprints");
+        for (int n = 1; n <= 21; n++) {
+            Path index = bp.resolve(String.format(Locale.ROOT, "index/W%02d.stages.tsv", n));
+            for (String row : Files.readAllLines(index)) {
+                String[] fields = row.split("\\t");
+                if (fields.length != 10 || !fields[2].matches("w[0-9]{2}/s[0-9]{2}_n[0-9]{3}\\.blueprint")
+                        || !Files.isRegularFile(bp.resolve(fields[2]))) throw new IOException("Missing stage in " + index);
+            }
+        }
         String expected = Files.readString(Path.of("mcc.sha256")).strip();
         if (!valid(Path.of("mods/mcc-1.0.0-dev.jar"), expected))
             throw new IOException("MCC jar missing or changed. Unpack the matching MCC Server zip in a fresh folder.");
@@ -127,7 +141,7 @@ class Setup {
         for (String p : List.of("server.properties", "user_jvm_args.txt", "config/immersive_portals.json", "config/paxi/datapacks/mcc_melee/pack.mcmeta", "config/paxi/datapacks/mcc_tinker/pack.mcmeta", "config/ftbquests/quests/chapters/21_mcc_builds.snbt",
                 "config/ftbquests/quests/chapters/06_network.snbt", "config/paxi/datapacks/harbor_technology/pack.mcmeta"))
             if (!Files.isRegularFile(Path.of(p))) throw new IOException("Missing " + p);
-        System.out.println("Local check passed. NeoForge, 56 verified mods and required configuration found.");
+        System.out.println("Local check passed. NeoForge, 67 verified mods and required configuration found.");
     }
 
     static void checkAgreement() throws IOException {

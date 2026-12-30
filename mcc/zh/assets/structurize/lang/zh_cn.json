@@ -233,5 +233,6 @@
  "com.ldtteam.tag.tooltip.invisible": "在建筑工具中隐藏蓝图，适用于附属建筑或矿井等。",
  "com.ldtteam.structurize.gui.switchpack.authors": "作者：%s",
  "com.ldtteam.structurize.gui.switchpack.list.empty": "未找到建筑包，请先安装建筑包。",
- "com.ldtteam.structurize.gui.switchpack.pack_disabled.hover_text": "此建筑包仅存在于客户端，已停用。服务器须启用“%s”选项才可使用此包。"
+ "com.ldtteam.structurize.gui.switchpack.pack_disabled.hover_text": "此建筑包仅存在于客户端，已停用。服务器须启用“%s”选项才可使用此包。",
+ "item.sceptersteel.scanformat": "SCAN_%s"
 }

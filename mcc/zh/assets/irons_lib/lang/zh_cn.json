@@ -84,5 +84,6 @@
  "attribute.name.irons_lib.dodge_chance": "闪避概率",
  "attribute.name.irons_lib.dodge_chance.desc": "华丽地闪开攻击、免受伤害的概率。",
  "attribute.name.irons_lib.healing_received": "受到的治疗",
- "attribute.name.irons_lib.healing_received.desc": "受到的治疗量提高的百分比。"
+ "attribute.name.irons_lib.healing_received.desc": "受到的治疗量提高的百分比。",
+ "tooltip.irons_lib.shift_tooltip": "[%s] +"
 }

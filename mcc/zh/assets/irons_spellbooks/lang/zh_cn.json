@@ -1,3 +1,5 @@
 {
- "death.attack.blood_magic.else": "%1$s 鲜血魔法 1"
+ "death.attack.blood_magic.else": "%1$s 鲜血魔法 1",
+ "tooltip.irons_spellbooks.spell_title": "%s [%d 级]",
+ "entity.irons_spellbooks.spear": "长矛"
 }

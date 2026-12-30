@@ -17,7 +17,7 @@ key_iris.keybind.toggleShaders:key.keyboard.k
 key_iris.keybind.shaderPackSelection:key.keyboard.o
 key_key.irons_spellbooks.spell_wheel:key.keyboard.g
 key_key.irons_spellbooks.spellbook_cast:key.keyboard.v
-key_key.ftbquests.quests:key.keyboard.grave.accent
+key_key.ftbquests.quests:key.keyboard.f12
 key_key.sophisticatedbackpacks.open_backpack:key.keyboard.b
 key_key.curios.open.desc:key.keyboard.h
 key_key.guideme.guide:key.keyboard.f8
@@ -49,3 +49,18 @@ key_key.punchy.open_main_menu:key.keyboard.f10
 key_key.punchy.triggerable.punchy_sword_inspect_old:key.keyboard.keypad.6
 key_key.punchy.triggerable.punchy_sword_inspect_rework:key.keyboard.keypad.7
 key_key.tconstruct.leggings_interact:key.keyboard.equal
+key_key.ftbultimine:key.keyboard.grave.accent
+key_gui.xaero_open_map:key.keyboard.f4
+key_gui.xaero_open_settings:key.keyboard.unknown
+key_gui.xaero_minimap_settings:key.keyboard.unknown
+key_gui.xaero_new_waypoint:key.keyboard.keypad.8
+key_gui.xaero_waypoints_key:key.keyboard.keypad.9
+key_gui.xaero_enlarge_map:key.keyboard.unknown
+key_gui.xaero_instant_waypoint:key.keyboard.unknown
+key_gui.xaero_quick_confirm:key.keyboard.unknown
+key_key.findme.search:key.keyboard.y
+key_key.findme.pull_one:key.keyboard.unknown
+key_key.findme.pull_stack:key.keyboard.unknown
+key_key.inventoryessentials.sort_inventory:key.keyboard.unknown
+key_key.craftingtweaks.compress_stack:key.keyboard.unknown
+key_key.clientsort.op.sort:key.mouse.middle

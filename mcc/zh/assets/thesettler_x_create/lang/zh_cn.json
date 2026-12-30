@@ -98,5 +98,10 @@
  "com.thesettler_x_create.item.network_link_tuner.tooltip.stored_network": "已记录网络：%s",
  "com.thesettler_x_create.item.network_link_tuner.tooltip.apply": "右击：应用到仓储链接站",
  "com.thesettler_x_create.item.network_link_tuner.tooltip.reset_hint": "Shift + 右击：重置调谐器",
- "com.thesettler_x_create.item.network_link_tuner.tooltip.store": "右击：记录仓储链接站的网络"
+ "com.thesettler_x_create.item.network_link_tuner.tooltip.store": "右击：记录仓储链接站的网络",
+ "com.thesettler_x_create.interaction.createshop.missing_output_address.id": "createshop_missing_output_address",
+ "com.thesettler_x_create.interaction.createshop.capacity_stall.id": "createshop_capacity_stall",
+ "com.thesettler_x_create.interaction.createshop.lost_package.id": "createshop_lost_package",
+ "com.thesettler_x_create.interaction.createshop.lost_package.runtime_id": "createshop_lost_package|item=%s|requester=%s|address=%s|segment=%s",
+ "com.thesettler_x_create.interaction.createshop.lost_package.reorder_unavailable.id": "createshop_lost_package_reorder_unavailable"
 }

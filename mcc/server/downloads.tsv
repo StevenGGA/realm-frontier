@@ -4,7 +4,6 @@ mods/ars_n_spells-3.5.2.jar	55eb93f5cc6cb4074e5fda24aff6c0d37e10fbee7a4095986170
 mods/ars_nouveau-1.21.1-5.14.0.jar	24cb2ec429f830428fb7d133c6240605431d3ea6dfa0a0e5dc513a0f52b22092	https://cdn.modrinth.com/data/TKB6INcv/versions/QdnXYimH/ars_nouveau-1.21.1-5.14.0.jar
 mods/blockui-1.0.209-1.21.1.jar	eec023231b21a606306cac6c588b5b07f51741f5e5bc831dba709d52332b82ab	https://mediafilez.forgecdn.net/files/7541/336/blockui-1.0.209-1.21.1.jar
 mods/cloth-config-15.0.166-neoforge.jar	a9e5a11956b9e1600a7a11565987e2903cf20ef1208554c2daf8e6bba73c130f	https://cdn.modrinth.com/data/9s6osm5g/versions/hKRoaPL6/cloth-config-15.0.166-neoforge.jar
-mods/colonyautopilot-1.4.1.jar	29c02bc4db914c92ca61a77c918dc0a02341bcd250835d407ca91c51b411b836	https://mediafilez.forgecdn.net/files/10541/457/colonyautopilot-1.4.1.jar
 mods/create-1.21.1-6.0.10.jar	ef87fe5709f1ba1f5b8bb20a2925b5afb4669e178fd6d8bf10c167759eefe37a	https://cdn.modrinth.com/data/LNytGWDc/versions/UjX6dr61/create-1.21.1-6.0.10.jar
 mods/curios-neoforge-9.5.1+1.21.1.jar	a45df2125c26219974aba7507ffc9afe7b83acc941a386af3faacb1cc0056fde	https://cdn.modrinth.com/data/vvuO3ImH/versions/yohfFbgD/curios-neoforge-9.5.1%2B1.21.1.jar
 mods/domum-ornamentum-1.0.231-main.jar	04c0c902bdbcbd48e38bee5a323907ae0b7b7db4ff4a3e4da7c45334b65610a1	https://mediafilez.forgecdn.net/files/7789/217/domum-ornamentum-1.0.231-main.jar
@@ -14,7 +13,6 @@ mods/irons_lib-1.21.1-2.5.0.jar	72fb827ccca66cfb7e81298483e6aeb640bd63f79a44ac8a
 mods/irons_spellbooks-1.21.1-3.16.5.jar	d2b304621019b0a19bbc9e29f497aa94b0448b4a6cc5612e5365ff897867d1af	https://cdn.modrinth.com/data/s4OWxYQQ/versions/ZRR0xe46/irons_spellbooks-1.21.1-3.16.5.jar
 mods/Jade-1.21.1-NeoForge-15.10.6.jar	276f1f65a20d04f536989c4f311949d770b52c440c23c2b904a08860f3c93810	https://cdn.modrinth.com/data/nvQzSEkH/versions/eYz2YBGT/Jade-1.21.1-NeoForge-15.10.6.jar
 mods/jei-1.21.1-neoforge-19.64.0.455.jar	f7a9de3d7ee07eed8d293a1a1a0f6afaac556eb43c103523457bd07ebb551e7b	https://cdn.modrinth.com/data/u6dRKJwZ/versions/iv3KiVkE/jei-1.21.1-neoforge-19.64.0.455.jar
-mods/mccitybuilder-1.2.1.jar	c3462873a6f14e03de2195c68102b8787cd1f504935ba531a64941c07b2deba8	https://mediafilez.forgecdn.net/files/10634/663/mccitybuilder-1.2.1.jar
 mods/minecolonies-1.1.1420-1.21.1.jar	7afee521fbe6787eda14647542e926210eb528a3da79b4729aca08507d92cc9e	https://mediafilez.forgecdn.net/files/9624/268/minecolonies-1.1.1420-1.21.1.jar
 mods/multipiston-1.2.58-1.21.1.jar	7ca26db4648589b7f76694c249d5096c0c0afb7615fe6adf9f638c6c825c15e7	https://mediafilez.forgecdn.net/files/7097/877/multipiston-1.2.58-1.21.1.jar
 mods/player-animation-lib-forge-2.0.4+1.21.1.jar	dbe5de45f5cd60c0e5e47af14e6d564534a98456e973cf670cb881f6938eee92	https://cdn.modrinth.com/data/gedNE4y2/versions/HJZB6bmA/player-animation-lib-forge-2.0.4%2B1.21.1.jar
@@ -54,3 +52,14 @@ mods/combat_roll-neoforge-2.0.6+1.21.1.jar	4904ae4c392d51c431c915822d817de608fd5
 mods/heavier_weapons-1.21.1-NeoForge-1.4.0.jar	a9d5b71539deb901f63a1d1e586d143d18eb09e09a53fc02204601808255b2a3	https://mediafilez.forgecdn.net/files/9334/123/heavier_weapons-1.21.1-NeoForge-1.4.0.jar
 mods/lootr-neoforge-1.21.1-1.11.38.128.jar	88d46dc29d9f269ece5d1887113ae82bf5612200627adc80c7d504c64dcc404d	https://cdn.modrinth.com/data/EltpO5cN/versions/ptToQiRD/lootr-neoforge-1.21.1-1.11.38.128.jar
 mods/structurify-neoforge-2.0.43+mc1.21.1.jar	0ba60a53952b1ab413311cd1238ce46dd5ca2fd38a49e380c7a73e14609b1536	https://cdn.modrinth.com/data/yz7AM2zx/versions/KDqZzIc2/structurify-neoforge-2.0.43%2Bmc1.21.1.jar
+mods/ftb-ultimine-neoforge-2101.1.17.jar	2d125db5ed976fbb36613cb72186d4d47ad05f465fdbf8436dd0e91d938d5c42	https://mediafilez.forgecdn.net/files/10522/236/ftb-ultimine-neoforge-2101.1.17.jar
+mods/accelerated-decay-neoforge-21.1.1.jar	55c8455d05989509297742d2d1a1c4e6110142342c6f6648b3ae04374eb3a36b	https://cdn.modrinth.com/data/laX5CckD/versions/47HjDoAx/accelerated-decay-neoforge-21.1.1.jar
+mods/Clumps-neoforge-1.21.1-19.0.0.1.jar	b524ccdace2ef8fd19f5b2074f7de1103ac5065c52553f064c00e098346c293e	https://cdn.modrinth.com/data/Wnxd13zP/versions/jo7lDoK4/Clumps-neoforge-1.21.1-19.0.0.1.jar
+mods/modernfix-neoforge-5.29.2+mc1.21.1.jar	6158bb73d1bd055d8266e577e8e8507cfcb345c2608fee82fab985b9fc69fb2d	https://cdn.modrinth.com/data/nmDcB62a/versions/sKWZJdbL/modernfix-neoforge-5.29.2%2Bmc1.21.1.jar
+mods/balm-neoforge-1.21.1-21.0.68.jar	41aec12fadabbde86c6cad44b69996d6b23e1b8ac3a64ae64e4affeac82f18c5	https://cdn.modrinth.com/data/MBAkmtvl/versions/b9HO7oBA/balm-neoforge-1.21.1-21.0.68.jar
+mods/craftingtweaks-neoforge-1.21.1-21.1.11.jar	0964fefc4a07120a53232b2d934fac4baf15fdaa99b69add30a18a642bc1cf98	https://cdn.modrinth.com/data/DMu0oBKf/versions/IhkQpEve/craftingtweaks-neoforge-1.21.1-21.1.11.jar
+mods/inventoryessentials-neoforge-1.21.1-21.1.20.jar	b945b5594a885b15b4b966b1aa6cbe1d392aba9b154a95a43e5731f9f6e01646	https://cdn.modrinth.com/data/Boon8xwi/versions/B2gBjJSj/inventoryessentials-neoforge-1.21.1-21.1.20.jar
+mods/ConstructionSticks-1.21.1-1.5.1.jar	de65ed362e6026ede6a9e7de931c190676557d203be3c367c6140e5cdffe526f	https://cdn.modrinth.com/data/ooyjDLZt/versions/HVUkpyhj/ConstructionSticks-1.21.1-1.5.1.jar
+mods/findme-3.3.5-neoforge.jar	71fd794017296cc21ce947914a9d140e58b8d7cf7fa5cded02cb9524e3592a78	https://cdn.modrinth.com/data/rEuzehyH/versions/wDtgcjdW/findme-3.3.5-neoforge.jar
+mods/clientsort-neoforge-3.89.2+1.21.1.jar	de14d1671e25b5446b7a9cd17f3693202ddb78351675d166e2723cbeef7c27e7	https://cdn.modrinth.com/data/K0AkAin6/versions/2c4hM8Ut/clientsort-neoforge-3.89.2%2B1.21.1.jar
+mods/spark-1.10.124-neoforge.jar	647e8a81afbe414dba1df4ba15fd06c5d32d4cb544e68828405e8e074c2e16db	https://cdn.modrinth.com/data/l6YH9Als/versions/v5qtqRQi/spark-1.10.124-neoforge.jar

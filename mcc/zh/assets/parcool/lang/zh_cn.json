@@ -1,0 +1,22 @@
+{
+ "parcool.command.message.action_not_found": "未注册动作 ID [%s]",
+ "parcool.command.success.unlock.action": "已为 %s 名玩家解锁动作 [%s]",
+ "parcool.command.success.unlock.all": "已为 %s 名玩家解锁全部动作",
+ "parcool.command.success.lock.action": "已为 %s 名玩家锁定动作 [%s]",
+ "parcool.command.success.lock.all": "已为 %s 名玩家锁定全部动作",
+ "parcool.command.success.reset": " 已重置 %s 名玩家的 ParCool 动作状态",
+ "parcool.command.success.status.unlocked": "玩家 [%s] 的动作 %s 是否已解锁：%s",
+ "parcool.command.success.status.enabled": "玩家 [%s] 的动作 %s 是否已启用：%s",
+ "parcool.command.success.stamina.get": "%s 的 ParCool 体力：%s",
+ "parcool.command.success.stamina.depletion": "%s 的 ParCool 体力是否耗尽：%s",
+ "parcool.link.discord": "Discord",
+ "parcool.link.discord.atk": "ATK Studios",
+ "parcool.link.discord.parcool": "ParCool（旧版）",
+ "parcool.link.github": "GitHub",
+ "parcool.link.github.repository": "代码仓库",
+ "parcool.link.github.issues": "问题反馈",
+ "parcool.link.distribution": "下载平台",
+ "parcool.link.distribution.curseforge": "CurseForge",
+ "parcool.link.distribution.modrinth": "Modrinth",
+ "parcool.link.github.wiki": "GitHub Wiki"
+}

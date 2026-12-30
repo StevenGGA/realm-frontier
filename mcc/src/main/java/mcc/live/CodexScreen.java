@@ -1570,8 +1570,11 @@ public final class CodexScreen extends Screen {
         }
         if(tab==0||tab==4){
             if(tab==0){
-                fit(g,"主手  "+weapon(),a,b+6,(w-142)/2,PAPER);
-                fit(g,"剑谱 "+data.getInt("swords")+" / "+INDEX.swordCount+"    人口 "+data.getInt("population"),a+(w-142)/2,b+6,(w-120)/2,DIM);
+                int spare=r-a-189;
+                fit(g,"主手  "+weapon(),a,b+6,spare/2,PAPER);
+                fit(g,"剑谱 "+data.getInt("swords")+" / "+INDEX.swordCount,a+spare/2,b+6,spare/2,DIM);
+                button(g,"领地志 · "+data.getInt("population")+" 人",r-184,b,90,19,false,
+                    ()->minecraft.setScreen(new DominionScreen(this)));
             }else gear(g,a,b,r-a-98);
             button(g,tab==0?"命格详情  >":"所有属性  >",r-87,b,87,19,true,()->change(tab==0?6:5));
         }else if(tab>=5){

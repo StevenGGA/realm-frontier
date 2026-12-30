@@ -1,1 +1,1 @@
-{"pack": {"pack_format": 34, "description": "澄港 · 文明编年史　简体中文补遗"}, "filter": {"block": [{"namespace": "^ftblibrary$", "path": "^textures/faces/artifacts/mimic[.]invisible$"}]}}
+{"pack": {"pack_format": 34, "description": "魔法、齿轮与殖民地 · 简体中文补遗"}, "filter": {"block": [{"namespace": "^ftblibrary$", "path": "^textures/faces/artifacts/mimic[.]invisible$"}]}}

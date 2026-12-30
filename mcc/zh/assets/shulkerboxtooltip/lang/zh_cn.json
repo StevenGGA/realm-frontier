@@ -1,0 +1,5 @@
+{
+ "shulkerboxtooltip.colors.shulkerboxtooltip.default.generic_container": "通用容器",
+ "shulkerboxtooltip.config.option.preview.generic_container_preview": "通用容器预览",
+ "shulkerboxtooltip.config.option.preview.generic_container_preview.tooltip": "启用后，即便物品未获专门支持，\n只要带有容器数据组件，就能像潜影盒一样\n显示内容预览。"
+}

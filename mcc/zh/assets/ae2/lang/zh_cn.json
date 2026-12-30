@@ -2,5 +2,6 @@
  "dimension.ae2.spatial_storage": "空间存储",
  "gui.ae2.Resume": "恢复",
  "gui.ae2.SearchTooltipToolTips": "用 $ 搜索提示文本（如 $抢夺）",
- "gui.ae2.Suspend": "暂停"
+ "gui.ae2.Suspend": "暂停",
+ "exported_setting.ae2.exported_p2p_type": "P2P 通道类型"
 }

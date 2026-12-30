@@ -1,0 +1,50 @@
+// Optional developer task. Use a separate output directory, never replace the installed mods.
+def rootDirFork = providers.gradleProperty("forkSources").getOrNull()
+if (rootDirFork) {
+    repositories.maven {
+        url = uri('https://cursemaven.com')
+        content { includeGroup 'curse.maven' }
+    }
+    // Upstream compatibility hooks only. Neither optional mod ships with MCC.
+    def optionalApi = configurations.create('cityCompileOnly') {
+        canBeConsumed = false
+        transitive = false
+    }
+    dependencies.add('cityCompileOnly', 'curse.maven:k-turrets-536437:8631119')
+    dependencies.add('cityCompileOnly', 'curse.maven:timeless-and-classics-zero-1028108:9623169')
+    def rootFork = file(rootDirFork)
+    def runtimeMods = file(providers.gradleProperty("modsDir").get())
+    def nested = tasks.register('forkNested', Sync) {
+        from({ fileTree(runtimeMods).matching { include 'create-*.jar' }.collect { zipTree(it) } })
+        include 'META-INF/jarjar/*.jar'
+        into layout.buildDirectory.dir('forkNested')
+    }
+    def compileForks = tasks.register('compileCityForks', JavaCompile) {
+        dependsOn nested
+        source fileTree(rootFork) {
+            include 'Planner/src/main/java/**/*.java', 'Autopilot/src/main/java/**/*.java'
+            include 'Trade/StarterSupply.java', 'Workshop/WhitekeepWorkshop.java', 'Harvest/TimberCrew.java'
+        }
+        classpath = sourceSets.main.compileClasspath.filter {
+            !(it.name.startsWith('mccitybuilder-') || it.name.startsWith('colonyautopilot-'))
+        } + files(nested).asFileTree.matching { include '**/*.jar' } + optionalApi
+        destinationDirectory = layout.buildDirectory.dir('cityClasses')
+        doFirst { if (source.files.size() < 246) throw new GradleException('Unpack the matching Patch-Sources.zip and point forkSources at Whitekeep') }
+    }
+    def jars = []
+    ['Autopilot':['colonyautopilot-1.4.1.jar','com/backwards/colonyautopilot/'],
+     'Planner':['mccitybuilder-1.2.1.jar','com/volcanicmg/mccitybuilder/']].each { label, info ->
+        jars.add(tasks.register('rebuild' + label, Zip) {
+            dependsOn compileForks
+            archiveFileName = info[0]
+            destinationDirectory = layout.buildDirectory.dir('cityMods')
+            preserveFileTimestamps = false
+            reproducibleFileOrder = true
+            duplicatesStrategy = DuplicatesStrategy.FAIL
+            from(compileForks) { include info[1] + '**/*.class' }
+            // Keep the same expanded NeoForge metadata and static resources. No old classes.
+            from(zipTree(new File(runtimeMods, info[0]))) { exclude '**/*.class' }
+        })
+    }
+    tasks.register('cityForks') { dependsOn jars }
+}

@@ -31,7 +31,7 @@ public final class Bridge {
         ExpeditionLoot.register(modBus);
         Folios.register(modBus);
         FolioQuests.init();
-        for(Class<?> type:new Class<?>[]{Bridge.class,Growth.class,Town.class,Kits.class,Gear.class,Practice.class,Arts.class,Fates.class,Expedition.class})
+        for(Class<?> type:new Class<?>[]{Bridge.class,Growth.class,Town.class,Dominion.class,Kits.class,Gear.class,Practice.class,Arts.class,Fates.class,Expedition.class})
             NeoForge.EVENT_BUS.register(type);
         Mcc.send=p->{
             if(p.connection==null)return;
@@ -95,6 +95,7 @@ public final class Bridge {
             }
             if (Reselection.handle(p, args)) return 1;
             switch(args[0]){
+                case "realm" -> {return Dominion.command(p,args);}
                 case "sheet" -> {sheet(p,"");return 1;}
                 case "study" -> {return Folios.study(p,num(args,1,0,99))?1:0;}
                 case "manual" -> {Folios.showQuest(p,num(args,1,0,99));return 1;}

@@ -11,5 +11,8 @@
  "create.keyinfo.alt_modifier": "Alt 组合键",
  "create.keyinfo.ctrl_modifier": "Ctrl 组合键",
  "create.keyinfo.shift_modifier": "Shift 组合键",
- "tag.item.c.foods.dough.wheat": "小麦面团"
+ "tag.item.c.foods.dough.wheat": "小麦面团",
+ "advancement.create.extendo_grip": "弹——出去！",
+ "create.generic.unit.ticks": "游戏刻",
+ "Create": "机械动力 · Create"
 }

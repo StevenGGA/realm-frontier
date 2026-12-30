@@ -1,0 +1,6 @@
+{
+ "ftbultimine.client_settings.general.double_tap_window_ms": "双击锁定时限（毫秒）",
+ "ftbultimine.client_settings.general.double_tap_window_ms.tooltip": "在此时限内连按两次连锁破坏键，即可保持开启。再按一次即可关闭。\n设为 0 可禁用双击锁定。",
+ "ftbultimine.server_settings.costs_limits.limit_to_world_border": "将连锁破坏限制在世界边界内",
+ "ftbultimine.server_settings.costs_limits.limit_to_world_border.tooltip": "启用后，若当前世界设有世界边界，连锁破坏就不会影响边界外的方块。"
+}

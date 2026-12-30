@@ -1066,5 +1066,15 @@
  "mccitybuilder.single.keys": "点击放置 · R 旋转 · M 镜像 · PgUp/PgDn 或 Shift+滚轮调高 · Alt 自由移动 · Esc 结束",
  "mccitybuilder.single.edit_keys": "拖动移动（Alt 自由）· 方向键微调 · PgUp/PgDn 或 Shift+滚轮调高 · R 旋转 · M 镜像 · Del 移除 · Esc 取消选择",
  "mccitybuilder.edit.single_sending": "此部件正在施工，暂时无法改动",
- "mccitybuilder.line.step_keys": "Shift + 滚轮调线段高度 · Ctrl + 滚轮调部件高度"
+ "mccitybuilder.line.step_keys": "Shift + 滚轮调线段高度 · Ctrl + 滚轮调部件高度",
+ "mccitybuilder.hint.key.tab": "Tab",
+ "mccitybuilder.hint.key.alt": "Alt",
+ "mccitybuilder.hint.key.delete": "Del",
+ "mccitybuilder.hint.key.esc": "Esc",
+ "mccitybuilder.hint.key.pgup": "PgUp",
+ "mccitybuilder.hint.key.pgdn": "PgDn",
+ "mccitybuilder.hint.key.shift": "Shift",
+ "mccitybuilder.hint.key.enter": "Enter",
+ "mccitybuilder.plan.kept.send": "%s",
+ "mccitybuilder.endpoint.badge": "%s · %s"
 }

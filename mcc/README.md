@@ -1,34 +1,39 @@
-# 魔法、齿轮与殖民地 · MCC 1.0 Alpha 2
+# 魔法、齿轮与殖民地 · MCC 1.0 Alpha 2 · 七国奇观 2 · 中文版
 
-[下载页](https://github.com/StevenGGA/realm-frontier/releases/tag/mcc-v1.0.0-alpha.2) · [第一次进游戏](overrides/先读我.txt) · [战斗与双持](overrides/战斗与双持.md) · [服务端安装](server/README.zh-CN.md)
+[下载本版](https://github.com/StevenGGA/realm-frontier/releases/tag/mcc-v1.0.0-alpha.2-whitekeep.2-zh.1) · [第一次进游戏](overrides/先读我.txt) · [战斗与双持](overrides/战斗与双持.md) · [服务端安装](server/README.zh-CN.md)
 
 Minecraft 1.21.1 · NeoForge 21.1.262 · Java 21
 
 ## 开始玩
 
-- **PCL**　将 Release 中完整的 `MCC-1.0.0-alpha.2-Client-PCL.zip` 拖入启动器导入。其他支持 Modrinth 的启动器可选 `Client.mrpack`。两个客户端内容相同，任选一个。导入时需要联网下载第三方文件。GitHub 自动生成的 Source code 压缩包仅供开发。
+**七国奇观**　[领地志 · 七国营造试玩指南](overrides/领地志.md)。按 I，从角色志底栏进入，建城前也能预览。七国合计 35 项科技、56 张工单和 21 套奇观图纸。每国前两座奇观各有三阶，终极地标五阶。在「设备与预留区」可选设备或小屋，标记南入口后可显示 120 秒现场定位框。进入「蓝图与施工」逐阶开工。每阶验收后等待领主确认升级。主工与最多三名空闲建筑工可以在同一张实心方块施工单上协作。巨型阶段内部依次派发多张工单。图纸随带有 `--wonders` 的构建分发，见[图纸重建与验收](wonders/README.md)。工作小屋和机械另行安装，旧工位要重新绑定。联机需使用相同构建和图纸。
+
+- **PCL**　将发布页的 `MCC-1.0.0-alpha.2-whitekeep.2-zh.1-Client-PCL.zip` 拖入启动器导入。其他支持 Modrinth 的启动器可选 `Client.mrpack`。两个客户端内容相同，任选一个。导入时需要联网下载第三方文件。GitHub 自动生成的 Source code 压缩包仅供开发。
 - **开局**　新建独立生存世界，保留默认世界类型和结构生成。确认出身与命格，打开行囊取装备，按 I 查看角色志。打开背包左上角的 FTB 任务书，按主线推进建城和工厂，或从六种开荒配装中选择自己的方向。已有世界请先备份。
-- **独立服**　下载 Server.zip。使用相同版本的客户端，先在空目录和新世界验证。两端已在 Linux 独立服验证单名玩家进服、重选与重连，尚未进行多人压力测试。服务端包含 Chunky，需服主手动启动预生成。
+- **独立服**　下载 Server.zip。使用相同版本的客户端，先在空目录和新世界验证。本版已用 PCL 客户端连接 Linux 独立服，核对旧世界、角色与领地志。完整生存建造和多人压力尚待验证。服务端包含 Chunky，需服主手动启动预生成。
 
 ## 这一版
+
+七国奇观版需要客户端和服务端一起更新。按住反引号并长按左键连锁采集，F12 打开任务书，F4 打开大地图，中键整理，背包内指向物品按 Y 找箱子。模组清单与 SHA 校验见同目录客户端索引和服务端下载清单。
 
 测试期提供免费重选，两端需使用同一份新版 MCC。领取初始行囊、停止施法并脱战后，输入 `/mcc reselect` 重选两项，`/mcc reset origin` 只换命格，`/mcc reset start` 只换出身。按 Esc 取消。首次行囊和装备不补发。物品、修为、功法进度和已领悟奥义保留，失效的槽位自动卸下，原有冷却继续生效。
 
 - 21 个任务章节、309 项任务，含建城、工业、维度探索和配装指引。100 门功法、12 个奥义。任务完成、功法研读和角色装备分别记录。
 - 发布页 Equipment.xlsx 包含原清单 448 件与补录 14 件。94 件近战动作中，75 件单手、19 件双手。修正匠魂工具、灾变双锤、火焰壁垒和部分副手行为。详见操作说明。
-- 个人战利品箱、结构防重叠配置、地形和 Voxy 客户端远景。远景上限预设 256 区块，随探索积累。按 K 可开关光影。结构设置只影响新生成的区块，仍可能有个别结构相交。
+- 个人战利品箱、结构防重叠配置、地形和 Voxy 客户端远景。远景预设 256 区块。联机无需地图文件。Voxy 按服务器地址分别缓存，探索时逐渐补全。想提前看到远处地形，需要服主提供同世界、同维度的远景数据。按 K 可开关光影。结构设置只影响新生成的区块，仍可能有个别结构相交。
 - 单人生存测试副本完成 209 组输入，其中 16 组双持。逐件左击测试中，93 件命中扣血，机械动力纸棍产生击退。测试使用预设装备与目标。结果不覆盖全部材料、改造、法术、双持组合或完整生存进度。
 
 ## 从源码构建
 
-在仓库根目录操作。使用 JDK 21、Python 3.11 或更新版本。Gradle Wrapper 随仓库提供。先导入同版客户端，找到该实例的 mods 文件夹。也可将清单中的第三方模组下载到 `mcc/deps/`，按索引核对 SHA-512，省略下面的 modsDir 参数。第三方 JAR 仅用于编译。
+在仓库根目录操作。使用 JDK 21、Python 3.11 或更新版本。先在独立实例导入本版客户端，下面的 $game 指向该实例。重新打包直接复用随版本发出的蓝图和两个城市模组补丁。修改蓝图请先读[重建说明](wonders/README.md)。
 
-```powershell
-.\gradlew.bat -p mcc "-PmodsDir=D:/Games/MCC/mods" jar
-python -X utf8 mcc/build.py
-```
+~~~powershell
+$game = "D:/Games/MCC"
+.\gradlew.bat -p mcc "-PmodsDir=$game/mods" jar
+python -X utf8 mcc/build.py --mods-dir "$game/mods" --wonders "$game/blueprints/mcc_wonders"
+~~~
 
-Linux 使用 `bash gradlew -p mcc -PmodsDir=/path/to/mods jar`，再执行 `python3 mcc/build.py`。先替换示例路径。构建时从 Create 提取内嵌 Ponder 供编译使用，无需单独安装。输出到 `mcc/dist/`。内部模组版本保留 `1.0.0-dev`，整合包以发布标签为准。构建脚本可用 `--jar` 指向经过游戏验证的成品，用 `--equipment` 附加已核对的装备表。
+Linux 使用 bash gradlew。构建时从 Create 提取内嵌 Ponder。城市补丁可选构建会从 CurseMaven 解析两项仅编译用的兼容接口，游戏不需要这两个模组。城市补丁可选构建会从 CurseMaven 解析两项仅编译用的兼容接口，游戏不需要这两个模组。输出在 mcc/dist，内部模组版本保留 1.0.0-dev，整合包以发布标签为准。可用 --jar 指向实测成品，用 --equipment 附加核对过的装备表。发布脚本锁定两份补丁的 SHA-256。另行开发的版本需重新验证并更新打包和安装校验值。城市补丁源码与编译方法见[许可与构建说明](licenses/README.md)。
 
 | 目录或文件 | 用途 |
 |---|---|

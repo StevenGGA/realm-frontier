@@ -137,11 +137,15 @@ public final class Town {
         }
     }
 
-    private static String key(IColony c) {
+    static String key(IColony c) {
         return c.getDimension().location() + "/" + c.getID();
     }
 
-    private static boolean allowed(IColony c, ServerPlayer p) {
+    static int recordedPeak(ServerLevel level,IColony c) {
+        return History.get(level.getServer()).records.getCompound(key(c)).getInt("peak");
+    }
+
+    static boolean allowed(IColony c, ServerPlayer p) {
         if (c == null || c.isRemote()) return false;
         var permissions = c.getPermissions();
         UUID id = p.getUUID();
@@ -175,11 +179,12 @@ public final class Town {
     private static void reset(IColony c) {
         if (c.getWorld() instanceof ServerLevel level && level.getServer().isSameThread()) {
             History.get(level.getServer()).forget(c);
+            Dominion.forget(level.getServer(), c);
             refresh = true;
         }
     }
 
-    private static IColony linked(ServerPlayer p, List<IColony> colonies) {
+    static IColony linked(ServerPlayer p, List<IColony> colonies) {
         var manager = IColonyManager.getInstance();
         var local = p.serverLevel().isLoaded(p.blockPosition())
                 ? manager.getColonyByPosFromWorld(p.serverLevel(), p.blockPosition()) : null;

@@ -1,4 +1,10 @@
 {
  "tile.blockhut.messagenopermission": "您无权在 %s 中打开小屋。",
- "tile.blockhut.messagenopermissionplace": "您无权在 %s 中放置小屋。"
+ "tile.blockhut.messagenopermissionplace": "您无权在 %s 中放置小屋。",
+ "tile.blockhuttownhall.deletemessagelink": "[删除]",
+ "tile.blockhuttownhall.abandonmessagelink": "[放弃]",
+ "block.blockHutTownHall.deletemessagelink": "[删除]",
+ "block.blockHutTownHall.abandonmessagelink": "[放弃]",
+ "com.minecolonies.research.technology.letitgrow.name": "茁壮生长！",
+ "com.minecolonies.research.technology.theflintstones.subtitle": "呀吧哒吧嘟！"
 }

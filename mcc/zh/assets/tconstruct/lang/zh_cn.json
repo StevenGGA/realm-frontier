@@ -61,5 +61,6 @@
  "jei.tconstruct.materials.composite": "复合材料基底",
  "jei.tconstruct.tool_tinkering.title": "工具改造",
  "jei.tconstruct.part_builder.reusable": "可重复使用",
- "jei.tconstruct.part_builder.consumed": "制作时消耗"
+ "jei.tconstruct.part_builder.consumed": "制作时消耗",
+ "modifier.tconstruct.blast_protection.flavor": "哎呀，又炸了！"
 }
